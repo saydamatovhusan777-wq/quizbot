@@ -1,0 +1,3506 @@
+{
+  "daraja": "A1.2",
+  "sarlavha": "Nemischa–o‘zbekcha lug‘at (8–14-darslar)",
+  "jami_sozlar": 575,
+  "darslar": [
+    {
+      "dars": 8,
+      "mavzu": "Beruf und Arbeit",
+      "sozlar_soni": 89,
+      "sozlar": [
+        {
+          "id": 1,
+          "nemischa": "die Geschichte",
+          "ozbekcha": "hikoya, tarix",
+          "sinonim": null
+        },
+        {
+          "id": 2,
+          "nemischa": "das Krankenhaus",
+          "ozbekcha": "kasalxona",
+          "sinonim": null
+        },
+        {
+          "id": 3,
+          "nemischa": "das Interview",
+          "ozbekcha": "intervyu, suhbat",
+          "sinonim": null
+        },
+        {
+          "id": 4,
+          "nemischa": "die Ausbildung",
+          "ozbekcha": "kasbiy ta’lim, tayyorgarlik",
+          "sinonim": null
+        },
+        {
+          "id": 5,
+          "nemischa": "der Beruf",
+          "ozbekcha": "kasb, hunar",
+          "sinonim": null
+        },
+        {
+          "id": 6,
+          "nemischa": "der Chef / die Chefin",
+          "ozbekcha": "boshliq, rahbar",
+          "sinonim": null
+        },
+        {
+          "id": 7,
+          "nemischa": "der Patient / die Patientin",
+          "ozbekcha": "bemor",
+          "sinonim": null
+        },
+        {
+          "id": 8,
+          "nemischa": "der Journalist / die Journalistin",
+          "ozbekcha": "jurnalist, muxbir",
+          "sinonim": null
+        },
+        {
+          "id": 9,
+          "nemischa": "der Hausmeister / die Hausmeisterin",
+          "ozbekcha": "bino qarovchisi, xo‘jalik mudiri",
+          "sinonim": null
+        },
+        {
+          "id": 10,
+          "nemischa": "das Thema",
+          "ozbekcha": "mavzu, tema",
+          "sinonim": null
+        },
+        {
+          "id": 11,
+          "nemischa": "eigen",
+          "ozbekcha": "o‘ziga tegishli, shaxsiy",
+          "sinonim": null
+        },
+        {
+          "id": 12,
+          "nemischa": "als",
+          "ozbekcha": "sifatida, bo‘lib",
+          "sinonim": null
+        },
+        {
+          "id": 13,
+          "nemischa": "der Arzt / die Ärztin",
+          "ozbekcha": "shifokor, doktor",
+          "sinonim": null
+        },
+        {
+          "id": 14,
+          "nemischa": "der Ingenieur / die Ingenieurin",
+          "ozbekcha": "muhandis",
+          "sinonim": null
+        },
+        {
+          "id": 15,
+          "nemischa": "der Hausmann / die Hausfrau",
+          "ozbekcha": "uy ishlari bilan shug‘ullanuvchi erkak / ayol",
+          "sinonim": null
+        },
+        {
+          "id": 16,
+          "nemischa": "der Polizist / die Polizistin",
+          "ozbekcha": "politsiyachi",
+          "sinonim": null
+        },
+        {
+          "id": 17,
+          "nemischa": "der Krankenpfleger / die Krankenschwester",
+          "ozbekcha": "hamshira, tibbiy parvarishchi",
+          "sinonim": null
+        },
+        {
+          "id": 18,
+          "nemischa": "beruflich",
+          "ozbekcha": "kasbiy, ishga oid",
+          "sinonim": null
+        },
+        {
+          "id": 19,
+          "nemischa": "der Schüler / die Schülerin",
+          "ozbekcha": "o‘quvchi",
+          "sinonim": null
+        },
+        {
+          "id": 20,
+          "nemischa": "der Student / die Studentin",
+          "ozbekcha": "talaba",
+          "sinonim": null
+        },
+        {
+          "id": 21,
+          "nemischa": "der Job",
+          "ozbekcha": "ish, yumush",
+          "sinonim": null
+        },
+        {
+          "id": 22,
+          "nemischa": "die (Arbeits-)Stelle",
+          "ozbekcha": "ish o‘rni, lavozim",
+          "sinonim": null
+        },
+        {
+          "id": 23,
+          "nemischa": "selbstständig",
+          "ozbekcha": "mustaqil, o‘zini o‘zi band qilgan",
+          "sinonim": null
+        },
+        {
+          "id": 24,
+          "nemischa": "berufstätig",
+          "ozbekcha": "ishlaydigan, mehnat qiladigan",
+          "sinonim": null
+        },
+        {
+          "id": 25,
+          "nemischa": "arbeitslos",
+          "ozbekcha": "ishsiz",
+          "sinonim": null
+        },
+        {
+          "id": 26,
+          "nemischa": "der Babysitter / die Babysitterin",
+          "ozbekcha": "bola qarovchi",
+          "sinonim": null
+        },
+        {
+          "id": 27,
+          "nemischa": "dauern",
+          "ozbekcha": "davom etmoq, cho‘zilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 28,
+          "nemischa": "seit",
+          "ozbekcha": "...dan beri",
+          "sinonim": null
+        },
+        {
+          "id": 29,
+          "nemischa": "die Bewerbung",
+          "ozbekcha": "ariza, ishga topshiriladigan hujjatlar",
+          "sinonim": null
+        },
+        {
+          "id": 30,
+          "nemischa": "das Praktikum",
+          "ozbekcha": "amaliyot, stajirovka",
+          "sinonim": null
+        },
+        {
+          "id": 31,
+          "nemischa": "der Leiter / die Leiterin",
+          "ozbekcha": "rahbar, boshliq",
+          "sinonim": null
+        },
+        {
+          "id": 32,
+          "nemischa": "die Frage",
+          "ozbekcha": "savol, so‘rov",
+          "sinonim": null
+        },
+        {
+          "id": 33,
+          "nemischa": "geehrt",
+          "ozbekcha": "hurmatli, muhtaram",
+          "sinonim": null
+        },
+        {
+          "id": 34,
+          "nemischa": "die Abteilung",
+          "ozbekcha": "bo‘lim, bo‘linma",
+          "sinonim": null
+        },
+        {
+          "id": 35,
+          "nemischa": "die Wirtschaft",
+          "ozbekcha": "iqtisodiyot, xo‘jalik",
+          "sinonim": null
+        },
+        {
+          "id": 36,
+          "nemischa": "gerade",
+          "ozbekcha": "hozirgina, ayni paytda",
+          "sinonim": null
+        },
+        {
+          "id": 37,
+          "nemischa": "das Diplom",
+          "ozbekcha": "diplom, bitiruv hujjati",
+          "sinonim": null
+        },
+        {
+          "id": 38,
+          "nemischa": "das Büro",
+          "ozbekcha": "idora, ofis",
+          "sinonim": null
+        },
+        {
+          "id": 39,
+          "nemischa": "die Information",
+          "ozbekcha": "ma’lumot, axborot",
+          "sinonim": null
+        },
+        {
+          "id": 40,
+          "nemischa": "der Gruß",
+          "ozbekcha": "salom, ehtirom; maktub yakuni",
+          "sinonim": null
+        },
+        {
+          "id": 41,
+          "nemischa": "heiraten",
+          "ozbekcha": "turmush qurmoq, uylanmoq / turmushga chiqmoq",
+          "sinonim": null
+        },
+        {
+          "id": 42,
+          "nemischa": "eigentlich",
+          "ozbekcha": "aslida, o‘zi",
+          "sinonim": null
+        },
+        {
+          "id": 43,
+          "nemischa": "später",
+          "ozbekcha": "keyinroq, so‘ng",
+          "sinonim": null
+        },
+        {
+          "id": 44,
+          "nemischa": "der Reiseführer / die Reiseführerin",
+          "ozbekcha": "gid, sayohat yo‘lboshchisi",
+          "sinonim": null
+        },
+        {
+          "id": 45,
+          "nemischa": "der Tourist / die Touristin",
+          "ozbekcha": "sayyoh, turist",
+          "sinonim": null
+        },
+        {
+          "id": 46,
+          "nemischa": "zeigen",
+          "ozbekcha": "ko‘rsatmoq, namoyish etmoq",
+          "sinonim": null
+        },
+        {
+          "id": 47,
+          "nemischa": "die Berufserfahrung",
+          "ozbekcha": "ish tajribasi, kasbiy tajriba",
+          "sinonim": null
+        },
+        {
+          "id": 48,
+          "nemischa": "manchmal",
+          "ozbekcha": "ba’zan, gohida",
+          "sinonim": null
+        },
+        {
+          "id": 49,
+          "nemischa": "der Kellner / die Kellnerin",
+          "ozbekcha": "ofitsiant, xizmat ko‘rsatuvchi",
+          "sinonim": null
+        },
+        {
+          "id": 50,
+          "nemischa": "der Architekt / die Architektin",
+          "ozbekcha": "me’mor, arxitektor",
+          "sinonim": null
+        },
+        {
+          "id": 51,
+          "nemischa": "der Arbeiter / die Arbeiterin",
+          "ozbekcha": "ishchi, mehnatkash",
+          "sinonim": null
+        },
+        {
+          "id": 52,
+          "nemischa": "wenig",
+          "ozbekcha": "oz, kam",
+          "sinonim": null
+        },
+        {
+          "id": 53,
+          "nemischa": "der Kollege / die Kollegin",
+          "ozbekcha": "hamkasb",
+          "sinonim": null
+        },
+        {
+          "id": 54,
+          "nemischa": "der Koch / die Köchin",
+          "ozbekcha": "oshpaz, pazanda",
+          "sinonim": null
+        },
+        {
+          "id": 55,
+          "nemischa": "die Universität",
+          "ozbekcha": "universitet, oliygoh",
+          "sinonim": null
+        },
+        {
+          "id": 56,
+          "nemischa": "leider",
+          "ozbekcha": "afsuski, taassufki",
+          "sinonim": null
+        },
+        {
+          "id": 57,
+          "nemischa": "das Semester",
+          "ozbekcha": "semestr, o‘quv yarim yilligi",
+          "sinonim": null
+        },
+        {
+          "id": 58,
+          "nemischa": "bekommen",
+          "ozbekcha": "olmoq, qo‘lga kiritmoq",
+          "sinonim": null
+        },
+        {
+          "id": 59,
+          "nemischa": "bald",
+          "ozbekcha": "tez orada, yaqinda",
+          "sinonim": null
+        },
+        {
+          "id": 60,
+          "nemischa": "das Konzert",
+          "ozbekcha": "konsert, musiqa tomoshasi",
+          "sinonim": null
+        },
+        {
+          "id": 61,
+          "nemischa": "die Agentur",
+          "ozbekcha": "agentlik, idora",
+          "sinonim": null
+        },
+        {
+          "id": 62,
+          "nemischa": "danach",
+          "ozbekcha": "undan keyin, so‘ngra",
+          "sinonim": null
+        },
+        {
+          "id": 63,
+          "nemischa": "das Studium",
+          "ozbekcha": "o‘qish, tahsil",
+          "sinonim": null
+        },
+        {
+          "id": 64,
+          "nemischa": "letzt-",
+          "ozbekcha": "o‘tgan, so‘nggi",
+          "sinonim": null
+        },
+        {
+          "id": 65,
+          "nemischa": "der Service",
+          "ozbekcha": "xizmat, servis",
+          "sinonim": null
+        },
+        {
+          "id": 66,
+          "nemischa": "der Tourismus",
+          "ozbekcha": "turizm, sayyohlik sohasi",
+          "sinonim": null
+        },
+        {
+          "id": 67,
+          "nemischa": "der Kontakt",
+          "ozbekcha": "aloqa, munosabat",
+          "sinonim": null
+        },
+        {
+          "id": 68,
+          "nemischa": "die Kenntnisse",
+          "ozbekcha": "bilimlar, ko‘nikmalar",
+          "sinonim": null
+        },
+        {
+          "id": 69,
+          "nemischa": "das Team",
+          "ozbekcha": "jamoa, guruh",
+          "sinonim": null
+        },
+        {
+          "id": 70,
+          "nemischa": "anbieten",
+          "ozbekcha": "taklif qilmoq, taqdim etmoq",
+          "sinonim": null
+        },
+        {
+          "id": 71,
+          "nemischa": "der / die Auszubildende",
+          "ozbekcha": "shogird, kasb o‘rganuvchi",
+          "sinonim": null
+        },
+        {
+          "id": 72,
+          "nemischa": "die Unterlagen",
+          "ozbekcha": "hujjatlar, materiallar",
+          "sinonim": null
+        },
+        {
+          "id": 73,
+          "nemischa": "der Handel",
+          "ozbekcha": "savdo, tijorat",
+          "sinonim": null
+        },
+        {
+          "id": 74,
+          "nemischa": "der Traum",
+          "ozbekcha": "orzu, tush",
+          "sinonim": null
+        },
+        {
+          "id": 75,
+          "nemischa": "der Bereich",
+          "ozbekcha": "soha, yo‘nalish, hudud",
+          "sinonim": null
+        },
+        {
+          "id": 76,
+          "nemischa": "die Mode",
+          "ozbekcha": "moda, urf",
+          "sinonim": null
+        },
+        {
+          "id": 77,
+          "nemischa": "jeder",
+          "ozbekcha": "har bir, har qaysi",
+          "sinonim": null
+        },
+        {
+          "id": 78,
+          "nemischa": "vormittags",
+          "ozbekcha": "ertalab, tushgacha",
+          "sinonim": null
+        },
+        {
+          "id": 79,
+          "nemischa": "nachmittags",
+          "ozbekcha": "tushdan keyin",
+          "sinonim": null
+        },
+        {
+          "id": 80,
+          "nemischa": "morgens / mittags / abends",
+          "ozbekcha": "ertalab / tushda / kechqurun",
+          "sinonim": null
+        },
+        {
+          "id": 81,
+          "nemischa": "der Praktikant / die Praktikantin",
+          "ozbekcha": "amaliyotchi, stajyor",
+          "sinonim": null
+        },
+        {
+          "id": 82,
+          "nemischa": "schriftlich",
+          "ozbekcha": "yozma ravishda, yozma",
+          "sinonim": null
+        },
+        {
+          "id": 83,
+          "nemischa": "die Dauer",
+          "ozbekcha": "davomiylik, muddat",
+          "sinonim": null
+        },
+        {
+          "id": 84,
+          "nemischa": "frei",
+          "ozbekcha": "bo‘sh, erkin",
+          "sinonim": null
+        },
+        {
+          "id": 85,
+          "nemischa": "normalerweise",
+          "ozbekcha": "odatda, ko‘pincha",
+          "sinonim": null
+        },
+        {
+          "id": 86,
+          "nemischa": "das Geld",
+          "ozbekcha": "pul, mablag‘",
+          "sinonim": null
+        },
+        {
+          "id": 87,
+          "nemischa": "zahlen",
+          "ozbekcha": "to‘lamoq, haq bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 88,
+          "nemischa": "pro",
+          "ozbekcha": "har biriga, ...dan",
+          "sinonim": null
+        },
+        {
+          "id": 89,
+          "nemischa": "die Stunde",
+          "ozbekcha": "soat",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 9,
+      "mavzu": "Unterwegs",
+      "sozlar_soni": 120,
+      "sozlar": [
+        {
+          "id": 90,
+          "nemischa": "mitkommen",
+          "ozbekcha": "birga kelmoq, hamroh bo‘lmoq",
+          "sinonim": null
+        },
+        {
+          "id": 91,
+          "nemischa": "der Führerschein",
+          "ozbekcha": "haydovchilik guvohnomasi",
+          "sinonim": null
+        },
+        {
+          "id": 92,
+          "nemischa": "das Ticket",
+          "ozbekcha": "chipta, bilet",
+          "sinonim": null
+        },
+        {
+          "id": 93,
+          "nemischa": "das Amt",
+          "ozbekcha": "idora, davlat muassasasi",
+          "sinonim": null
+        },
+        {
+          "id": 94,
+          "nemischa": "gültig",
+          "ozbekcha": "amal qiladigan, yaroqli",
+          "sinonim": null
+        },
+        {
+          "id": 95,
+          "nemischa": "mieten",
+          "ozbekcha": "ijaraga olmoq",
+          "sinonim": null
+        },
+        {
+          "id": 96,
+          "nemischa": "ausländisch",
+          "ozbekcha": "xorijiy, chet elga oid",
+          "sinonim": null
+        },
+        {
+          "id": 97,
+          "nemischa": "europäisch",
+          "ozbekcha": "Yevropaga oid, yevropalik",
+          "sinonim": null
+        },
+        {
+          "id": 98,
+          "nemischa": "die Europäische Union",
+          "ozbekcha": "Yevropa Ittifoqi",
+          "sinonim": null
+        },
+        {
+          "id": 99,
+          "nemischa": "jung",
+          "ozbekcha": "yosh, navqiron",
+          "sinonim": null
+        },
+        {
+          "id": 100,
+          "nemischa": "die Fahrkarte",
+          "ozbekcha": "yo‘l chiptasi, transport bileti",
+          "sinonim": null
+        },
+        {
+          "id": 101,
+          "nemischa": "die Fahrt",
+          "ozbekcha": "safar, yo‘l yurish",
+          "sinonim": null
+        },
+        {
+          "id": 102,
+          "nemischa": "der Antrag",
+          "ozbekcha": "ariza, murojaat",
+          "sinonim": null
+        },
+        {
+          "id": 103,
+          "nemischa": "müssen",
+          "ozbekcha": "kerak bo‘lmoq, majbur bo‘lmoq",
+          "sinonim": null
+        },
+        {
+          "id": 104,
+          "nemischa": "ausfüllen",
+          "ozbekcha": "to‘ldirmoq (blankani)",
+          "sinonim": null
+        },
+        {
+          "id": 105,
+          "nemischa": "der Ausweis",
+          "ozbekcha": "shaxsni tasdiqlovchi hujjat",
+          "sinonim": null
+        },
+        {
+          "id": 106,
+          "nemischa": "mitbringen",
+          "ozbekcha": "o‘zi bilan olib kelmoq",
+          "sinonim": null
+        },
+        {
+          "id": 107,
+          "nemischa": "der Pass",
+          "ozbekcha": "pasport",
+          "sinonim": null
+        },
+        {
+          "id": 108,
+          "nemischa": "die Kreditkarte",
+          "ozbekcha": "kredit kartasi",
+          "sinonim": null
+        },
+        {
+          "id": 109,
+          "nemischa": "sich verstehen",
+          "ozbekcha": "tushunmoq, anglashmoq",
+          "sinonim": null
+        },
+        {
+          "id": 110,
+          "nemischa": "der Automat",
+          "ozbekcha": "avtomat, avtomatik qurilma",
+          "sinonim": null
+        },
+        {
+          "id": 111,
+          "nemischa": "auswählen",
+          "ozbekcha": "tanlamoq, saralamoq",
+          "sinonim": null
+        },
+        {
+          "id": 112,
+          "nemischa": "das Ziel",
+          "ozbekcha": "maqsad, manzil",
+          "sinonim": null
+        },
+        {
+          "id": 113,
+          "nemischa": "wählen",
+          "ozbekcha": "tanlamoq, saylamoq",
+          "sinonim": null
+        },
+        {
+          "id": 114,
+          "nemischa": "man",
+          "ozbekcha": "odam, kishi (umumiy ega)",
+          "sinonim": null
+        },
+        {
+          "id": 115,
+          "nemischa": "zuerst",
+          "ozbekcha": "avval, dastlab",
+          "sinonim": null
+        },
+        {
+          "id": 116,
+          "nemischa": "danach",
+          "ozbekcha": "undan keyin, so‘ngra",
+          "sinonim": null
+        },
+        {
+          "id": 117,
+          "nemischa": "dann",
+          "ozbekcha": "keyin, undan so‘ng",
+          "sinonim": null
+        },
+        {
+          "id": 118,
+          "nemischa": "der Schluss",
+          "ozbekcha": "oxir, yakun",
+          "sinonim": null
+        },
+        {
+          "id": 119,
+          "nemischa": "vorne",
+          "ozbekcha": "oldinda, old tomonda",
+          "sinonim": null
+        },
+        {
+          "id": 120,
+          "nemischa": "der Laden",
+          "ozbekcha": "do‘kon, savdo shoxobchasi",
+          "sinonim": null
+        },
+        {
+          "id": 121,
+          "nemischa": "abholen",
+          "ozbekcha": "borib olib kelmoq, kutib olmoq",
+          "sinonim": null
+        },
+        {
+          "id": 122,
+          "nemischa": "leise",
+          "ozbekcha": "past ovozda, sekin",
+          "sinonim": null
+        },
+        {
+          "id": 123,
+          "nemischa": "die Übung",
+          "ozbekcha": "mashq, topshiriq",
+          "sinonim": null
+        },
+        {
+          "id": 124,
+          "nemischa": "erklären",
+          "ozbekcha": "tushuntirmoq, izohlamoq",
+          "sinonim": null
+        },
+        {
+          "id": 125,
+          "nemischa": "laut",
+          "ozbekcha": "baland ovozli, shovqinli",
+          "sinonim": null
+        },
+        {
+          "id": 126,
+          "nemischa": "ausmachen",
+          "ozbekcha": "o‘chirmoq, uzmoq",
+          "sinonim": null
+        },
+        {
+          "id": 127,
+          "nemischa": "schließen",
+          "ozbekcha": "yopmoq, berkitmoq",
+          "sinonim": null
+        },
+        {
+          "id": 128,
+          "nemischa": "öffnen",
+          "ozbekcha": "ochmoq",
+          "sinonim": null
+        },
+        {
+          "id": 129,
+          "nemischa": "zuhören",
+          "ozbekcha": "diqqat bilan tinglamoq",
+          "sinonim": null
+        },
+        {
+          "id": 130,
+          "nemischa": "der Text",
+          "ozbekcha": "matn",
+          "sinonim": null
+        },
+        {
+          "id": 131,
+          "nemischa": "aufstehen",
+          "ozbekcha": "o‘rnidan turmoq",
+          "sinonim": null
+        },
+        {
+          "id": 132,
+          "nemischa": "pünktlich",
+          "ozbekcha": "vaqtida, kechikmay",
+          "sinonim": null
+        },
+        {
+          "id": 133,
+          "nemischa": "warten",
+          "ozbekcha": "kutmoq, poylamoq",
+          "sinonim": null
+        },
+        {
+          "id": 134,
+          "nemischa": "die Anmeldung",
+          "ozbekcha": "ro‘yxatdan o‘tish, qayd",
+          "sinonim": null
+        },
+        {
+          "id": 135,
+          "nemischa": "die Gebühr",
+          "ozbekcha": "to‘lov, badal",
+          "sinonim": null
+        },
+        {
+          "id": 136,
+          "nemischa": "die Kasse",
+          "ozbekcha": "kassa, to‘lov joyi",
+          "sinonim": null
+        },
+        {
+          "id": 137,
+          "nemischa": "ander-",
+          "ozbekcha": "boshqa, o‘zga",
+          "sinonim": null
+        },
+        {
+          "id": 138,
+          "nemischa": "der Unterricht",
+          "ozbekcha": "dars, mashg‘ulot",
+          "sinonim": null
+        },
+        {
+          "id": 139,
+          "nemischa": "lachen",
+          "ozbekcha": "kulmoq",
+          "sinonim": null
+        },
+        {
+          "id": 140,
+          "nemischa": "beantragen",
+          "ozbekcha": "ariza bermoq, so‘rab murojaat qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 141,
+          "nemischa": "dürfen",
+          "ozbekcha": "ruxsatga ega bo‘lmoq, mumkin bo‘lmoq",
+          "sinonim": null
+        },
+        {
+          "id": 142,
+          "nemischa": "die Zigarette",
+          "ozbekcha": "sigaret",
+          "sinonim": null
+        },
+        {
+          "id": 143,
+          "nemischa": "rauchen",
+          "ozbekcha": "chekmoq, tutun tortmoq",
+          "sinonim": null
+        },
+        {
+          "id": 144,
+          "nemischa": "langsam",
+          "ozbekcha": "sekin, asta",
+          "sinonim": null
+        },
+        {
+          "id": 145,
+          "nemischa": "der Parkplatz",
+          "ozbekcha": "avtoturargoh, mashina qo‘yish joyi",
+          "sinonim": null
+        },
+        {
+          "id": 146,
+          "nemischa": "parken",
+          "ozbekcha": "mashinani qo‘ymoq, parkovka qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 147,
+          "nemischa": "Achtung",
+          "ozbekcha": "diqqat, ehtiyot bo‘ling",
+          "sinonim": null
+        },
+        {
+          "id": 148,
+          "nemischa": "warum",
+          "ozbekcha": "nima uchun, nega",
+          "sinonim": null
+        },
+        {
+          "id": 149,
+          "nemischa": "erlaubt",
+          "ozbekcha": "ruxsat etilgan, mumkin",
+          "sinonim": null
+        },
+        {
+          "id": 150,
+          "nemischa": "verboten",
+          "ozbekcha": "taqiqlangan, man etilgan",
+          "sinonim": null
+        },
+        {
+          "id": 151,
+          "nemischa": "mitnehmen",
+          "ozbekcha": "o‘zi bilan olib ketmoq",
+          "sinonim": null
+        },
+        {
+          "id": 152,
+          "nemischa": "das Eis",
+          "ozbekcha": "muzqaymoq, muz",
+          "sinonim": null
+        },
+        {
+          "id": 153,
+          "nemischa": "das Gepäck",
+          "ozbekcha": "bagaj, yuk",
+          "sinonim": null
+        },
+        {
+          "id": 154,
+          "nemischa": "abgeben",
+          "ozbekcha": "topshirmoq, berib qo‘ymoq",
+          "sinonim": null
+        },
+        {
+          "id": 155,
+          "nemischa": "benutzen",
+          "ozbekcha": "foydalanmoq, ishlatmoq",
+          "sinonim": null
+        },
+        {
+          "id": 156,
+          "nemischa": "das Hotel",
+          "ozbekcha": "mehmonxona",
+          "sinonim": null
+        },
+        {
+          "id": 157,
+          "nemischa": "die Minute",
+          "ozbekcha": "daqiqa",
+          "sinonim": null
+        },
+        {
+          "id": 158,
+          "nemischa": "der Rundgang",
+          "ozbekcha": "aylanib ko‘rish, ekskursiya",
+          "sinonim": null
+        },
+        {
+          "id": 159,
+          "nemischa": "die Sehenswürdigkeit",
+          "ozbekcha": "diqqatga sazovor joy",
+          "sinonim": null
+        },
+        {
+          "id": 160,
+          "nemischa": "beginnen",
+          "ozbekcha": "boshlamoq",
+          "sinonim": null
+        },
+        {
+          "id": 161,
+          "nemischa": "der Einkauf",
+          "ozbekcha": "xarid, savdo-sotiq",
+          "sinonim": null
+        },
+        {
+          "id": 162,
+          "nemischa": "berühmt",
+          "ozbekcha": "mashhur, taniqli",
+          "sinonim": null
+        },
+        {
+          "id": 163,
+          "nemischa": "der Einwohner",
+          "ozbekcha": "aholi, yashovchi",
+          "sinonim": null
+        },
+        {
+          "id": 164,
+          "nemischa": "der Stadtplan",
+          "ozbekcha": "shahar xaritasi",
+          "sinonim": null
+        },
+        {
+          "id": 165,
+          "nemischa": "besuchen",
+          "ozbekcha": "ziyorat qilmoq, borib ko‘rmoq",
+          "sinonim": null
+        },
+        {
+          "id": 166,
+          "nemischa": "die Geburt",
+          "ozbekcha": "tug‘ilish, tavallud",
+          "sinonim": null
+        },
+        {
+          "id": 167,
+          "nemischa": "die Ermäßigung",
+          "ozbekcha": "chegirma, imtiyoz",
+          "sinonim": null
+        },
+        {
+          "id": 168,
+          "nemischa": "die Senioren",
+          "ozbekcha": "keksalar, yoshi ulug‘lar",
+          "sinonim": null
+        },
+        {
+          "id": 169,
+          "nemischa": "die Oper",
+          "ozbekcha": "opera, opera teatri",
+          "sinonim": null
+        },
+        {
+          "id": 170,
+          "nemischa": "besichtigen",
+          "ozbekcha": "tomosha qilib chiqmoq, ko‘zdan kechirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 171,
+          "nemischa": "die Führung",
+          "ozbekcha": "gid bilan ekskursiya, yo‘riqnoma",
+          "sinonim": null
+        },
+        {
+          "id": 172,
+          "nemischa": "der Dom",
+          "ozbekcha": "katta sobor, bosh cherkov",
+          "sinonim": null
+        },
+        {
+          "id": 173,
+          "nemischa": "paar",
+          "ozbekcha": "bir-ikki, bir nechta",
+          "sinonim": null
+        },
+        {
+          "id": 174,
+          "nemischa": "der Schritt",
+          "ozbekcha": "qadam",
+          "sinonim": null
+        },
+        {
+          "id": 175,
+          "nemischa": "das Gebäude",
+          "ozbekcha": "bino, imorat",
+          "sinonim": null
+        },
+        {
+          "id": 176,
+          "nemischa": "der Eintritt",
+          "ozbekcha": "kirish, kirish haqi",
+          "sinonim": null
+        },
+        {
+          "id": 177,
+          "nemischa": "die Auskunft",
+          "ozbekcha": "ma’lumot, axborot",
+          "sinonim": null
+        },
+        {
+          "id": 178,
+          "nemischa": "das Zentrum",
+          "ozbekcha": "markaz",
+          "sinonim": null
+        },
+        {
+          "id": 179,
+          "nemischa": "inklusive",
+          "ozbekcha": "ichiga olgan, qo‘shilgan",
+          "sinonim": null
+        },
+        {
+          "id": 180,
+          "nemischa": "kostenlos",
+          "ozbekcha": "bepul, tekin",
+          "sinonim": null
+        },
+        {
+          "id": 181,
+          "nemischa": "das Ergebnis",
+          "ozbekcha": "natija, yakun",
+          "sinonim": null
+        },
+        {
+          "id": 182,
+          "nemischa": "die Altstadt",
+          "ozbekcha": "eski shahar, tarixiy markaz",
+          "sinonim": null
+        },
+        {
+          "id": 183,
+          "nemischa": "der See",
+          "ozbekcha": "ko‘l",
+          "sinonim": null
+        },
+        {
+          "id": 184,
+          "nemischa": "das WC",
+          "ozbekcha": "hojatxona",
+          "sinonim": null
+        },
+        {
+          "id": 185,
+          "nemischa": "die Klimaanlage",
+          "ozbekcha": "konditsioner, havo sovutgich",
+          "sinonim": null
+        },
+        {
+          "id": 186,
+          "nemischa": "das Frühstück",
+          "ozbekcha": "nonushta",
+          "sinonim": null
+        },
+        {
+          "id": 187,
+          "nemischa": "die Lage",
+          "ozbekcha": "joylashuv, o‘rin",
+          "sinonim": null
+        },
+        {
+          "id": 188,
+          "nemischa": "zentral",
+          "ozbekcha": "markaziy, markazda joylashgan",
+          "sinonim": null
+        },
+        {
+          "id": 189,
+          "nemischa": "der Blick",
+          "ozbekcha": "manzara, ko‘rinish",
+          "sinonim": null
+        },
+        {
+          "id": 190,
+          "nemischa": "die Terrasse",
+          "ozbekcha": "ayvon, ochiq maydoncha",
+          "sinonim": null
+        },
+        {
+          "id": 191,
+          "nemischa": "historisch",
+          "ozbekcha": "tarixiy, qadimiy",
+          "sinonim": null
+        },
+        {
+          "id": 192,
+          "nemischa": "das Schwimmbad",
+          "ozbekcha": "suzish havzasi, basseyn",
+          "sinonim": null
+        },
+        {
+          "id": 193,
+          "nemischa": "die Haltestelle",
+          "ozbekcha": "bekat, to‘xtash joyi",
+          "sinonim": null
+        },
+        {
+          "id": 194,
+          "nemischa": "buchen",
+          "ozbekcha": "band qilmoq, buyurtma bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 195,
+          "nemischa": "das Doppelzimmer",
+          "ozbekcha": "ikki kishilik xona",
+          "sinonim": null
+        },
+        {
+          "id": 196,
+          "nemischa": "das Einzelzimmer",
+          "ozbekcha": "bir kishilik xona",
+          "sinonim": null
+        },
+        {
+          "id": 197,
+          "nemischa": "der Gast",
+          "ozbekcha": "mehmon",
+          "sinonim": null
+        },
+        {
+          "id": 198,
+          "nemischa": "der Wunsch",
+          "ozbekcha": "istak, xohish",
+          "sinonim": null
+        },
+        {
+          "id": 199,
+          "nemischa": "der Nichtraucher",
+          "ozbekcha": "chekmaydigan kishi",
+          "sinonim": null
+        },
+        {
+          "id": 200,
+          "nemischa": "die Ankunft",
+          "ozbekcha": "yetib kelish, kelish",
+          "sinonim": null
+        },
+        {
+          "id": 201,
+          "nemischa": "die Rezeption",
+          "ozbekcha": "mehmonxona qabulxonasi",
+          "sinonim": null
+        },
+        {
+          "id": 202,
+          "nemischa": "fertig sein",
+          "ozbekcha": "tayyor bo‘lmoq, bitgan bo‘lmoq",
+          "sinonim": null
+        },
+        {
+          "id": 203,
+          "nemischa": "wiederholen",
+          "ozbekcha": "takrorlamoq, qaytarmoq",
+          "sinonim": null
+        },
+        {
+          "id": 204,
+          "nemischa": "der Rahm",
+          "ozbekcha": "qaymoq, sut qaymog‘i",
+          "sinonim": null
+        },
+        {
+          "id": 205,
+          "nemischa": "die Vollpension",
+          "ozbekcha": "to‘liq pansion (kuniga uch mahal ovqat)",
+          "sinonim": null
+        },
+        {
+          "id": 206,
+          "nemischa": "die Halbpension",
+          "ozbekcha": "yarim pansion (odatda nonushta va kechki ovqat)",
+          "sinonim": null
+        },
+        {
+          "id": 207,
+          "nemischa": "reservieren",
+          "ozbekcha": "oldindan band qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 208,
+          "nemischa": "der Schlüssel",
+          "ozbekcha": "kalit",
+          "sinonim": null
+        },
+        {
+          "id": 209,
+          "nemischa": "der Lift",
+          "ozbekcha": "lift, ko‘targich",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 10,
+      "mavzu": "Gesundheit und Krankheit",
+      "sozlar_soni": 82,
+      "sozlar": [
+        {
+          "id": 210,
+          "nemischa": "die Notaufnahme",
+          "ozbekcha": "shoshilinch tibbiy yordam bo‘limi",
+          "sinonim": null
+        },
+        {
+          "id": 211,
+          "nemischa": "das Auge",
+          "ozbekcha": "ko‘z",
+          "sinonim": null
+        },
+        {
+          "id": 212,
+          "nemischa": "wehtun",
+          "ozbekcha": "og‘rimoq, og‘riq bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 213,
+          "nemischa": "der Unfall",
+          "ozbekcha": "baxtsiz hodisa, avariya",
+          "sinonim": null
+        },
+        {
+          "id": 214,
+          "nemischa": "der Doktor",
+          "ozbekcha": "doktor, shifokor",
+          "sinonim": null
+        },
+        {
+          "id": 215,
+          "nemischa": "der Schmerz",
+          "ozbekcha": "og‘riq, azob",
+          "sinonim": null
+        },
+        {
+          "id": 216,
+          "nemischa": "sollen",
+          "ozbekcha": "kerak, lozim (maslahat/buyruq)",
+          "sinonim": null
+        },
+        {
+          "id": 217,
+          "nemischa": "das Mädchen",
+          "ozbekcha": "qiz bola, qizaloq",
+          "sinonim": null
+        },
+        {
+          "id": 218,
+          "nemischa": "schlimm",
+          "ozbekcha": "yomon, og‘ir, jiddiy",
+          "sinonim": null
+        },
+        {
+          "id": 219,
+          "nemischa": "geben",
+          "ozbekcha": "bermoq, taqdim etmoq",
+          "sinonim": null
+        },
+        {
+          "id": 220,
+          "nemischa": "die Tablette",
+          "ozbekcha": "tabletka, dori donasi",
+          "sinonim": null
+        },
+        {
+          "id": 221,
+          "nemischa": "beide",
+          "ozbekcha": "ikkalasi, har ikkisi",
+          "sinonim": null
+        },
+        {
+          "id": 222,
+          "nemischa": "lustig",
+          "ozbekcha": "quvnoq, kulgili",
+          "sinonim": null
+        },
+        {
+          "id": 223,
+          "nemischa": "das Bein",
+          "ozbekcha": "oyoq",
+          "sinonim": null
+        },
+        {
+          "id": 224,
+          "nemischa": "das Haar",
+          "ozbekcha": "soch, tuk",
+          "sinonim": null
+        },
+        {
+          "id": 225,
+          "nemischa": "das Ohr",
+          "ozbekcha": "quloq",
+          "sinonim": null
+        },
+        {
+          "id": 226,
+          "nemischa": "der Arm",
+          "ozbekcha": "qo‘l, bilak",
+          "sinonim": null
+        },
+        {
+          "id": 227,
+          "nemischa": "der Bauch",
+          "ozbekcha": "qorin, qursoq",
+          "sinonim": null
+        },
+        {
+          "id": 228,
+          "nemischa": "der Finger",
+          "ozbekcha": "barmoq",
+          "sinonim": null
+        },
+        {
+          "id": 229,
+          "nemischa": "der Fuß",
+          "ozbekcha": "oyoq panjasi, oyoq",
+          "sinonim": null
+        },
+        {
+          "id": 230,
+          "nemischa": "der Hals",
+          "ozbekcha": "bo‘yin, tomoq",
+          "sinonim": null
+        },
+        {
+          "id": 231,
+          "nemischa": "der Kopf",
+          "ozbekcha": "bosh",
+          "sinonim": null
+        },
+        {
+          "id": 232,
+          "nemischa": "der Rücken",
+          "ozbekcha": "orqa, bel",
+          "sinonim": null
+        },
+        {
+          "id": 233,
+          "nemischa": "die Brust",
+          "ozbekcha": "ko‘krak",
+          "sinonim": null
+        },
+        {
+          "id": 234,
+          "nemischa": "die Hand",
+          "ozbekcha": "qo‘l, kaft",
+          "sinonim": null
+        },
+        {
+          "id": 235,
+          "nemischa": "die Nase",
+          "ozbekcha": "burun",
+          "sinonim": null
+        },
+        {
+          "id": 236,
+          "nemischa": "der Mund",
+          "ozbekcha": "og‘iz",
+          "sinonim": null
+        },
+        {
+          "id": 237,
+          "nemischa": "sein",
+          "ozbekcha": "uning (erkak jinsidagi egalik olmoshi)",
+          "sinonim": null
+        },
+        {
+          "id": 238,
+          "nemischa": "ihr",
+          "ozbekcha": "uning (ayol) / ularning",
+          "sinonim": null
+        },
+        {
+          "id": 239,
+          "nemischa": "der Zahn",
+          "ozbekcha": "tish",
+          "sinonim": null
+        },
+        {
+          "id": 240,
+          "nemischa": "krank",
+          "ozbekcha": "kasal, betob",
+          "sinonim": null
+        },
+        {
+          "id": 241,
+          "nemischa": "informieren",
+          "ozbekcha": "xabardor qilmoq, ma’lum qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 242,
+          "nemischa": "ausfallen",
+          "ozbekcha": "bekor bo‘lmoq, bo‘lmay qolmoq",
+          "sinonim": null
+        },
+        {
+          "id": 243,
+          "nemischa": "das Lied",
+          "ozbekcha": "qo‘shiq",
+          "sinonim": null
+        },
+        {
+          "id": 244,
+          "nemischa": "die Nachricht",
+          "ozbekcha": "xabar, yangilik",
+          "sinonim": null
+        },
+        {
+          "id": 245,
+          "nemischa": "der Kuss",
+          "ozbekcha": "bo‘sa, o‘pich",
+          "sinonim": null
+        },
+        {
+          "id": 246,
+          "nemischa": "euer",
+          "ozbekcha": "sizlarning, senlarning",
+          "sinonim": null
+        },
+        {
+          "id": 247,
+          "nemischa": "gesund",
+          "ozbekcha": "sog‘lom, salomat",
+          "sinonim": null
+        },
+        {
+          "id": 248,
+          "nemischa": "hoffentlich",
+          "ozbekcha": "umid qilamanki, xudo xohlasa",
+          "sinonim": null
+        },
+        {
+          "id": 249,
+          "nemischa": "der / die Bekannte",
+          "ozbekcha": "tanish (erkak / ayol)",
+          "sinonim": null
+        },
+        {
+          "id": 250,
+          "nemischa": "die Medizin",
+          "ozbekcha": "dori, tibbiyot",
+          "sinonim": null
+        },
+        {
+          "id": 251,
+          "nemischa": "trainieren",
+          "ozbekcha": "mashq qilmoq, shug‘ullanmoq",
+          "sinonim": null
+        },
+        {
+          "id": 252,
+          "nemischa": "der Husten",
+          "ozbekcha": "yo‘tal",
+          "sinonim": null
+        },
+        {
+          "id": 253,
+          "nemischa": "die Salbe",
+          "ozbekcha": "malham, surtma dori",
+          "sinonim": null
+        },
+        {
+          "id": 254,
+          "nemischa": "verwenden",
+          "ozbekcha": "ishlatmoq, foydalanmoq",
+          "sinonim": null
+        },
+        {
+          "id": 255,
+          "nemischa": "die Gesundheit",
+          "ozbekcha": "sog‘liq, salomatlik",
+          "sinonim": null
+        },
+        {
+          "id": 256,
+          "nemischa": "tun",
+          "ozbekcha": "qilmoq, bajarmoq",
+          "sinonim": null
+        },
+        {
+          "id": 257,
+          "nemischa": "das Fieber",
+          "ozbekcha": "isitma, harorat",
+          "sinonim": null
+        },
+        {
+          "id": 258,
+          "nemischa": "der Schnupfen",
+          "ozbekcha": "tumov, shamollash",
+          "sinonim": null
+        },
+        {
+          "id": 259,
+          "nemischa": "der Wald",
+          "ozbekcha": "o‘rmon",
+          "sinonim": null
+        },
+        {
+          "id": 260,
+          "nemischa": "dick",
+          "ozbekcha": "semiz, yo‘g‘on, qalin",
+          "sinonim": null
+        },
+        {
+          "id": 261,
+          "nemischa": "die Leute",
+          "ozbekcha": "odamlar, xalq",
+          "sinonim": null
+        },
+        {
+          "id": 262,
+          "nemischa": "nichts",
+          "ozbekcha": "hech narsa",
+          "sinonim": null
+        },
+        {
+          "id": 263,
+          "nemischa": "aufpassen",
+          "ozbekcha": "ehtiyot bo‘lmoq, qarab turmoq",
+          "sinonim": null
+        },
+        {
+          "id": 264,
+          "nemischa": "das Fitness-Studio",
+          "ozbekcha": "fitnes zali, sport klubi",
+          "sinonim": null
+        },
+        {
+          "id": 265,
+          "nemischa": "der Kursleiter / die Kursleiterin",
+          "ozbekcha": "kurs rahbari, o‘qituvchi",
+          "sinonim": null
+        },
+        {
+          "id": 266,
+          "nemischa": "ruhig",
+          "ozbekcha": "tinch, sokin, xotirjam",
+          "sinonim": null
+        },
+        {
+          "id": 267,
+          "nemischa": "beobachten",
+          "ozbekcha": "kuzatmoq, nazorat qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 268,
+          "nemischa": "der Bauernhof",
+          "ozbekcha": "fermer xo‘jaligi, dehqon hovlisi",
+          "sinonim": null
+        },
+        {
+          "id": 269,
+          "nemischa": "die Gruppe",
+          "ozbekcha": "guruh, jamoa",
+          "sinonim": null
+        },
+        {
+          "id": 270,
+          "nemischa": "der Mensch",
+          "ozbekcha": "inson, odam",
+          "sinonim": null
+        },
+        {
+          "id": 271,
+          "nemischa": "laufen",
+          "ozbekcha": "yugurmoq, yurmoq",
+          "sinonim": null
+        },
+        {
+          "id": 272,
+          "nemischa": "der Spaziergang",
+          "ozbekcha": "sayr, piyoda yurish",
+          "sinonim": null
+        },
+        {
+          "id": 273,
+          "nemischa": "gegen",
+          "ozbekcha": "qarshi, ...ga qarshi",
+          "sinonim": null
+        },
+        {
+          "id": 274,
+          "nemischa": "doppelt",
+          "ozbekcha": "ikki baravar, qo‘sh",
+          "sinonim": null
+        },
+        {
+          "id": 275,
+          "nemischa": "das Müsli",
+          "ozbekcha": "myusli, yorma va meva aralashmasi",
+          "sinonim": null
+        },
+        {
+          "id": 276,
+          "nemischa": "der Inhalt",
+          "ozbekcha": "mazmun, ichidagi narsa",
+          "sinonim": null
+        },
+        {
+          "id": 277,
+          "nemischa": "der Absender",
+          "ozbekcha": "jo‘natuvchi",
+          "sinonim": null
+        },
+        {
+          "id": 278,
+          "nemischa": "der Ort",
+          "ozbekcha": "joy, manzil",
+          "sinonim": null
+        },
+        {
+          "id": 279,
+          "nemischa": "der Empfänger",
+          "ozbekcha": "oluvchi, qabul qiluvchi",
+          "sinonim": null
+        },
+        {
+          "id": 280,
+          "nemischa": "die Anrede",
+          "ozbekcha": "murojaat, salomlashish qismi",
+          "sinonim": null
+        },
+        {
+          "id": 281,
+          "nemischa": "das Datum",
+          "ozbekcha": "sana",
+          "sinonim": null
+        },
+        {
+          "id": 282,
+          "nemischa": "der Zug",
+          "ozbekcha": "poyezd, temiryo‘l transporti",
+          "sinonim": null
+        },
+        {
+          "id": 283,
+          "nemischa": "der Kilometer",
+          "ozbekcha": "kilometr",
+          "sinonim": null
+        },
+        {
+          "id": 284,
+          "nemischa": "die (Arzt-)Praxis",
+          "ozbekcha": "shifokor qabuli, xususiy klinika",
+          "sinonim": null
+        },
+        {
+          "id": 285,
+          "nemischa": "vereinbaren",
+          "ozbekcha": "kelishib belgilamoq, tayinlamoq",
+          "sinonim": null
+        },
+        {
+          "id": 286,
+          "nemischa": "ändern",
+          "ozbekcha": "o‘zgartirmoq, almashtirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 287,
+          "nemischa": "absagen",
+          "ozbekcha": "bekor qilmoq, rad etmoq",
+          "sinonim": null
+        },
+        {
+          "id": 288,
+          "nemischa": "vorbeikommen",
+          "ozbekcha": "kirib o‘tmoq, yo‘qlab kelmoq",
+          "sinonim": null
+        },
+        {
+          "id": 289,
+          "nemischa": "die Ordnung",
+          "ozbekcha": "tartib, qoida",
+          "sinonim": null
+        },
+        {
+          "id": 290,
+          "nemischa": "in Ordnung",
+          "ozbekcha": "yaxshi, joyida, hammasi joyida",
+          "sinonim": null
+        },
+        {
+          "id": 291,
+          "nemischa": "dringend",
+          "ozbekcha": "shoshilinch, juda zarur",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 11,
+      "mavzu": "In der Stadt unterwegs",
+      "sozlar_soni": 77,
+      "sozlar": [
+        {
+          "id": 292,
+          "nemischa": "die Werkstatt",
+          "ozbekcha": "ustaxona, ta’mirlash joyi",
+          "sinonim": null
+        },
+        {
+          "id": 293,
+          "nemischa": "die Apotheke",
+          "ozbekcha": "dorixona",
+          "sinonim": null
+        },
+        {
+          "id": 294,
+          "nemischa": "die S-Bahn",
+          "ozbekcha": "shahar atrofi elektr poyezdi",
+          "sinonim": null
+        },
+        {
+          "id": 295,
+          "nemischa": "die Autobahn",
+          "ozbekcha": "avtomagistral, katta yo‘l",
+          "sinonim": null
+        },
+        {
+          "id": 296,
+          "nemischa": "die Tankstelle",
+          "ozbekcha": "yoqilg‘i quyish shoxobchasi",
+          "sinonim": null
+        },
+        {
+          "id": 297,
+          "nemischa": "die Brücke",
+          "ozbekcha": "ko‘prik",
+          "sinonim": null
+        },
+        {
+          "id": 298,
+          "nemischa": "die Ampel",
+          "ozbekcha": "svetofor",
+          "sinonim": null
+        },
+        {
+          "id": 299,
+          "nemischa": "rechts",
+          "ozbekcha": "o‘ng tomonga, o‘ngda",
+          "sinonim": null
+        },
+        {
+          "id": 300,
+          "nemischa": "geradeaus",
+          "ozbekcha": "to‘g‘riga, ro‘paraga",
+          "sinonim": null
+        },
+        {
+          "id": 301,
+          "nemischa": "links",
+          "ozbekcha": "chap tomonga, chapda",
+          "sinonim": null
+        },
+        {
+          "id": 302,
+          "nemischa": "selbst",
+          "ozbekcha": "o‘zi, shaxsan",
+          "sinonim": null
+        },
+        {
+          "id": 303,
+          "nemischa": "zumachen",
+          "ozbekcha": "yopmoq, berkitmoq",
+          "sinonim": null
+        },
+        {
+          "id": 304,
+          "nemischa": "der Weg",
+          "ozbekcha": "yo‘l, yo‘nalish",
+          "sinonim": null
+        },
+        {
+          "id": 305,
+          "nemischa": "schnell",
+          "ozbekcha": "tez, ildam",
+          "sinonim": null
+        },
+        {
+          "id": 306,
+          "nemischa": "bedeuten",
+          "ozbekcha": "anglatmoq, ma’no bildirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 307,
+          "nemischa": "okay",
+          "ozbekcha": "xo‘p, yaxshi, mayli",
+          "sinonim": null
+        },
+        {
+          "id": 308,
+          "nemischa": "der Bahnhof",
+          "ozbekcha": "vokzal, temiryo‘l bekati",
+          "sinonim": null
+        },
+        {
+          "id": 309,
+          "nemischa": "die Metzgerei",
+          "ozbekcha": "qassobxona, go‘sht do‘koni",
+          "sinonim": null
+        },
+        {
+          "id": 310,
+          "nemischa": "die Schule",
+          "ozbekcha": "maktab",
+          "sinonim": null
+        },
+        {
+          "id": 311,
+          "nemischa": "der Kindergarten",
+          "ozbekcha": "bolalar bog‘chasi",
+          "sinonim": null
+        },
+        {
+          "id": 312,
+          "nemischa": "die Post",
+          "ozbekcha": "pochta, pochta bo‘limi",
+          "sinonim": null
+        },
+        {
+          "id": 313,
+          "nemischa": "die Nähe",
+          "ozbekcha": "yaqinlik, atrof",
+          "sinonim": null
+        },
+        {
+          "id": 314,
+          "nemischa": "in der Nähe",
+          "ozbekcha": "yaqinida, yon-atrofida",
+          "sinonim": null
+        },
+        {
+          "id": 315,
+          "nemischa": "fremd",
+          "ozbekcha": "begona, notanish",
+          "sinonim": null
+        },
+        {
+          "id": 316,
+          "nemischa": "fliegen",
+          "ozbekcha": "uchmoq, samolyotda bormoq",
+          "sinonim": null
+        },
+        {
+          "id": 317,
+          "nemischa": "das Flugzeug",
+          "ozbekcha": "samolyot",
+          "sinonim": null
+        },
+        {
+          "id": 318,
+          "nemischa": "die Straßenbahn",
+          "ozbekcha": "tramvay",
+          "sinonim": null
+        },
+        {
+          "id": 319,
+          "nemischa": "das Taxi",
+          "ozbekcha": "taksi",
+          "sinonim": null
+        },
+        {
+          "id": 320,
+          "nemischa": "wohin",
+          "ozbekcha": "qayerga, qay tomonga",
+          "sinonim": null
+        },
+        {
+          "id": 321,
+          "nemischa": "weit",
+          "ozbekcha": "uzoq, olis",
+          "sinonim": null
+        },
+        {
+          "id": 322,
+          "nemischa": "der Hauptbahnhof",
+          "ozbekcha": "markaziy vokzal",
+          "sinonim": null
+        },
+        {
+          "id": 323,
+          "nemischa": "die Station",
+          "ozbekcha": "bekat, stansiya",
+          "sinonim": null
+        },
+        {
+          "id": 324,
+          "nemischa": "der Lkw",
+          "ozbekcha": "yuk mashinasi, fura",
+          "sinonim": null
+        },
+        {
+          "id": 325,
+          "nemischa": "stehen",
+          "ozbekcha": "turmoq, tik turmoq",
+          "sinonim": null
+        },
+        {
+          "id": 326,
+          "nemischa": "der Kiosk",
+          "ozbekcha": "kiosk, kichik savdo do‘koni",
+          "sinonim": null
+        },
+        {
+          "id": 327,
+          "nemischa": "die Buchhandlung",
+          "ozbekcha": "kitob do‘koni",
+          "sinonim": null
+        },
+        {
+          "id": 328,
+          "nemischa": "sitzen",
+          "ozbekcha": "o‘tirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 329,
+          "nemischa": "die Bücherei",
+          "ozbekcha": "kutubxona",
+          "sinonim": null
+        },
+        {
+          "id": 330,
+          "nemischa": "die Bäckerei",
+          "ozbekcha": "nonvoyxona, novvoy do‘koni",
+          "sinonim": null
+        },
+        {
+          "id": 331,
+          "nemischa": "der Baum",
+          "ozbekcha": "daraxt",
+          "sinonim": null
+        },
+        {
+          "id": 332,
+          "nemischa": "die Bank",
+          "ozbekcha": "skameyka; bank",
+          "sinonim": null
+        },
+        {
+          "id": 333,
+          "nemischa": "an",
+          "ozbekcha": "yonida, ...da (tegib turgan)",
+          "sinonim": null
+        },
+        {
+          "id": 334,
+          "nemischa": "auf",
+          "ozbekcha": "ustida, ...ga (ustiga)",
+          "sinonim": null
+        },
+        {
+          "id": 335,
+          "nemischa": "hinter",
+          "ozbekcha": "orqasida, ortida",
+          "sinonim": null
+        },
+        {
+          "id": 336,
+          "nemischa": "über",
+          "ozbekcha": "ustida, yuqorisida",
+          "sinonim": null
+        },
+        {
+          "id": 337,
+          "nemischa": "unter",
+          "ozbekcha": "ostida, tagida",
+          "sinonim": null
+        },
+        {
+          "id": 338,
+          "nemischa": "zwischen",
+          "ozbekcha": "orasida, o‘rtasida",
+          "sinonim": null
+        },
+        {
+          "id": 339,
+          "nemischa": "neben",
+          "ozbekcha": "yonida, biqinida",
+          "sinonim": null
+        },
+        {
+          "id": 340,
+          "nemischa": "die Fußgängerzone",
+          "ozbekcha": "piyodalar hududi, piyodalar ko‘chasi",
+          "sinonim": null
+        },
+        {
+          "id": 341,
+          "nemischa": "holen",
+          "ozbekcha": "olib kelmoq, borib olmoq",
+          "sinonim": null
+        },
+        {
+          "id": 342,
+          "nemischa": "das Geschäft",
+          "ozbekcha": "do‘kon, savdo joyi",
+          "sinonim": null
+        },
+        {
+          "id": 343,
+          "nemischa": "die Konferenz",
+          "ozbekcha": "konferensiya, yig‘ilish",
+          "sinonim": null
+        },
+        {
+          "id": 344,
+          "nemischa": "das Stadion",
+          "ozbekcha": "stadion, sport maydoni",
+          "sinonim": null
+        },
+        {
+          "id": 345,
+          "nemischa": "der Kunde / die Kundin",
+          "ozbekcha": "mijoz, xaridor",
+          "sinonim": null
+        },
+        {
+          "id": 346,
+          "nemischa": "kopieren",
+          "ozbekcha": "nusxa ko‘chirmoq, kopiya qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 347,
+          "nemischa": "die DVD",
+          "ozbekcha": "DVD disk",
+          "sinonim": null
+        },
+        {
+          "id": 348,
+          "nemischa": "ausleihen",
+          "ozbekcha": "qarzga olmoq, vaqtincha olib turmoq",
+          "sinonim": null
+        },
+        {
+          "id": 349,
+          "nemischa": "vorne",
+          "ozbekcha": "oldinda, old tomonda",
+          "sinonim": null
+        },
+        {
+          "id": 350,
+          "nemischa": "hinten",
+          "ozbekcha": "orqada, orqa tomonda",
+          "sinonim": null
+        },
+        {
+          "id": 351,
+          "nemischa": "drüben",
+          "ozbekcha": "narigi tomonda, u yoqda",
+          "sinonim": null
+        },
+        {
+          "id": 352,
+          "nemischa": "die Ecke",
+          "ozbekcha": "burchak, chorraha burchagi",
+          "sinonim": null
+        },
+        {
+          "id": 353,
+          "nemischa": "unterwegs",
+          "ozbekcha": "yo‘lda, safarda",
+          "sinonim": null
+        },
+        {
+          "id": 354,
+          "nemischa": "abfahren",
+          "ozbekcha": "jo‘nab ketmoq, yo‘lga chiqmoq",
+          "sinonim": null
+        },
+        {
+          "id": 355,
+          "nemischa": "das Gleis",
+          "ozbekcha": "temiryo‘l izi, platforma yo‘li",
+          "sinonim": null
+        },
+        {
+          "id": 356,
+          "nemischa": "einsteigen",
+          "ozbekcha": "transportga chiqmoq",
+          "sinonim": null
+        },
+        {
+          "id": 357,
+          "nemischa": "die Verspätung",
+          "ozbekcha": "kechikish, ushlanib qolish",
+          "sinonim": null
+        },
+        {
+          "id": 358,
+          "nemischa": "ankommen",
+          "ozbekcha": "yetib kelmoq",
+          "sinonim": null
+        },
+        {
+          "id": 359,
+          "nemischa": "umsteigen",
+          "ozbekcha": "boshqa transportga o‘tmoq",
+          "sinonim": null
+        },
+        {
+          "id": 360,
+          "nemischa": "aussteigen",
+          "ozbekcha": "transportdan tushmoq",
+          "sinonim": null
+        },
+        {
+          "id": 361,
+          "nemischa": "direkt",
+          "ozbekcha": "to‘g‘ridan-to‘g‘ri, bevosita",
+          "sinonim": null
+        },
+        {
+          "id": 362,
+          "nemischa": "der Schalter",
+          "ozbekcha": "kassa oynasi, xizmat peshtaxtasi",
+          "sinonim": null
+        },
+        {
+          "id": 363,
+          "nemischa": "der Bahnsteig",
+          "ozbekcha": "platforma, perron",
+          "sinonim": null
+        },
+        {
+          "id": 364,
+          "nemischa": "achten",
+          "ozbekcha": "e’tibor bermoq, diqqat qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 365,
+          "nemischa": "die Durchsage",
+          "ozbekcha": "ovozli e’lon, xabar",
+          "sinonim": null
+        },
+        {
+          "id": 366,
+          "nemischa": "der Anschluss",
+          "ozbekcha": "ulanish, keyingi transport",
+          "sinonim": null
+        },
+        {
+          "id": 367,
+          "nemischa": "hin und zurück",
+          "ozbekcha": "borib-kelish, ikki tomonga",
+          "sinonim": null
+        },
+        {
+          "id": 368,
+          "nemischa": "der Fahrplan",
+          "ozbekcha": "qatnov jadvali",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 12,
+      "mavzu": "Kundenservice",
+      "sozlar_soni": 62,
+      "sozlar": [
+        {
+          "id": 369,
+          "nemischa": "die Tasche",
+          "ozbekcha": "sumka, xalta",
+          "sinonim": null
+        },
+        {
+          "id": 370,
+          "nemischa": "die Tüte",
+          "ozbekcha": "paket, qog‘oz/plastik xalta",
+          "sinonim": null
+        },
+        {
+          "id": 371,
+          "nemischa": "die Rechnung",
+          "ozbekcha": "hisob, chek, hisob-faktura",
+          "sinonim": null
+        },
+        {
+          "id": 372,
+          "nemischa": "der Verkäufer / die Verkäuferin",
+          "ozbekcha": "sotuvchi",
+          "sinonim": null
+        },
+        {
+          "id": 373,
+          "nemischa": "kaputt",
+          "ozbekcha": "buzuq, ishdan chiqqan",
+          "sinonim": null
+        },
+        {
+          "id": 374,
+          "nemischa": "reparieren",
+          "ozbekcha": "ta’mirlamoq, tuzatmoq",
+          "sinonim": null
+        },
+        {
+          "id": 375,
+          "nemischa": "sauer",
+          "ozbekcha": "jahli chiqqan, achchiqlangan; nordon",
+          "sinonim": null
+        },
+        {
+          "id": 376,
+          "nemischa": "unfreundlich",
+          "ozbekcha": "xushmuomala emas, qo‘pol",
+          "sinonim": null
+        },
+        {
+          "id": 377,
+          "nemischa": "normal",
+          "ozbekcha": "oddiy, me’yoriy",
+          "sinonim": null
+        },
+        {
+          "id": 378,
+          "nemischa": "die Kleider",
+          "ozbekcha": "kiyimlar, liboslar",
+          "sinonim": null
+        },
+        {
+          "id": 379,
+          "nemischa": "die Reparatur",
+          "ozbekcha": "ta’mir, tuzatish",
+          "sinonim": null
+        },
+        {
+          "id": 380,
+          "nemischa": "nähen",
+          "ozbekcha": "tikmoq",
+          "sinonim": null
+        },
+        {
+          "id": 381,
+          "nemischa": "das Mittagessen",
+          "ozbekcha": "tushlik, kunduzgi ovqat",
+          "sinonim": null
+        },
+        {
+          "id": 382,
+          "nemischa": "verkaufen",
+          "ozbekcha": "sotmoq",
+          "sinonim": null
+        },
+        {
+          "id": 383,
+          "nemischa": "die Kamera",
+          "ozbekcha": "kamera, fotoapparat",
+          "sinonim": null
+        },
+        {
+          "id": 384,
+          "nemischa": "das Modell",
+          "ozbekcha": "model, rusum",
+          "sinonim": null
+        },
+        {
+          "id": 385,
+          "nemischa": "die Garantie",
+          "ozbekcha": "kafolat",
+          "sinonim": null
+        },
+        {
+          "id": 386,
+          "nemischa": "vorbei- / vorbeibringen",
+          "ozbekcha": "olib kelib bermoq, olib o‘tmoq",
+          "sinonim": null
+        },
+        {
+          "id": 387,
+          "nemischa": "zurückgeben",
+          "ozbekcha": "qaytarib bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 388,
+          "nemischa": "anmachen",
+          "ozbekcha": "yoqmoq, ishga tushirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 389,
+          "nemischa": "die Tür",
+          "ozbekcha": "eshik",
+          "sinonim": null
+        },
+        {
+          "id": 390,
+          "nemischa": "zumachen",
+          "ozbekcha": "yopmoq, berkitmoq",
+          "sinonim": null
+        },
+        {
+          "id": 391,
+          "nemischa": "das Fenster",
+          "ozbekcha": "deraza, rom",
+          "sinonim": null
+        },
+        {
+          "id": 392,
+          "nemischa": "aufmachen",
+          "ozbekcha": "ochmoq",
+          "sinonim": null
+        },
+        {
+          "id": 393,
+          "nemischa": "das Papier",
+          "ozbekcha": "qog‘oz",
+          "sinonim": null
+        },
+        {
+          "id": 394,
+          "nemischa": "der Drucker",
+          "ozbekcha": "printer, chop etish qurilmasi",
+          "sinonim": null
+        },
+        {
+          "id": 395,
+          "nemischa": "das Licht",
+          "ozbekcha": "chiroq, yorug‘lik",
+          "sinonim": null
+        },
+        {
+          "id": 396,
+          "nemischa": "die Bitte",
+          "ozbekcha": "iltimos, o‘tinich",
+          "sinonim": null
+        },
+        {
+          "id": 397,
+          "nemischa": "empfehlen",
+          "ozbekcha": "tavsiya qilmoq, maslahat bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 398,
+          "nemischa": "das Institut",
+          "ozbekcha": "institut, ilmiy muassasa",
+          "sinonim": null
+        },
+        {
+          "id": 399,
+          "nemischa": "der Flug",
+          "ozbekcha": "parvoz, uchish",
+          "sinonim": null
+        },
+        {
+          "id": 400,
+          "nemischa": "Bescheid sagen / geben",
+          "ozbekcha": "xabar bermoq, ma’lum qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 401,
+          "nemischa": "gründlich",
+          "ozbekcha": "puxta, yaxshilab",
+          "sinonim": null
+        },
+        {
+          "id": 402,
+          "nemischa": "die Banküberweisung",
+          "ozbekcha": "bank o‘tkazmasi, pul o‘tkazish",
+          "sinonim": null
+        },
+        {
+          "id": 403,
+          "nemischa": "die Mailbox",
+          "ozbekcha": "ovozli pochta qutisi",
+          "sinonim": null
+        },
+        {
+          "id": 404,
+          "nemischa": "der Fehler",
+          "ozbekcha": "xato, nuqson",
+          "sinonim": null
+        },
+        {
+          "id": 405,
+          "nemischa": "zurückrufen",
+          "ozbekcha": "qayta qo‘ng‘iroq qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 406,
+          "nemischa": "die Hilfe",
+          "ozbekcha": "yordam, ko‘mak",
+          "sinonim": null
+        },
+        {
+          "id": 407,
+          "nemischa": "das Ausland",
+          "ozbekcha": "xorij, chet el",
+          "sinonim": null
+        },
+        {
+          "id": 408,
+          "nemischa": "der Flughafen",
+          "ozbekcha": "aeroport",
+          "sinonim": null
+        },
+        {
+          "id": 409,
+          "nemischa": "sparen",
+          "ozbekcha": "tejamoq, pul yig‘moq",
+          "sinonim": null
+        },
+        {
+          "id": 410,
+          "nemischa": "die Kaffeemaschine",
+          "ozbekcha": "qahva mashinasi",
+          "sinonim": null
+        },
+        {
+          "id": 411,
+          "nemischa": "das Zeugnis",
+          "ozbekcha": "guvohnoma, baholar varaqasi",
+          "sinonim": null
+        },
+        {
+          "id": 412,
+          "nemischa": "das Dokument",
+          "ozbekcha": "hujjat",
+          "sinonim": null
+        },
+        {
+          "id": 413,
+          "nemischa": "reinigen",
+          "ozbekcha": "tozalamoq, poklamoq",
+          "sinonim": null
+        },
+        {
+          "id": 414,
+          "nemischa": "die Reinigung",
+          "ozbekcha": "tozalash, kimyoviy tozalash xizmati",
+          "sinonim": null
+        },
+        {
+          "id": 415,
+          "nemischa": "putzen",
+          "ozbekcha": "tozalamoq, artmoq",
+          "sinonim": null
+        },
+        {
+          "id": 416,
+          "nemischa": "das Dach",
+          "ozbekcha": "tom, bino tomi",
+          "sinonim": null
+        },
+        {
+          "id": 417,
+          "nemischa": "der Mitarbeiter / die Mitarbeiterin",
+          "ozbekcha": "xodim, ishchi",
+          "sinonim": null
+        },
+        {
+          "id": 418,
+          "nemischa": "die Übersetzung",
+          "ozbekcha": "tarjima",
+          "sinonim": null
+        },
+        {
+          "id": 419,
+          "nemischa": "bestellen",
+          "ozbekcha": "buyurtma bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 420,
+          "nemischa": "die Nudel",
+          "ozbekcha": "makaron, ugra",
+          "sinonim": null
+        },
+        {
+          "id": 421,
+          "nemischa": "das Gericht",
+          "ozbekcha": "taom, ovqat; sud",
+          "sinonim": null
+        },
+        {
+          "id": 422,
+          "nemischa": "günstig",
+          "ozbekcha": "arzon, qulay narxli",
+          "sinonim": null
+        },
+        {
+          "id": 423,
+          "nemischa": "genießen",
+          "ozbekcha": "bahramand bo‘lmoq, rohatlanmoq",
+          "sinonim": null
+        },
+        {
+          "id": 424,
+          "nemischa": "das Terminal",
+          "ozbekcha": "terminal, aeroport/vokzal majmuasi",
+          "sinonim": null
+        },
+        {
+          "id": 425,
+          "nemischa": "die Freude",
+          "ozbekcha": "quvonch, shodlik",
+          "sinonim": null
+        },
+        {
+          "id": 426,
+          "nemischa": "das Ersatzteil",
+          "ozbekcha": "ehtiyot qism",
+          "sinonim": null
+        },
+        {
+          "id": 427,
+          "nemischa": "das Lager",
+          "ozbekcha": "ombor, zaxira joyi",
+          "sinonim": null
+        },
+        {
+          "id": 428,
+          "nemischa": "die Beratung",
+          "ozbekcha": "maslahat, maslahat xizmati",
+          "sinonim": null
+        },
+        {
+          "id": 429,
+          "nemischa": "der Snack",
+          "ozbekcha": "yengil tamaddi, gazak",
+          "sinonim": null
+        },
+        {
+          "id": 430,
+          "nemischa": "die Laune",
+          "ozbekcha": "kayfiyat",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 13,
+      "mavzu": "Neue Kleider",
+      "sozlar_soni": 69,
+      "sozlar": [
+        {
+          "id": 431,
+          "nemischa": "die Jacke",
+          "ozbekcha": "kurtka, kamzul",
+          "sinonim": null
+        },
+        {
+          "id": 432,
+          "nemischa": "der Mantel",
+          "ozbekcha": "palto, ustki kiyim",
+          "sinonim": null
+        },
+        {
+          "id": 433,
+          "nemischa": "dünn",
+          "ozbekcha": "yupqa, ingichka",
+          "sinonim": null
+        },
+        {
+          "id": 434,
+          "nemischa": "passen",
+          "ozbekcha": "mos kelmoq, yarashmoq",
+          "sinonim": null
+        },
+        {
+          "id": 435,
+          "nemischa": "allein",
+          "ozbekcha": "yolg‘iz, bir o‘zi",
+          "sinonim": null
+        },
+        {
+          "id": 436,
+          "nemischa": "die Kleidung",
+          "ozbekcha": "kiyim-kechak, liboslar",
+          "sinonim": null
+        },
+        {
+          "id": 437,
+          "nemischa": "die Bluse",
+          "ozbekcha": "bluzka, kofta",
+          "sinonim": null
+        },
+        {
+          "id": 438,
+          "nemischa": "das T-Shirt",
+          "ozbekcha": "futbolka",
+          "sinonim": null
+        },
+        {
+          "id": 439,
+          "nemischa": "der Schuh",
+          "ozbekcha": "oyoq kiyim, tufli",
+          "sinonim": null
+        },
+        {
+          "id": 440,
+          "nemischa": "die Hose",
+          "ozbekcha": "shim",
+          "sinonim": null
+        },
+        {
+          "id": 441,
+          "nemischa": "der Rock",
+          "ozbekcha": "yubka",
+          "sinonim": null
+        },
+        {
+          "id": 442,
+          "nemischa": "das Kleid",
+          "ozbekcha": "ko‘ylak, libos",
+          "sinonim": null
+        },
+        {
+          "id": 443,
+          "nemischa": "der Stiefel",
+          "ozbekcha": "etik, qo‘njli oyoq kiyim",
+          "sinonim": null
+        },
+        {
+          "id": 444,
+          "nemischa": "der Pullover",
+          "ozbekcha": "sviter, jemper",
+          "sinonim": null
+        },
+        {
+          "id": 445,
+          "nemischa": "die Socke",
+          "ozbekcha": "paypoq",
+          "sinonim": null
+        },
+        {
+          "id": 446,
+          "nemischa": "der Strumpf",
+          "ozbekcha": "paypoq, uzun paypoq",
+          "sinonim": null
+        },
+        {
+          "id": 447,
+          "nemischa": "die Jeans",
+          "ozbekcha": "jinsi shim",
+          "sinonim": null
+        },
+        {
+          "id": 448,
+          "nemischa": "das Tuch",
+          "ozbekcha": "ro‘mol, mato",
+          "sinonim": null
+        },
+        {
+          "id": 449,
+          "nemischa": "das Hemd",
+          "ozbekcha": "ko‘ylak (erkaklar ko‘ylagi)",
+          "sinonim": null
+        },
+        {
+          "id": 450,
+          "nemischa": "der Anzug",
+          "ozbekcha": "kostyum",
+          "sinonim": null
+        },
+        {
+          "id": 451,
+          "nemischa": "die Sonnenbrille",
+          "ozbekcha": "quyosh ko‘zoynagi",
+          "sinonim": null
+        },
+        {
+          "id": 452,
+          "nemischa": "langweilig",
+          "ozbekcha": "zerikarli, qiziqarsiz",
+          "sinonim": null
+        },
+        {
+          "id": 453,
+          "nemischa": "der Regenschirm",
+          "ozbekcha": "soyabon",
+          "sinonim": null
+        },
+        {
+          "id": 454,
+          "nemischa": "perfekt",
+          "ozbekcha": "mukammal, a’lo",
+          "sinonim": null
+        },
+        {
+          "id": 455,
+          "nemischa": "stehen",
+          "ozbekcha": "yarashmoq, mos tushmoq; turmoq",
+          "sinonim": null
+        },
+        {
+          "id": 456,
+          "nemischa": "die Bratwurst",
+          "ozbekcha": "qovurilgan kolbasa",
+          "sinonim": null
+        },
+        {
+          "id": 457,
+          "nemischa": "die Landschaft",
+          "ozbekcha": "manzara, tabiat ko‘rinishi",
+          "sinonim": null
+        },
+        {
+          "id": 458,
+          "nemischa": "der Berg",
+          "ozbekcha": "tog‘",
+          "sinonim": null
+        },
+        {
+          "id": 459,
+          "nemischa": "das Dorf",
+          "ozbekcha": "qishloq",
+          "sinonim": null
+        },
+        {
+          "id": 460,
+          "nemischa": "die Nordsee",
+          "ozbekcha": "Shimoliy dengiz",
+          "sinonim": null
+        },
+        {
+          "id": 461,
+          "nemischa": "der Strand",
+          "ozbekcha": "sohil, plyaj",
+          "sinonim": null
+        },
+        {
+          "id": 462,
+          "nemischa": "das Meer",
+          "ozbekcha": "dengiz",
+          "sinonim": null
+        },
+        {
+          "id": 463,
+          "nemischa": "der Hafen",
+          "ozbekcha": "bandargoh, port",
+          "sinonim": null
+        },
+        {
+          "id": 464,
+          "nemischa": "besser",
+          "ozbekcha": "yaxshiroq",
+          "sinonim": null
+        },
+        {
+          "id": 465,
+          "nemischa": "am besten",
+          "ozbekcha": "eng yaxshi",
+          "sinonim": null
+        },
+        {
+          "id": 466,
+          "nemischa": "der Steward / die Stewardess",
+          "ozbekcha": "bort kuzatuvchisi",
+          "sinonim": null
+        },
+        {
+          "id": 467,
+          "nemischa": "die Uniform",
+          "ozbekcha": "forma, maxsus kiyim",
+          "sinonim": null
+        },
+        {
+          "id": 468,
+          "nemischa": "gehören",
+          "ozbekcha": "tegishli bo‘lmoq, qarashli bo‘lmoq",
+          "sinonim": null
+        },
+        {
+          "id": 469,
+          "nemischa": "sich anziehen",
+          "ozbekcha": "kiyinmoq",
+          "sinonim": null
+        },
+        {
+          "id": 470,
+          "nemischa": "am liebsten",
+          "ozbekcha": "eng yoqtirib, eng ma’qul ko‘rib",
+          "sinonim": null
+        },
+        {
+          "id": 471,
+          "nemischa": "tragen",
+          "ozbekcha": "kiymoq, taqmoq; ko‘tarmoq",
+          "sinonim": null
+        },
+        {
+          "id": 472,
+          "nemischa": "wunderschön",
+          "ozbekcha": "juda chiroyli, go‘zal",
+          "sinonim": null
+        },
+        {
+          "id": 473,
+          "nemischa": "das Jogging",
+          "ozbekcha": "yugurish, yengil yugurish mashqi",
+          "sinonim": null
+        },
+        {
+          "id": 474,
+          "nemischa": "mehr",
+          "ozbekcha": "ko‘proq, yana",
+          "sinonim": null
+        },
+        {
+          "id": 475,
+          "nemischa": "am meisten",
+          "ozbekcha": "eng ko‘p",
+          "sinonim": null
+        },
+        {
+          "id": 476,
+          "nemischa": "der Witz",
+          "ozbekcha": "hazil, latifa",
+          "sinonim": null
+        },
+        {
+          "id": 477,
+          "nemischa": "total",
+          "ozbekcha": "juda, nihoyatda",
+          "sinonim": null
+        },
+        {
+          "id": 478,
+          "nemischa": "dies-",
+          "ozbekcha": "bu, mana bu",
+          "sinonim": null
+        },
+        {
+          "id": 479,
+          "nemischa": "der Koffer",
+          "ozbekcha": "chamadon",
+          "sinonim": null
+        },
+        {
+          "id": 480,
+          "nemischa": "der Wochentag",
+          "ozbekcha": "hafta kuni",
+          "sinonim": null
+        },
+        {
+          "id": 481,
+          "nemischa": "mögen",
+          "ozbekcha": "yoqtirmoq, xush ko‘rmoq",
+          "sinonim": null
+        },
+        {
+          "id": 482,
+          "nemischa": "das Erdgeschoss",
+          "ozbekcha": "birinchi qavat (yer sathi)",
+          "sinonim": null
+        },
+        {
+          "id": 483,
+          "nemischa": "das Obergeschoss",
+          "ozbekcha": "yuqori qavat",
+          "sinonim": null
+        },
+        {
+          "id": 484,
+          "nemischa": "das Untergeschoss",
+          "ozbekcha": "pastki qavat, yerto‘la qavati",
+          "sinonim": null
+        },
+        {
+          "id": 485,
+          "nemischa": "der Ausgang",
+          "ozbekcha": "chiqish joyi, chiqish eshigi",
+          "sinonim": null
+        },
+        {
+          "id": 486,
+          "nemischa": "der Eingang",
+          "ozbekcha": "kirish joyi, eshik",
+          "sinonim": null
+        },
+        {
+          "id": 487,
+          "nemischa": "die Drogerie",
+          "ozbekcha": "maishiy kimyo va kosmetika do‘koni",
+          "sinonim": null
+        },
+        {
+          "id": 488,
+          "nemischa": "die Kosmetik",
+          "ozbekcha": "kosmetika, pardoz vositalari",
+          "sinonim": null
+        },
+        {
+          "id": 489,
+          "nemischa": "die Uhr",
+          "ozbekcha": "soat",
+          "sinonim": null
+        },
+        {
+          "id": 490,
+          "nemischa": "der Schmuck",
+          "ozbekcha": "taqinchoq, zeb-ziynat",
+          "sinonim": null
+        },
+        {
+          "id": 491,
+          "nemischa": "die Zeitschrift",
+          "ozbekcha": "jurnal, davriy nashr",
+          "sinonim": null
+        },
+        {
+          "id": 492,
+          "nemischa": "das Geschirr",
+          "ozbekcha": "idish-tovoq",
+          "sinonim": null
+        },
+        {
+          "id": 493,
+          "nemischa": "die Ware",
+          "ozbekcha": "tovar, mahsulot",
+          "sinonim": null
+        },
+        {
+          "id": 494,
+          "nemischa": "das Spiel",
+          "ozbekcha": "o‘yin",
+          "sinonim": null
+        },
+        {
+          "id": 495,
+          "nemischa": "die Seife",
+          "ozbekcha": "sovun",
+          "sinonim": null
+        },
+        {
+          "id": 496,
+          "nemischa": "die Zahnbürste",
+          "ozbekcha": "tish cho‘tkasi",
+          "sinonim": null
+        },
+        {
+          "id": 497,
+          "nemischa": "die Zahnpasta",
+          "ozbekcha": "tish pastasi",
+          "sinonim": null
+        },
+        {
+          "id": 498,
+          "nemischa": "die Größe",
+          "ozbekcha": "o‘lcham, razmer",
+          "sinonim": null
+        },
+        {
+          "id": 499,
+          "nemischa": "anprobieren",
+          "ozbekcha": "kiyib ko‘rmoq",
+          "sinonim": null
+        }
+      ]
+    },
+    {
+      "dars": 14,
+      "mavzu": "Feste",
+      "sozlar_soni": 76,
+      "sozlar": [
+        {
+          "id": 500,
+          "nemischa": "das Ende",
+          "ozbekcha": "oxir, yakun",
+          "sinonim": null
+        },
+        {
+          "id": 501,
+          "nemischa": "der Geburtstag",
+          "ozbekcha": "tug‘ilgan kun",
+          "sinonim": null
+        },
+        {
+          "id": 502,
+          "nemischa": "schenken",
+          "ozbekcha": "sovg‘a qilmoq, hadya etmoq",
+          "sinonim": null
+        },
+        {
+          "id": 503,
+          "nemischa": "traurig",
+          "ozbekcha": "xafa, g‘amgin",
+          "sinonim": null
+        },
+        {
+          "id": 504,
+          "nemischa": "erzählen",
+          "ozbekcha": "hikoya qilmoq, aytib bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 505,
+          "nemischa": "feiern",
+          "ozbekcha": "nishonlamoq, bayram qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 506,
+          "nemischa": "der Abschied",
+          "ozbekcha": "xayrlashuv, vidolashuv",
+          "sinonim": null
+        },
+        {
+          "id": 507,
+          "nemischa": "wünschen",
+          "ozbekcha": "tilamoq, istak bildirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 508,
+          "nemischa": "das Glück",
+          "ozbekcha": "baxt, omad",
+          "sinonim": null
+        },
+        {
+          "id": 509,
+          "nemischa": "der Glückwunsch",
+          "ozbekcha": "tabrik, qutlov",
+          "sinonim": null
+        },
+        {
+          "id": 510,
+          "nemischa": "herzlichen Glückwunsch",
+          "ozbekcha": "samimiy tabriklayman, chin dildan qutlayman",
+          "sinonim": null
+        },
+        {
+          "id": 511,
+          "nemischa": "der Januar",
+          "ozbekcha": "yanvar",
+          "sinonim": null
+        },
+        {
+          "id": 512,
+          "nemischa": "der Februar",
+          "ozbekcha": "fevral",
+          "sinonim": null
+        },
+        {
+          "id": 513,
+          "nemischa": "der März",
+          "ozbekcha": "mart",
+          "sinonim": null
+        },
+        {
+          "id": 514,
+          "nemischa": "der April",
+          "ozbekcha": "aprel",
+          "sinonim": null
+        },
+        {
+          "id": 515,
+          "nemischa": "der Mai",
+          "ozbekcha": "may",
+          "sinonim": null
+        },
+        {
+          "id": 516,
+          "nemischa": "der Juni",
+          "ozbekcha": "iyun",
+          "sinonim": null
+        },
+        {
+          "id": 517,
+          "nemischa": "der Juli",
+          "ozbekcha": "iyul",
+          "sinonim": null
+        },
+        {
+          "id": 518,
+          "nemischa": "der August",
+          "ozbekcha": "avgust",
+          "sinonim": null
+        },
+        {
+          "id": 519,
+          "nemischa": "der September",
+          "ozbekcha": "sentabr",
+          "sinonim": null
+        },
+        {
+          "id": 520,
+          "nemischa": "der Oktober",
+          "ozbekcha": "oktabr",
+          "sinonim": null
+        },
+        {
+          "id": 521,
+          "nemischa": "der November",
+          "ozbekcha": "noyabr",
+          "sinonim": null
+        },
+        {
+          "id": 522,
+          "nemischa": "der Dezember",
+          "ozbekcha": "dekabr",
+          "sinonim": null
+        },
+        {
+          "id": 523,
+          "nemischa": "der Valentinstag",
+          "ozbekcha": "Valentin kuni, sevishganlar kuni",
+          "sinonim": null
+        },
+        {
+          "id": 524,
+          "nemischa": "der Karneval",
+          "ozbekcha": "karnaval, bayram sayli",
+          "sinonim": null
+        },
+        {
+          "id": 525,
+          "nemischa": "die Veranstaltung",
+          "ozbekcha": "tadbir, anjuman",
+          "sinonim": null
+        },
+        {
+          "id": 526,
+          "nemischa": "die Jahreszeit",
+          "ozbekcha": "fasl, yil fasli",
+          "sinonim": null
+        },
+        {
+          "id": 527,
+          "nemischa": "die Umfrage",
+          "ozbekcha": "so‘rovnoma, so‘rov",
+          "sinonim": null
+        },
+        {
+          "id": 528,
+          "nemischa": "mitmachen",
+          "ozbekcha": "ishtirok etmoq, qatnashmoq",
+          "sinonim": null
+        },
+        {
+          "id": 529,
+          "nemischa": "der Feiertag",
+          "ozbekcha": "bayram kuni, dam olish kuni",
+          "sinonim": null
+        },
+        {
+          "id": 530,
+          "nemischa": "die Grußkarte",
+          "ozbekcha": "tabriknoma, otkritka",
+          "sinonim": null
+        },
+        {
+          "id": 531,
+          "nemischa": "lieb",
+          "ozbekcha": "mehribon, aziz, yoqimli",
+          "sinonim": null
+        },
+        {
+          "id": 532,
+          "nemischa": "lieb haben",
+          "ozbekcha": "yaxshi ko‘rmoq, mehr qo‘ymoq",
+          "sinonim": null
+        },
+        {
+          "id": 533,
+          "nemischa": "das Geschenk",
+          "ozbekcha": "sovg‘a, hadya",
+          "sinonim": null
+        },
+        {
+          "id": 534,
+          "nemischa": "(sich) lieben",
+          "ozbekcha": "sevmoq, yaxshi ko‘rmoq",
+          "sinonim": null
+        },
+        {
+          "id": 535,
+          "nemischa": "der Nachtisch",
+          "ozbekcha": "shirinlik, desert",
+          "sinonim": null
+        },
+        {
+          "id": 536,
+          "nemischa": "der Laptop",
+          "ozbekcha": "noutbuk, ko‘chma kompyuter",
+          "sinonim": null
+        },
+        {
+          "id": 537,
+          "nemischa": "schmutzig",
+          "ozbekcha": "iflos, kir",
+          "sinonim": null
+        },
+        {
+          "id": 538,
+          "nemischa": "waschen",
+          "ozbekcha": "yuvmoq",
+          "sinonim": null
+        },
+        {
+          "id": 539,
+          "nemischa": "denn",
+          "ozbekcha": "chunki, negaki",
+          "sinonim": null
+        },
+        {
+          "id": 540,
+          "nemischa": "die Feier",
+          "ozbekcha": "bayram, tantana, ziyofat",
+          "sinonim": null
+        },
+        {
+          "id": 541,
+          "nemischa": "organisieren",
+          "ozbekcha": "tashkil qilmoq, uyushtirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 542,
+          "nemischa": "Bescheid geben",
+          "ozbekcha": "xabar bermoq, ma’lum qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 543,
+          "nemischa": "die Einladung",
+          "ozbekcha": "taklifnoma, taklif",
+          "sinonim": null
+        },
+        {
+          "id": 544,
+          "nemischa": "werden",
+          "ozbekcha": "bo‘lmoq, aylanmoq",
+          "sinonim": null
+        },
+        {
+          "id": 545,
+          "nemischa": "einladen",
+          "ozbekcha": "taklif qilmoq, chaqirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 546,
+          "nemischa": "sich freuen",
+          "ozbekcha": "xursand bo‘lmoq, quvonmoq",
+          "sinonim": null
+        },
+        {
+          "id": 547,
+          "nemischa": "der Nachbar / die Nachbarin",
+          "ozbekcha": "qo‘shni",
+          "sinonim": null
+        },
+        {
+          "id": 548,
+          "nemischa": "öffnen",
+          "ozbekcha": "ochmoq",
+          "sinonim": null
+        },
+        {
+          "id": 549,
+          "nemischa": "die Saison",
+          "ozbekcha": "mavsum, fasl",
+          "sinonim": null
+        },
+        {
+          "id": 550,
+          "nemischa": "der Grill",
+          "ozbekcha": "gril, mangal",
+          "sinonim": null
+        },
+        {
+          "id": 551,
+          "nemischa": "herzlich",
+          "ozbekcha": "samimiy, chin dildan",
+          "sinonim": null
+        },
+        {
+          "id": 552,
+          "nemischa": "das Fest",
+          "ozbekcha": "bayram, tantana",
+          "sinonim": null
+        },
+        {
+          "id": 553,
+          "nemischa": "sorgen",
+          "ozbekcha": "g‘amxo‘rlik qilmoq; ta’minlamoq",
+          "sinonim": null
+        },
+        {
+          "id": 554,
+          "nemischa": "re-",
+          "ozbekcha": "qayta, yana (so‘z yasovchi old qo‘shimcha)",
+          "sinonim": null
+        },
+        {
+          "id": 555,
+          "nemischa": "anmelden (sich)",
+          "ozbekcha": "ro‘yxatdan o‘tmoq, qayd qilmoq",
+          "sinonim": null
+        },
+        {
+          "id": 556,
+          "nemischa": "bitten",
+          "ozbekcha": "iltimos qilmoq, so‘ramoq",
+          "sinonim": null
+        },
+        {
+          "id": 557,
+          "nemischa": "die Unterschrift",
+          "ozbekcha": "imzo",
+          "sinonim": null
+        },
+        {
+          "id": 558,
+          "nemischa": "Ostern",
+          "ozbekcha": "Pasxa bayrami",
+          "sinonim": null
+        },
+        {
+          "id": 559,
+          "nemischa": "Silvester",
+          "ozbekcha": "Yangi yil arafasi (31-dekabr)",
+          "sinonim": null
+        },
+        {
+          "id": 560,
+          "nemischa": "das Neujahr",
+          "ozbekcha": "Yangi yil",
+          "sinonim": null
+        },
+        {
+          "id": 561,
+          "nemischa": "verstecken (sich)",
+          "ozbekcha": "yashirmoq, berkinmoq",
+          "sinonim": null
+        },
+        {
+          "id": 562,
+          "nemischa": "der Heilige Abend",
+          "ozbekcha": "Rojdestvo arafasi (24-dekabr)",
+          "sinonim": null
+        },
+        {
+          "id": 563,
+          "nemischa": "anzünden",
+          "ozbekcha": "yoqmoq (sham, olov)",
+          "sinonim": null
+        },
+        {
+          "id": 564,
+          "nemischa": "die Kerze",
+          "ozbekcha": "sham",
+          "sinonim": null
+        },
+        {
+          "id": 565,
+          "nemischa": "zurückkommen",
+          "ozbekcha": "qaytib kelmoq",
+          "sinonim": null
+        },
+        {
+          "id": 566,
+          "nemischa": "auspacken",
+          "ozbekcha": "o‘ramidan chiqarmoq, ochmoq",
+          "sinonim": null
+        },
+        {
+          "id": 567,
+          "nemischa": "der Bart",
+          "ozbekcha": "soqol",
+          "sinonim": null
+        },
+        {
+          "id": 568,
+          "nemischa": "der Sack",
+          "ozbekcha": "qop, xalta",
+          "sinonim": null
+        },
+        {
+          "id": 569,
+          "nemischa": "vorlesen",
+          "ozbekcha": "ovoz chiqarib o‘qib bermoq",
+          "sinonim": null
+        },
+        {
+          "id": 570,
+          "nemischa": "vorher",
+          "ozbekcha": "oldin, avval",
+          "sinonim": null
+        },
+        {
+          "id": 571,
+          "nemischa": "stellen",
+          "ozbekcha": "qo‘ymoq, joylashtirmoq",
+          "sinonim": null
+        },
+        {
+          "id": 572,
+          "nemischa": "die Hochzeit",
+          "ozbekcha": "to‘y, nikoh marosimi",
+          "sinonim": null
+        },
+        {
+          "id": 573,
+          "nemischa": "der Jahrestag",
+          "ozbekcha": "yillik sana, yubiley",
+          "sinonim": null
+        },
+        {
+          "id": 574,
+          "nemischa": "der Geburtstag",
+          "ozbekcha": "tug‘ilgan kun",
+          "sinonim": null
+        },
+        {
+          "id": 575,
+          "nemischa": "Weihnachten",
+          "ozbekcha": "Rojdestvo bayrami",
+          "sinonim": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5945 @@
+{
+  "daraja": "A1",
+  "kitob": "Arena A1 – Training zur Prüfung Goethe-Zertifikat A1: Fit in Deutsch 1 (Wortliste)",
+  "jami_testlar": 10,
+  "jami_sozlar": 653,
+  "testlar": [
+    {
+      "test": 1,
+      "sozlar_soni": 72,
+      "sozlar": [
+        {
+          "id": 1,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "der Winterschlussverkauf",
+          "ozbekcha": "qishki mavsumiy chegirma (savdo)",
+          "misol": null
+        },
+        {
+          "id": 2,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "die Mitte",
+          "ozbekcha": "o‘rta, o‘rtasi",
+          "misol": "von Mitte …"
+        },
+        {
+          "id": 3,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "das Schuhgeschäft, -e",
+          "ozbekcha": "oyoq kiyim do‘koni",
+          "misol": null
+        },
+        {
+          "id": 4,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "unglaublich",
+          "ozbekcha": "aql bovar qilmas, hayratlanarli",
+          "misol": null
+        },
+        {
+          "id": 5,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "wahr",
+          "ozbekcha": "rost, haqiqiy",
+          "misol": null
+        },
+        {
+          "id": 6,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "modisch",
+          "ozbekcha": "zamonaviy, modaga mos",
+          "misol": null
+        },
+        {
+          "id": 7,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "schick",
+          "ozbekcha": "chiroyli, didli, bashang",
+          "misol": null
+        },
+        {
+          "id": 8,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "der Damenstiefel, -",
+          "ozbekcha": "ayollar etigi",
+          "misol": null
+        },
+        {
+          "id": 9,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "der Sportschuh, -e",
+          "ozbekcha": "sport poyabzali, krossovka",
+          "misol": null
+        },
+        {
+          "id": 10,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "die Marke, -n",
+          "ozbekcha": "brend, marka",
+          "misol": null
+        },
+        {
+          "id": 11,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "ab …",
+          "ozbekcha": "…dan boshlab",
+          "misol": null
+        },
+        {
+          "id": 12,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "der Babyschuh, -e",
+          "ozbekcha": "chaqaloqlar poyabzali",
+          "misol": null
+        },
+        {
+          "id": 13,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "der Traum, \"-e",
+          "ozbekcha": "orzu, tush",
+          "misol": null
+        },
+        {
+          "id": 14,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "raus",
+          "ozbekcha": "tashqariga (chiqib ketishi kerak)",
+          "misol": null
+        },
+        {
+          "id": 15,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 1",
+          "nemischa": "müssen",
+          "ozbekcha": "kerak bo‘lmoq, majbur bo‘lmoq",
+          "misol": "Alle Schuhe müssen raus!"
+        },
+        {
+          "id": 16,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Hunde- und Katzensalon, -s",
+          "ozbekcha": "it va mushuklar go‘zallik saloni",
+          "misol": null
+        },
+        {
+          "id": 17,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "das Tier, -e",
+          "ozbekcha": "hayvon",
+          "misol": null
+        },
+        {
+          "id": 18,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Liebling, -e",
+          "ozbekcha": "sevimli (jonivor/kishi)",
+          "misol": null
+        },
+        {
+          "id": 19,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Schnitt, -e",
+          "ozbekcha": "kesish, soch/jun olish",
+          "misol": null
+        },
+        {
+          "id": 20,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "das Bad",
+          "ozbekcha": "cho‘milish, vanna",
+          "misol": null
+        },
+        {
+          "id": 21,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "sich kümmern um + Akkusativ",
+          "ozbekcha": "…ga g‘amxo‘rlik qilmoq, qaramoq",
+          "misol": null
+        },
+        {
+          "id": 22,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "lieb",
+          "ozbekcha": "yoqimli, mehribon, aziz",
+          "misol": null
+        },
+        {
+          "id": 23,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Vierbeiner, -",
+          "ozbekcha": "to‘rt oyoqli (hayvon)",
+          "misol": null
+        },
+        {
+          "id": 24,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "ob … oder …",
+          "ozbekcha": "…mi yoki …mi",
+          "misol": null
+        },
+        {
+          "id": 25,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "pflegen",
+          "ozbekcha": "parvarish qilmoq",
+          "misol": null
+        },
+        {
+          "id": 26,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "das Kleintier, -e",
+          "ozbekcha": "kichik uy hayvoni",
+          "misol": null
+        },
+        {
+          "id": 27,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "außerdem",
+          "ozbekcha": "bundan tashqari, yana",
+          "misol": null
+        },
+        {
+          "id": 28,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "das Team, -s",
+          "ozbekcha": "jamoa",
+          "misol": null
+        },
+        {
+          "id": 29,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "ab/holen",
+          "ozbekcha": "borib olib kelmoq",
+          "misol": null
+        },
+        {
+          "id": 30,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Kunde, -n",
+          "ozbekcha": "mijoz, xaridor",
+          "misol": null
+        },
+        {
+          "id": 31,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "der Besuch, -e",
+          "ozbekcha": "tashrif, borish",
+          "misol": null
+        },
+        {
+          "id": 32,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "bezahlen",
+          "ozbekcha": "to‘lamoq",
+          "misol": null
+        },
+        {
+          "id": 33,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "an/rufen",
+          "ozbekcha": "qo‘ng‘iroq qilmoq",
+          "misol": null
+        },
+        {
+          "id": 34,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 16,
+          "qism": "Anzeige 2",
+          "nemischa": "einfach",
+          "ozbekcha": "oddiy; shunchaki",
+          "misol": "Ruft einfach mal an!"
+        },
+        {
+          "id": 35,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Einzelkind, -er",
+          "ozbekcha": "yolg‘iz farzand",
+          "misol": null
+        },
+        {
+          "id": 36,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "schlimm",
+          "ozbekcha": "yomon, og‘ir",
+          "misol": "Das ist nicht so schlimm."
+        },
+        {
+          "id": 37,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Kleiderschrank, \"-e",
+          "ozbekcha": "kiyim shkafi",
+          "misol": null
+        },
+        {
+          "id": 38,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Klamotten (Plural!)",
+          "ozbekcha": "kiyim-kechak (so‘zlashuv)",
+          "misol": null
+        },
+        {
+          "id": 39,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Sache, -n",
+          "ozbekcha": "narsa, buyum",
+          "misol": null
+        },
+        {
+          "id": 40,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "an/ziehen",
+          "ozbekcha": "kiymoq",
+          "misol": "Sachen zum Anziehen"
+        },
+        {
+          "id": 41,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Kleid, -er",
+          "ozbekcha": "ko‘ylak, libos",
+          "misol": null
+        },
+        {
+          "id": 42,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "schenken",
+          "ozbekcha": "sovg‘a qilmoq",
+          "misol": null
+        },
+        {
+          "id": 43,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 1",
+          "nemischa": "super",
+          "ozbekcha": "ajoyib, zo‘r",
+          "misol": null
+        },
+        {
+          "id": 44,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "beide",
+          "ozbekcha": "ikkalasi",
+          "misol": null
+        },
+        {
+          "id": 45,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Second-Hand-Mode",
+          "ozbekcha": "ikkinchi qo‘l (ishlatilgan) kiyim modasi",
+          "misol": null
+        },
+        {
+          "id": 46,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "deshalb",
+          "ozbekcha": "shuning uchun",
+          "misol": null
+        },
+        {
+          "id": 47,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Wochenende, -n",
+          "ozbekcha": "dam olish kunlari",
+          "misol": null
+        },
+        {
+          "id": 48,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Flohmarkt, \"-e",
+          "ozbekcha": "buyum bozori, eski-tuski bozori",
+          "misol": null
+        },
+        {
+          "id": 49,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Mütze, -n",
+          "ozbekcha": "shapka, qalpoq",
+          "misol": null
+        },
+        {
+          "id": 50,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Jeans-Jacke, -n",
+          "ozbekcha": "jinsi kurtka",
+          "misol": null
+        },
+        {
+          "id": 51,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Skateboardfahren",
+          "ozbekcha": "skeytbord uchish",
+          "misol": null
+        },
+        {
+          "id": 52,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 18,
+          "qism": "Beschreibung 2",
+          "nemischa": "toll",
+          "ozbekcha": "zo‘r, ajoyib",
+          "misol": null
+        },
+        {
+          "id": 53,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "der Name, -n",
+          "ozbekcha": "ism, nom",
+          "misol": null
+        },
+        {
+          "id": 54,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "wohnen",
+          "ozbekcha": "yashamoq",
+          "misol": null
+        },
+        {
+          "id": 55,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "suchen",
+          "ozbekcha": "qidirmoq",
+          "misol": null
+        },
+        {
+          "id": 56,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "die E-Mail-Freundin, -nen / der E-Mail-Freund, -e",
+          "ozbekcha": "elektron pochta orqali do‘st (qiz / o‘g‘il)",
+          "misol": null
+        },
+        {
+          "id": 57,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "die Welt",
+          "ozbekcha": "dunyo",
+          "misol": "aus der ganzen Welt"
+        },
+        {
+          "id": 58,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "das Lieblingshobby, -s",
+          "ozbekcha": "sevimli mashg‘ulot",
+          "misol": null
+        },
+        {
+          "id": 59,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "das Shoppen",
+          "ozbekcha": "xarid qilish, do‘kon aylanish",
+          "misol": null
+        },
+        {
+          "id": 60,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "aus/geben",
+          "ozbekcha": "sarflamoq, xarj qilmoq",
+          "misol": null
+        },
+        {
+          "id": 61,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "fast",
+          "ozbekcha": "deyarli",
+          "misol": null
+        },
+        {
+          "id": 62,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "das Taschengeld",
+          "ozbekcha": "cho‘ntak puli",
+          "misol": "fast mein ganzes Taschengeld"
+        },
+        {
+          "id": 63,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "tragen",
+          "ozbekcha": "kiymoq; ko‘tarmoq",
+          "misol": null
+        },
+        {
+          "id": 64,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "der Rock, \"-e",
+          "ozbekcha": "yubka",
+          "misol": null
+        },
+        {
+          "id": 65,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "das Kleid, -er",
+          "ozbekcha": "ko‘ylak",
+          "misol": null
+        },
+        {
+          "id": 66,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "stehen",
+          "ozbekcha": "yarashmoq; turmoq",
+          "misol": null
+        },
+        {
+          "id": 67,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "total",
+          "ozbekcha": "juda, nihoyatda",
+          "misol": "Die stehen mir total!"
+        },
+        {
+          "id": 68,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "hören",
+          "ozbekcha": "eshitmoq, tinglamoq",
+          "misol": null
+        },
+        {
+          "id": 69,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "die Musik",
+          "ozbekcha": "musiqa",
+          "misol": null
+        },
+        {
+          "id": 70,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "die Musiksammlung",
+          "ozbekcha": "musiqa to‘plami",
+          "misol": null
+        },
+        {
+          "id": 71,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "das Tanzen",
+          "ozbekcha": "raqsga tushish",
+          "misol": null
+        },
+        {
+          "id": 72,
+          "bolim": "Schreiben",
+          "sahifa": 22,
+          "qism": null,
+          "nemischa": "bald",
+          "ozbekcha": "tez orada",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 2,
+      "sozlar_soni": 75,
+      "sozlar": [
+        {
+          "id": 73,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "das Museum, Museen",
+          "ozbekcha": "muzey",
+          "misol": null
+        },
+        {
+          "id": 74,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "das Paradies",
+          "ozbekcha": "jannat, ajoyib maskan",
+          "misol": "das Schlecker-Paradies"
+        },
+        {
+          "id": 75,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "für Groß und Klein",
+          "ozbekcha": "katta-yu kichik uchun",
+          "misol": null
+        },
+        {
+          "id": 76,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "die Kakao-Bohne, -n",
+          "ozbekcha": "kakao doni",
+          "misol": null
+        },
+        {
+          "id": 77,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "bestimmt",
+          "ozbekcha": "albatta, shubhasiz",
+          "misol": null
+        },
+        {
+          "id": 78,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "die Lieblingssüßigkeit",
+          "ozbekcha": "sevimli shirinlik",
+          "misol": null
+        },
+        {
+          "id": 79,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "erleben",
+          "ozbekcha": "boshdan kechirmoq, his qilmoq",
+          "misol": null
+        },
+        {
+          "id": 80,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "warten auf + Akkusativ",
+          "ozbekcha": "…ni kutmoq",
+          "misol": "Worauf wartet ihr noch?"
+        },
+        {
+          "id": 81,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "sich fühlen",
+          "ozbekcha": "o‘zini his qilmoq",
+          "misol": "Fühlt euch wie im Paradies!"
+        },
+        {
+          "id": 82,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "der Eintrittspreis, -e",
+          "ozbekcha": "kirish chiptasi narxi",
+          "misol": null
+        },
+        {
+          "id": 83,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "der Begleiter, -",
+          "ozbekcha": "hamroh",
+          "misol": "Begleiter frei"
+        },
+        {
+          "id": 84,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 1",
+          "nemischa": "der Erwachsene, -n",
+          "ozbekcha": "katta yoshli odam",
+          "misol": null
+        },
+        {
+          "id": 85,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "die Leute (Plural!)",
+          "ozbekcha": "odamlar",
+          "misol": "Hallo Leute!"
+        },
+        {
+          "id": 86,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "die Jeans",
+          "ozbekcha": "jinsi shim",
+          "misol": null
+        },
+        {
+          "id": 87,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "langweilig",
+          "ozbekcha": "zerikarli",
+          "misol": null
+        },
+        {
+          "id": 88,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "abgetragen",
+          "ozbekcha": "eskirgan, kiyib bo‘lingan",
+          "misol": null
+        },
+        {
+          "id": 89,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "das Modegeschäft, -e",
+          "ozbekcha": "moda do‘koni",
+          "misol": null
+        },
+        {
+          "id": 90,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "die Kleidung",
+          "ozbekcha": "kiyim-kechak",
+          "misol": null
+        },
+        {
+          "id": 91,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "natürlich",
+          "ozbekcha": "albatta, tabiiy",
+          "misol": null
+        },
+        {
+          "id": 92,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "der Preis, -e",
+          "ozbekcha": "narx",
+          "misol": null
+        },
+        {
+          "id": 93,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "schauen",
+          "ozbekcha": "qaramoq, ko‘rmoq",
+          "misol": "Schaut doch mal vorbei!"
+        },
+        {
+          "id": 94,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "hinter",
+          "ozbekcha": "orqasida",
+          "misol": null
+        },
+        {
+          "id": 95,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "das Rathaus, \"-er",
+          "ozbekcha": "shahar hokimiyati binosi",
+          "misol": null
+        },
+        {
+          "id": 96,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "geöffnet",
+          "ozbekcha": "ochiq",
+          "misol": null
+        },
+        {
+          "id": 97,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "der Modekatalog, -e",
+          "ozbekcha": "moda katalogi",
+          "misol": null
+        },
+        {
+          "id": 98,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "das Internet",
+          "ozbekcha": "internet",
+          "misol": null
+        },
+        {
+          "id": 99,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 34,
+          "qism": "Anzeige 2",
+          "nemischa": "unter",
+          "ozbekcha": "ostida; manzil bo‘yicha (internetda)",
+          "misol": null
+        },
+        {
+          "id": 100,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "nennen",
+          "ozbekcha": "atamoq, chaqirmoq",
+          "misol": "Meine Freunde nennen mich Uschi."
+        },
+        {
+          "id": 101,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "lieben",
+          "ozbekcha": "sevmoq, juda yaxshi ko‘rmoq",
+          "misol": null
+        },
+        {
+          "id": 102,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Winter",
+          "ozbekcha": "qish",
+          "misol": null
+        },
+        {
+          "id": 103,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "besonders",
+          "ozbekcha": "ayniqsa",
+          "misol": null
+        },
+        {
+          "id": 104,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "feiern",
+          "ozbekcha": "nishonlamoq, bayram qilmoq",
+          "misol": null
+        },
+        {
+          "id": 105,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "Weihnachten",
+          "ozbekcha": "Rojdestvo bayrami",
+          "misol": null
+        },
+        {
+          "id": 106,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "zu Hause",
+          "ozbekcha": "uyda",
+          "misol": null
+        },
+        {
+          "id": 107,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "schmücken",
+          "ozbekcha": "bezatmoq",
+          "misol": null
+        },
+        {
+          "id": 108,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Geschwister (Plural!)",
+          "ozbekcha": "aka-uka va opa-singillar",
+          "misol": null
+        },
+        {
+          "id": 109,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "immer",
+          "ozbekcha": "har doim",
+          "misol": null
+        },
+        {
+          "id": 110,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Weihnachtsbaum, \"-e",
+          "ozbekcha": "Rojdestvo archasi",
+          "misol": null
+        },
+        {
+          "id": 111,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "singen",
+          "ozbekcha": "kuylamoq",
+          "misol": null
+        },
+        {
+          "id": 112,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Weihnachtslied, -er",
+          "ozbekcha": "Rojdestvo qo‘shig‘i",
+          "misol": null
+        },
+        {
+          "id": 113,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Onkel, - / (-s)",
+          "ozbekcha": "amaki, tog‘a",
+          "misol": null
+        },
+        {
+          "id": 114,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Tante, -n",
+          "ozbekcha": "amma, xola",
+          "misol": null
+        },
+        {
+          "id": 115,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Festessen",
+          "ozbekcha": "bayram dasturxoni, ziyofat taomi",
+          "misol": null
+        },
+        {
+          "id": 116,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Mitternacht",
+          "ozbekcha": "yarim tun",
+          "misol": null
+        },
+        {
+          "id": 117,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Geschenk, -e",
+          "ozbekcha": "sovg‘a",
+          "misol": null
+        },
+        {
+          "id": 118,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "auf/machen",
+          "ozbekcha": "ochmoq",
+          "misol": null
+        },
+        {
+          "id": 119,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "liegen",
+          "ozbekcha": "yotmoq, joylashmoq",
+          "misol": null
+        },
+        {
+          "id": 120,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Moment, -e",
+          "ozbekcha": "lahza, daqiqa",
+          "misol": null
+        },
+        {
+          "id": 121,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Weihnachtsferien (Plural!)",
+          "ozbekcha": "Rojdestvo ta’tili",
+          "misol": null
+        },
+        {
+          "id": 122,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "bleiben",
+          "ozbekcha": "qolmoq",
+          "misol": null
+        },
+        {
+          "id": 123,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "letztes Jahr",
+          "ozbekcha": "o‘tgan yili",
+          "misol": null
+        },
+        {
+          "id": 124,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "vorletztes Jahr",
+          "ozbekcha": "o‘tgan yildan oldingi yili",
+          "misol": null
+        },
+        {
+          "id": 125,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "woanders",
+          "ozbekcha": "boshqa joyda",
+          "misol": null
+        },
+        {
+          "id": 126,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "fliegen",
+          "ozbekcha": "uchmoq (samolyotda)",
+          "misol": null
+        },
+        {
+          "id": 127,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Meer, -e",
+          "ozbekcha": "dengiz",
+          "misol": null
+        },
+        {
+          "id": 128,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Badeanzug, \"-e",
+          "ozbekcha": "cho‘milish kiyimi",
+          "misol": null
+        },
+        {
+          "id": 129,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Bikini, -s",
+          "ozbekcha": "bikini",
+          "misol": null
+        },
+        {
+          "id": 130,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "warm",
+          "ozbekcha": "iliq, issiq",
+          "misol": null
+        },
+        {
+          "id": 131,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "lustig",
+          "ozbekcha": "quvnoq, kulgili",
+          "misol": "Das wird bestimmt sehr lustig."
+        },
+        {
+          "id": 132,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 36,
+          "qism": "Beschreibung 2",
+          "nemischa": "sich freuen",
+          "ozbekcha": "xursand bo‘lmoq",
+          "misol": "ich freue mich sehr darauf"
+        },
+        {
+          "id": 133,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "leben",
+          "ozbekcha": "yashamoq",
+          "misol": null
+        },
+        {
+          "id": 134,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "seit …",
+          "ozbekcha": "…dan beri",
+          "misol": "seit August"
+        },
+        {
+          "id": 135,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "lernen",
+          "ozbekcha": "o‘rganmoq",
+          "misol": null
+        },
+        {
+          "id": 136,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "leider",
+          "ozbekcha": "afsuski",
+          "misol": null
+        },
+        {
+          "id": 137,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "sich fühlen",
+          "ozbekcha": "o‘zini his qilmoq",
+          "misol": null
+        },
+        {
+          "id": 138,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "nie",
+          "ozbekcha": "hech qachon",
+          "misol": null
+        },
+        {
+          "id": 139,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "allein",
+          "ozbekcha": "yolg‘iz",
+          "misol": "ich fühle mich nie allein"
+        },
+        {
+          "id": 140,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "die Hündin, -nen",
+          "ozbekcha": "urg‘ochi it",
+          "misol": null
+        },
+        {
+          "id": 141,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "zusammen",
+          "ozbekcha": "birga",
+          "misol": null
+        },
+        {
+          "id": 142,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "spazieren gehen",
+          "ozbekcha": "sayr qilmoq",
+          "misol": null
+        },
+        {
+          "id": 143,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "jeden Tag",
+          "ozbekcha": "har kuni",
+          "misol": null
+        },
+        {
+          "id": 144,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "vielleicht",
+          "ozbekcha": "balki, ehtimol",
+          "misol": null
+        },
+        {
+          "id": 145,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "das Haustier, -e",
+          "ozbekcha": "uy hayvoni",
+          "misol": null
+        },
+        {
+          "id": 146,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "schicken",
+          "ozbekcha": "yubormoq",
+          "misol": null
+        },
+        {
+          "id": 147,
+          "bolim": "Schreiben",
+          "sahifa": 40,
+          "qism": null,
+          "nemischa": "die Mail, -s",
+          "ozbekcha": "elektron xat",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 3,
+      "sozlar_soni": 99,
+      "sozlar": [
+        {
+          "id": 148,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "das Gymnasium, Gymnasien",
+          "ozbekcha": "gimnaziya, yuqori maktab",
+          "misol": null
+        },
+        {
+          "id": 149,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "ein/laden",
+          "ozbekcha": "taklif qilmoq",
+          "misol": null
+        },
+        {
+          "id": 150,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "offen",
+          "ozbekcha": "ochiq",
+          "misol": "Tag der offenen Tür"
+        },
+        {
+          "id": 151,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "statt/finden",
+          "ozbekcha": "bo‘lib o‘tmoq",
+          "misol": null
+        },
+        {
+          "id": 152,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Zeit",
+          "ozbekcha": "vaqt",
+          "misol": "um diese Zeit"
+        },
+        {
+          "id": 153,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "das Programm, -e",
+          "ozbekcha": "dastur",
+          "misol": null
+        },
+        {
+          "id": 154,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Begrüßung",
+          "ozbekcha": "salomlashish, kutib olish",
+          "misol": null
+        },
+        {
+          "id": 155,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Information, -en",
+          "ozbekcha": "ma’lumot",
+          "misol": null
+        },
+        {
+          "id": 156,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Fremdsprache, -n",
+          "ozbekcha": "chet tili",
+          "misol": null
+        },
+        {
+          "id": 157,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "Englisch",
+          "ozbekcha": "ingliz tili",
+          "misol": null
+        },
+        {
+          "id": 158,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "Französisch",
+          "ozbekcha": "fransuz tili",
+          "misol": null
+        },
+        {
+          "id": 159,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "Italienisch",
+          "ozbekcha": "italyan tili",
+          "misol": null
+        },
+        {
+          "id": 160,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "der Unterricht",
+          "ozbekcha": "dars, mashg‘ulot",
+          "misol": null
+        },
+        {
+          "id": 161,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "das Hauptfach, \"-er",
+          "ozbekcha": "asosiy fan",
+          "misol": null
+        },
+        {
+          "id": 162,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "Physik",
+          "ozbekcha": "fizika",
+          "misol": null
+        },
+        {
+          "id": 163,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "Mathematik",
+          "ozbekcha": "matematika",
+          "misol": null
+        },
+        {
+          "id": 164,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Pause, -n",
+          "ozbekcha": "tanaffus",
+          "misol": null
+        },
+        {
+          "id": 165,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "das Spiel, -e",
+          "ozbekcha": "o‘yin",
+          "misol": null
+        },
+        {
+          "id": 166,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Turnhalle, -n",
+          "ozbekcha": "sport zali",
+          "misol": null
+        },
+        {
+          "id": 167,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "weiter-",
+          "ozbekcha": "boshqa, qo‘shimcha",
+          "misol": "weitere Informationen über …"
+        },
+        {
+          "id": 168,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Schülerbibliothek, -en",
+          "ozbekcha": "o‘quvchilar kutubxonasi",
+          "misol": null
+        },
+        {
+          "id": 169,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "das Projekt, -e",
+          "ozbekcha": "loyiha",
+          "misol": null
+        },
+        {
+          "id": 170,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die AG, -s",
+          "ozbekcha": "to‘garak (Arbeitsgemeinschaft)",
+          "misol": null
+        },
+        {
+          "id": 171,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Theater-AG",
+          "ozbekcha": "teatr to‘garagi",
+          "misol": null
+        },
+        {
+          "id": 172,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 1",
+          "nemischa": "die Sport-AG",
+          "ozbekcha": "sport to‘garagi",
+          "misol": null
+        },
+        {
+          "id": 173,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Kindergeburtstag, -e",
+          "ozbekcha": "bolalar tug‘ilgan kuni",
+          "misol": null
+        },
+        {
+          "id": 174,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "anders",
+          "ozbekcha": "boshqacha",
+          "misol": "Kindergeburtstag mal anders!"
+        },
+        {
+          "id": 175,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Geburtstag",
+          "ozbekcha": "tug‘ilgan kun",
+          "misol": null
+        },
+        {
+          "id": 176,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "besonder-",
+          "ozbekcha": "alohida, o‘zgacha",
+          "misol": "was Besonderes"
+        },
+        {
+          "id": 177,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "genau",
+          "ozbekcha": "aniq, aynan",
+          "misol": "genau das Richtige"
+        },
+        {
+          "id": 178,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "lustig",
+          "ozbekcha": "quvnoq, kulgili",
+          "misol": null
+        },
+        {
+          "id": 179,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Clown, -s",
+          "ozbekcha": "masxaraboz, kloun",
+          "misol": null
+        },
+        {
+          "id": 180,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "die Stadt, \"-e",
+          "ozbekcha": "shahar",
+          "misol": "die lustigsten Clowns der Stadt"
+        },
+        {
+          "id": 181,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "bringen",
+          "ozbekcha": "olib kelmoq",
+          "misol": null
+        },
+        {
+          "id": 182,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Gast, \"-e",
+          "ozbekcha": "mehmon",
+          "misol": null
+        },
+        {
+          "id": 183,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "garantiert",
+          "ozbekcha": "kafolatlangan, albatta",
+          "misol": null
+        },
+        {
+          "id": 184,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "lachen",
+          "ozbekcha": "kulmoq",
+          "misol": "bringen eure Gäste garantiert zum Lachen"
+        },
+        {
+          "id": 185,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "an/bieten",
+          "ozbekcha": "taklif qilmoq",
+          "misol": null
+        },
+        {
+          "id": 186,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "voll",
+          "ozbekcha": "to‘la, boy",
+          "misol": "ein volles Programm"
+        },
+        {
+          "id": 187,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Zaubertrick, -s",
+          "ozbekcha": "sehrli fokus, ko‘zboylog‘ichlik",
+          "misol": null
+        },
+        {
+          "id": 188,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "die Spielaktion, -en",
+          "ozbekcha": "o‘yin tadbiri",
+          "misol": null
+        },
+        {
+          "id": 189,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "die Ballondekoration, -en",
+          "ozbekcha": "sharlar bilan bezash",
+          "misol": null
+        },
+        {
+          "id": 190,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "usw. = und so weiter",
+          "ozbekcha": "va hokazo",
+          "misol": null
+        },
+        {
+          "id": 191,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Garten, \"-",
+          "ozbekcha": "bog‘",
+          "misol": null
+        },
+        {
+          "id": 192,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "wenn",
+          "ozbekcha": "agar, qachonki",
+          "misol": null
+        },
+        {
+          "id": 193,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "das Wetter",
+          "ozbekcha": "ob-havo",
+          "misol": null
+        },
+        {
+          "id": 194,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "schön",
+          "ozbekcha": "chiroyli, yaxshi",
+          "misol": "wenn das Wetter schön ist"
+        },
+        {
+          "id": 195,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "draußen",
+          "ozbekcha": "tashqarida",
+          "misol": null
+        },
+        {
+          "id": 196,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "der Kontakt, -e",
+          "ozbekcha": "aloqa, bog‘lanish",
+          "misol": null
+        },
+        {
+          "id": 197,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "das Honorar",
+          "ozbekcha": "gonorar, xizmat haqi",
+          "misol": null
+        },
+        {
+          "id": 198,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 48,
+          "qism": "Anzeige 2",
+          "nemischa": "die Stunde, -n",
+          "ozbekcha": "soat",
+          "misol": null
+        },
+        {
+          "id": 199,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Dorf, \"-er",
+          "ozbekcha": "qishloq",
+          "misol": null
+        },
+        {
+          "id": 200,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Schwarzwald",
+          "ozbekcha": "Shvarsvald (Germaniyadagi o‘rmonli hudud)",
+          "misol": null
+        },
+        {
+          "id": 201,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Tanzlehrerin, -nen",
+          "ozbekcha": "raqs o‘qituvchisi (ayol)",
+          "misol": null
+        },
+        {
+          "id": 202,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "eigen-",
+          "ozbekcha": "o‘zining, shaxsiy",
+          "misol": null
+        },
+        {
+          "id": 203,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Tanzschule, -n",
+          "ozbekcha": "raqs maktabi",
+          "misol": "sie hat eine eigene Tanzschule"
+        },
+        {
+          "id": 204,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "zweimal",
+          "ozbekcha": "ikki marta",
+          "misol": null
+        },
+        {
+          "id": 205,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Woche, -n",
+          "ozbekcha": "hafta",
+          "misol": "zweimal in der Woche"
+        },
+        {
+          "id": 206,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "dort",
+          "ozbekcha": "u yerda",
+          "misol": null
+        },
+        {
+          "id": 207,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Tanzen",
+          "ozbekcha": "raqsga tushish",
+          "misol": null
+        },
+        {
+          "id": 208,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "es gibt + Akkusativ",
+          "ozbekcha": "bor, mavjud",
+          "misol": null
+        },
+        {
+          "id": 209,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Disco, -s / Discothek, -en",
+          "ozbekcha": "diskoteka",
+          "misol": null
+        },
+        {
+          "id": 210,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "fahren",
+          "ozbekcha": "bormoq (transportda)",
+          "misol": null
+        },
+        {
+          "id": 211,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "manchmal",
+          "ozbekcha": "ba’zan",
+          "misol": null
+        },
+        {
+          "id": 212,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Zug, \"-e",
+          "ozbekcha": "poyezd",
+          "misol": null
+        },
+        {
+          "id": 213,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "einverstanden",
+          "ozbekcha": "rozi",
+          "misol": "meine Mutter ist damit einverstanden"
+        },
+        {
+          "id": 214,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Handy, -s",
+          "ozbekcha": "mobil telefon",
+          "misol": null
+        },
+        {
+          "id": 215,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 1",
+          "nemischa": "dabeihaben",
+          "ozbekcha": "yonida olib yurmoq",
+          "misol": null
+        },
+        {
+          "id": 216,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Deutsche, -n",
+          "ozbekcha": "nemis ayoli",
+          "misol": null
+        },
+        {
+          "id": 217,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Amerikaner, -",
+          "ozbekcha": "amerikalik (erkak)",
+          "misol": null
+        },
+        {
+          "id": 218,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "nicht mehr",
+          "ozbekcha": "endi ... emas",
+          "misol": "wir wohnen nicht mehr in den USA"
+        },
+        {
+          "id": 219,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "lang",
+          "ozbekcha": "uzoq; davomida",
+          "misol": "ein Jahr lang"
+        },
+        {
+          "id": 220,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "arbeitslos",
+          "ozbekcha": "ishsiz",
+          "misol": null
+        },
+        {
+          "id": 221,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "im Moment",
+          "ozbekcha": "hozir, ayni paytda",
+          "misol": null
+        },
+        {
+          "id": 222,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "arbeiten",
+          "ozbekcha": "ishlamoq",
+          "misol": null
+        },
+        {
+          "id": 223,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Arzt, \"-e",
+          "ozbekcha": "shifokor",
+          "misol": "er arbeitet als Arzt"
+        },
+        {
+          "id": 224,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Krankenhaus, \"-er",
+          "ozbekcha": "kasalxona",
+          "misol": null
+        },
+        {
+          "id": 225,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Sekretärin, -nen",
+          "ozbekcha": "kotiba",
+          "misol": null
+        },
+        {
+          "id": 226,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Firma, Firmen",
+          "ozbekcha": "firma, kompaniya",
+          "misol": null
+        },
+        {
+          "id": 227,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "fehlen",
+          "ozbekcha": "yetishmaslik, sog‘inmoq",
+          "misol": null
+        },
+        {
+          "id": 228,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "oft",
+          "ozbekcha": "tez-tez",
+          "misol": null
+        },
+        {
+          "id": 229,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "traurig",
+          "ozbekcha": "xafa, g‘amgin",
+          "misol": null
+        },
+        {
+          "id": 230,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "hoffentlich",
+          "ozbekcha": "umid qilamanki, xudo xohlasa",
+          "misol": null
+        },
+        {
+          "id": 231,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Ferien (Plural!)",
+          "ozbekcha": "ta’til",
+          "misol": null
+        },
+        {
+          "id": 232,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Cousin, -s",
+          "ozbekcha": "amakivachcha, xolavachcha",
+          "misol": null
+        },
+        {
+          "id": 233,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Sommer",
+          "ozbekcha": "yoz",
+          "misol": null
+        },
+        {
+          "id": 234,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 50,
+          "qism": "Beschreibung 2",
+          "nemischa": "verbringen",
+          "ozbekcha": "vaqt o‘tkazmoq",
+          "misol": null
+        },
+        {
+          "id": 235,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "Finnland",
+          "ozbekcha": "Finlyandiya",
+          "misol": null
+        },
+        {
+          "id": 236,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "das Land, \"-er",
+          "ozbekcha": "mamlakat",
+          "misol": null
+        },
+        {
+          "id": 237,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "der See, -n",
+          "ozbekcha": "ko‘l",
+          "misol": null
+        },
+        {
+          "id": 238,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "der Wald, \"-er",
+          "ozbekcha": "o‘rmon",
+          "misol": null
+        },
+        {
+          "id": 239,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "es schneit",
+          "ozbekcha": "qor yog‘yapti",
+          "misol": null
+        },
+        {
+          "id": 240,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "Snowboard fahren",
+          "ozbekcha": "snoubord uchmoq",
+          "misol": null
+        },
+        {
+          "id": 241,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "Ski fahren",
+          "ozbekcha": "chang‘i uchmoq",
+          "misol": null
+        },
+        {
+          "id": 242,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "besuchen",
+          "ozbekcha": "tashrif buyurmoq, ko‘rgani bormoq",
+          "misol": null
+        },
+        {
+          "id": 243,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "der Süden",
+          "ozbekcha": "janub",
+          "misol": null
+        },
+        {
+          "id": 244,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "es ist schön warm",
+          "ozbekcha": "havo yoqimli iliq",
+          "misol": null
+        },
+        {
+          "id": 245,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "zwischen",
+          "ozbekcha": "orasida",
+          "misol": null
+        },
+        {
+          "id": 246,
+          "bolim": "Schreiben",
+          "sahifa": 54,
+          "qism": null,
+          "nemischa": "schreiben",
+          "ozbekcha": "yozmoq",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 4,
+      "sozlar_soni": 66,
+      "sozlar": [
+        {
+          "id": 247,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Park, -s",
+          "ozbekcha": "park, bog‘",
+          "misol": null
+        },
+        {
+          "id": 248,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Freizeitpark, -s",
+          "ozbekcha": "istirohat bog‘i",
+          "misol": null
+        },
+        {
+          "id": 249,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "Kids (Plural!)",
+          "ozbekcha": "bolalar",
+          "misol": null
+        },
+        {
+          "id": 250,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "das Abenteuer, -",
+          "ozbekcha": "sarguzasht",
+          "misol": null
+        },
+        {
+          "id": 251,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "ob … oder …",
+          "ozbekcha": "…mi yoki …mi",
+          "misol": null
+        },
+        {
+          "id": 252,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Märchenwald",
+          "ozbekcha": "ertaklar o‘rmoni",
+          "misol": null
+        },
+        {
+          "id": 253,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "die Geisterbahn",
+          "ozbekcha": "arvohlar attraksioni",
+          "misol": null
+        },
+        {
+          "id": 254,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "die Bahn, -en",
+          "ozbekcha": "temiryo‘l, attraksion yo‘li",
+          "misol": null
+        },
+        {
+          "id": 255,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "entdecken",
+          "ozbekcha": "kashf qilmoq, topmoq",
+          "misol": null
+        },
+        {
+          "id": 256,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "ganz",
+          "ozbekcha": "butun, to‘liq",
+          "misol": "das ganze Jahr lang; aus ganz Frankreich"
+        },
+        {
+          "id": 257,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "aufregend",
+          "ozbekcha": "hayajonli, zavqli",
+          "misol": null
+        },
+        {
+          "id": 258,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "bestellen",
+          "ozbekcha": "buyurtma bermoq",
+          "misol": null
+        },
+        {
+          "id": 259,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "heute",
+          "ozbekcha": "bugun",
+          "misol": null
+        },
+        {
+          "id": 260,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "das Ticket, -s",
+          "ozbekcha": "chipta, bilet",
+          "misol": null
+        },
+        {
+          "id": 261,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "denn",
+          "ozbekcha": "chunki",
+          "misol": null
+        },
+        {
+          "id": 262,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Tourist, -en",
+          "ozbekcha": "sayyoh, turist",
+          "misol": null
+        },
+        {
+          "id": 263,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "die Öffnungszeiten (Plural!)",
+          "ozbekcha": "ish vaqti (ochilish soatlari)",
+          "misol": null
+        },
+        {
+          "id": 264,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Herbst",
+          "ozbekcha": "kuz",
+          "misol": null
+        },
+        {
+          "id": 265,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 1",
+          "nemischa": "der Frühling",
+          "ozbekcha": "bahor",
+          "misol": null
+        },
+        {
+          "id": 266,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "der Hundesitter, -",
+          "ozbekcha": "it qarovchisi",
+          "misol": "Hundesitter gesucht!"
+        },
+        {
+          "id": 267,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "die Sommerferien (Plural!)",
+          "ozbekcha": "yozgi ta’til",
+          "misol": null
+        },
+        {
+          "id": 268,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "das Geld",
+          "ozbekcha": "pul",
+          "misol": "etwas Geld"
+        },
+        {
+          "id": 269,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "verdienen",
+          "ozbekcha": "pul topmoq, ishlab topmoq",
+          "misol": null
+        },
+        {
+          "id": 270,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "der Urlaub",
+          "ozbekcha": "ta’til, dam olish",
+          "misol": "in Urlaub fahren"
+        },
+        {
+          "id": 271,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "dürfen",
+          "ozbekcha": "mumkin bo‘lmoq, ruxsati bo‘lmoq",
+          "misol": null
+        },
+        {
+          "id": 272,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "das Hotel, -s",
+          "ozbekcha": "mehmonxona",
+          "misol": null
+        },
+        {
+          "id": 273,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "mit/nehmen",
+          "ozbekcha": "o‘zi bilan olib ketmoq",
+          "misol": null
+        },
+        {
+          "id": 274,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "der Schäferhund, -e",
+          "ozbekcha": "ovcharka it",
+          "misol": null
+        },
+        {
+          "id": 275,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "die Angst",
+          "ozbekcha": "qo‘rquv",
+          "misol": "ich habe (keine) Angst vor + Dativ"
+        },
+        {
+          "id": 276,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 62,
+          "qism": "Anzeige 2",
+          "nemischa": "füttern",
+          "ozbekcha": "ovqatlantirmoq, yem bermoq",
+          "misol": null
+        },
+        {
+          "id": 277,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Freizeit",
+          "ozbekcha": "bo‘sh vaqt",
+          "misol": null
+        },
+        {
+          "id": 278,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Theater, -",
+          "ozbekcha": "teatr",
+          "misol": null
+        },
+        {
+          "id": 279,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Spaß",
+          "ozbekcha": "zavq, xursandchilik",
+          "misol": "was mir am meisten Spaß macht"
+        },
+        {
+          "id": 280,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Laptop, -s",
+          "ozbekcha": "noutbuk",
+          "misol": null
+        },
+        {
+          "id": 281,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Geschichtsunterricht",
+          "ozbekcha": "tarix darsi",
+          "misol": null
+        },
+        {
+          "id": 282,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "suchen",
+          "ozbekcha": "qidirmoq",
+          "misol": null
+        },
+        {
+          "id": 283,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "Geschichte",
+          "ozbekcha": "tarix",
+          "misol": null
+        },
+        {
+          "id": 284,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "nämlich",
+          "ozbekcha": "ya’ni, chunki",
+          "misol": null
+        },
+        {
+          "id": 285,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Lieblingsfach, \"-er",
+          "ozbekcha": "sevimli fan",
+          "misol": "Geschichte ist nämlich mein Lieblingsfach"
+        },
+        {
+          "id": 286,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "bekommen",
+          "ozbekcha": "olmoq",
+          "misol": null
+        },
+        {
+          "id": 287,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "best-",
+          "ozbekcha": "eng yaxshi",
+          "misol": null
+        },
+        {
+          "id": 288,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Note, -n",
+          "ozbekcha": "baho",
+          "misol": "die besten Noten"
+        },
+        {
+          "id": 289,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Klassenfahrt, -en",
+          "ozbekcha": "sinf bilan sayohat",
+          "misol": null
+        },
+        {
+          "id": 290,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 1",
+          "nemischa": "mitfahren",
+          "ozbekcha": "birga bormoq (transportda)",
+          "misol": null
+        },
+        {
+          "id": 291,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "werden",
+          "ozbekcha": "bo‘lmoq",
+          "misol": "im März werde ich 16"
+        },
+        {
+          "id": 292,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "interessieren",
+          "ozbekcha": "qiziqtirmoq",
+          "misol": null
+        },
+        {
+          "id": 293,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Computer, -",
+          "ozbekcha": "kompyuter",
+          "misol": null
+        },
+        {
+          "id": 294,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "täglich",
+          "ozbekcha": "har kuni",
+          "misol": null
+        },
+        {
+          "id": 295,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "sitzen",
+          "ozbekcha": "o‘tirmoq",
+          "misol": null
+        },
+        {
+          "id": 296,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Schreibtisch, -e",
+          "ozbekcha": "yozuv stoli",
+          "misol": null
+        },
+        {
+          "id": 297,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "chatten",
+          "ozbekcha": "internetda yozishmoq",
+          "misol": null
+        },
+        {
+          "id": 298,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Blog, -s",
+          "ozbekcha": "blog",
+          "misol": null
+        },
+        {
+          "id": 299,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Text, -e",
+          "ozbekcha": "matn",
+          "misol": null
+        },
+        {
+          "id": 300,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Computerspiel, -e",
+          "ozbekcha": "kompyuter o‘yini",
+          "misol": null
+        },
+        {
+          "id": 301,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "schimpfen",
+          "ozbekcha": "urishmoq, koyimoq",
+          "misol": null
+        },
+        {
+          "id": 302,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "schlecht",
+          "ozbekcha": "yomon",
+          "misol": "meine Noten werden immer schlechter"
+        },
+        {
+          "id": 303,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Test, -s",
+          "ozbekcha": "test, nazorat ishi",
+          "misol": null
+        },
+        {
+          "id": 304,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Mathetest, -s",
+          "ozbekcha": "matematika testi",
+          "misol": null
+        },
+        {
+          "id": 305,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 64,
+          "qism": "Beschreibung 2",
+          "nemischa": "treffen",
+          "ozbekcha": "uchrashmoq",
+          "misol": null
+        },
+        {
+          "id": 306,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "die Gitarre, -n",
+          "ozbekcha": "gitara",
+          "misol": null
+        },
+        {
+          "id": 307,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "die Musikschule, -n",
+          "ozbekcha": "musiqa maktabi",
+          "misol": null
+        },
+        {
+          "id": 308,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "spielen",
+          "ozbekcha": "chalmoq; o‘ynamoq",
+          "misol": null
+        },
+        {
+          "id": 309,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "die Schulband, -s",
+          "ozbekcha": "maktab musiqa guruhi",
+          "misol": null
+        },
+        {
+          "id": 310,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "das Konzert, -e",
+          "ozbekcha": "konsert",
+          "misol": null
+        },
+        {
+          "id": 311,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "das Musikinstrument, -e",
+          "ozbekcha": "musiqa asbobi",
+          "misol": null
+        },
+        {
+          "id": 312,
+          "bolim": "Schreiben",
+          "sahifa": 68,
+          "qism": null,
+          "nemischa": "die E-Mail",
+          "ozbekcha": "elektron pochta",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 5,
+      "sozlar_soni": 70,
+      "sozlar": [
+        {
+          "id": 313,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "die Möbel (Plural!)",
+          "ozbekcha": "mebel",
+          "misol": null
+        },
+        {
+          "id": 314,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "verkaufen",
+          "ozbekcha": "sotmoq",
+          "misol": "Möbel zu verkaufen"
+        },
+        {
+          "id": 315,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "die Wohnung, -en",
+          "ozbekcha": "kvartira",
+          "misol": null
+        },
+        {
+          "id": 316,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "das Kinderbett, -en",
+          "ozbekcha": "bolalar karavoti",
+          "misol": null
+        },
+        {
+          "id": 317,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "die Matratze, -n",
+          "ozbekcha": "matras, to‘shak",
+          "misol": null
+        },
+        {
+          "id": 318,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "nur",
+          "ozbekcha": "faqat",
+          "misol": null
+        },
+        {
+          "id": 319,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "die Lampe, -n",
+          "ozbekcha": "chiroq, lampa",
+          "misol": null
+        },
+        {
+          "id": 320,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "das Bücherregal, -e",
+          "ozbekcha": "kitob javoni",
+          "misol": null
+        },
+        {
+          "id": 321,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "all-",
+          "ozbekcha": "hamma, barcha",
+          "misol": null
+        },
+        {
+          "id": 322,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "der Zustand",
+          "ozbekcha": "holat, ahvol",
+          "misol": null
+        },
+        {
+          "id": 323,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "getrennt",
+          "ozbekcha": "alohida",
+          "misol": null
+        },
+        {
+          "id": 324,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 1",
+          "nemischa": "kaufen",
+          "ozbekcha": "sotib olmoq",
+          "misol": null
+        },
+        {
+          "id": 325,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "das Kindermagazin, -e",
+          "ozbekcha": "bolalar jurnali",
+          "misol": null
+        },
+        {
+          "id": 326,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "die Ausgabe, -n",
+          "ozbekcha": "son, nashr",
+          "misol": null
+        },
+        {
+          "id": 327,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "die Idee, -n",
+          "ozbekcha": "g‘oya",
+          "misol": null
+        },
+        {
+          "id": 328,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "basteln",
+          "ozbekcha": "qo‘l mehnati bilan yasamoq",
+          "misol": null
+        },
+        {
+          "id": 329,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "falten",
+          "ozbekcha": "buklamoq (qog‘ozni)",
+          "misol": "Ideen zum Basteln und Falten"
+        },
+        {
+          "id": 330,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "kreativ",
+          "ozbekcha": "ijodkor, kreativ",
+          "misol": null
+        },
+        {
+          "id": 331,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "mit/machen",
+          "ozbekcha": "qatnashmoq, ishtirok etmoq",
+          "misol": null
+        },
+        {
+          "id": 332,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "schicken",
+          "ozbekcha": "yubormoq",
+          "misol": null
+        },
+        {
+          "id": 333,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "die Bastelidee, -n",
+          "ozbekcha": "yasash g‘oyasi",
+          "misol": null
+        },
+        {
+          "id": 334,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "bis",
+          "ozbekcha": "…gacha",
+          "misol": "bis zum 31. März"
+        },
+        {
+          "id": 335,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "der Gewinner, -",
+          "ozbekcha": "g‘olib",
+          "misol": null
+        },
+        {
+          "id": 336,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "reisen",
+          "ozbekcha": "sayohat qilmoq",
+          "misol": null
+        },
+        {
+          "id": 337,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "der Bastelkurs, -e",
+          "ozbekcha": "hunarmandchilik / yasash kursi",
+          "misol": null
+        },
+        {
+          "id": 338,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "gespannt",
+          "ozbekcha": "qiziqib kutayotgan",
+          "misol": null
+        },
+        {
+          "id": 339,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "der Vorschlag, \"-e",
+          "ozbekcha": "taklif",
+          "misol": null
+        },
+        {
+          "id": 340,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 76,
+          "qism": "Anzeige 2",
+          "nemischa": "die Redaktion",
+          "ozbekcha": "tahririyat",
+          "misol": null
+        },
+        {
+          "id": 341,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "Norddeutschland",
+          "ozbekcha": "Shimoliy Germaniya",
+          "misol": null
+        },
+        {
+          "id": 342,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "bekannt",
+          "ozbekcha": "mashhur, taniqli",
+          "misol": null
+        },
+        {
+          "id": 343,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Fußball-Club, -s",
+          "ozbekcha": "futbol klubi",
+          "misol": null
+        },
+        {
+          "id": 344,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Fußball",
+          "ozbekcha": "futbol",
+          "misol": null
+        },
+        {
+          "id": 345,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "später",
+          "ozbekcha": "keyinroq",
+          "misol": null
+        },
+        {
+          "id": 346,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Hobby, -s",
+          "ozbekcha": "sevimli mashg‘ulot",
+          "misol": null
+        },
+        {
+          "id": 347,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Beruf, -e",
+          "ozbekcha": "kasb",
+          "misol": "ich möchte mein Hobby zum Beruf machen"
+        },
+        {
+          "id": 348,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Fußballspieler, -",
+          "ozbekcha": "futbolchi",
+          "misol": null
+        },
+        {
+          "id": 349,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "überall",
+          "ozbekcha": "hamma joyda",
+          "misol": null
+        },
+        {
+          "id": 350,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "ander-",
+          "ozbekcha": "boshqa",
+          "misol": null
+        },
+        {
+          "id": 351,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "sicher",
+          "ozbekcha": "ishonchli; albatta",
+          "misol": null
+        },
+        {
+          "id": 352,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "auch",
+          "ozbekcha": "ham",
+          "misol": null
+        },
+        {
+          "id": 353,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "berühmt",
+          "ozbekcha": "mashhur",
+          "misol": null
+        },
+        {
+          "id": 354,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Sportler, -",
+          "ozbekcha": "sportchi",
+          "misol": null
+        },
+        {
+          "id": 355,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 1",
+          "nemischa": "kennenlernen",
+          "ozbekcha": "tanishmoq",
+          "misol": null
+        },
+        {
+          "id": 356,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "fotografieren",
+          "ozbekcha": "suratga olmoq",
+          "misol": null
+        },
+        {
+          "id": 357,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Ausflug, \"-e",
+          "ozbekcha": "sayr, ekskursiya",
+          "misol": null
+        },
+        {
+          "id": 358,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "da",
+          "ozbekcha": "u yerda; chunki",
+          "misol": null
+        },
+        {
+          "id": 359,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Fotoapparat, -e",
+          "ozbekcha": "fotoapparat",
+          "misol": null
+        },
+        {
+          "id": 360,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "am liebsten …",
+          "ozbekcha": "eng yoqtirib",
+          "misol": null
+        },
+        {
+          "id": 361,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Foto, -s",
+          "ozbekcha": "fotosurat",
+          "misol": "am liebsten mache ich Fotos"
+        },
+        {
+          "id": 362,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Blume, -n",
+          "ozbekcha": "gul",
+          "misol": null
+        },
+        {
+          "id": 363,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Zoo, -s",
+          "ozbekcha": "hayvonot bog‘i",
+          "misol": null
+        },
+        {
+          "id": 364,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "schon",
+          "ozbekcha": "allaqachon",
+          "misol": null
+        },
+        {
+          "id": 365,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Sammlung, -en",
+          "ozbekcha": "to‘plam, kolleksiya",
+          "misol": null
+        },
+        {
+          "id": 366,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Bild, -er",
+          "ozbekcha": "rasm, surat",
+          "misol": null
+        },
+        {
+          "id": 367,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "auf/hängen",
+          "ozbekcha": "osib qo‘ymoq",
+          "misol": null
+        },
+        {
+          "id": 368,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 78,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Zimmer, -",
+          "ozbekcha": "xona",
+          "misol": null
+        },
+        {
+          "id": 369,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "Russland",
+          "ozbekcha": "Rossiya",
+          "misol": null
+        },
+        {
+          "id": 370,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "der Mensch, -en",
+          "ozbekcha": "inson, odam",
+          "misol": null
+        },
+        {
+          "id": 371,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "das Ausland",
+          "ozbekcha": "xorij, chet el",
+          "misol": null
+        },
+        {
+          "id": 372,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "auf Deutsch",
+          "ozbekcha": "nemis tilida",
+          "misol": null
+        },
+        {
+          "id": 373,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "kommunizieren mit + Dativ",
+          "ozbekcha": "… bilan muloqot qilmoq",
+          "misol": null
+        },
+        {
+          "id": 374,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "interessieren",
+          "ozbekcha": "qiziqtirmoq",
+          "misol": null
+        },
+        {
+          "id": 375,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "Geographie",
+          "ozbekcha": "geografiya",
+          "misol": null
+        },
+        {
+          "id": 376,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "verschieden-",
+          "ozbekcha": "turli, har xil",
+          "misol": null
+        },
+        {
+          "id": 377,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "die Kultur, -en",
+          "ozbekcha": "madaniyat",
+          "misol": null
+        },
+        {
+          "id": 378,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "finden",
+          "ozbekcha": "topmoq; deb hisoblamoq",
+          "misol": null
+        },
+        {
+          "id": 379,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "die Kunst",
+          "ozbekcha": "san’at",
+          "misol": null
+        },
+        {
+          "id": 380,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "die Leidenschaft, -en",
+          "ozbekcha": "ishtiyoq, ehtiros",
+          "misol": null
+        },
+        {
+          "id": 381,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "die Malerei",
+          "ozbekcha": "rassomchilik",
+          "misol": null
+        },
+        {
+          "id": 382,
+          "bolim": "Schreiben",
+          "sahifa": 82,
+          "qism": null,
+          "nemischa": "interessant",
+          "ozbekcha": "qiziqarli",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 6,
+      "sozlar_soni": 68,
+      "sozlar": [
+        {
+          "id": 383,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "der Kinderchor, \"-e",
+          "ozbekcha": "bolalar xori",
+          "misol": null
+        },
+        {
+          "id": 384,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "das Mädchen, -",
+          "ozbekcha": "qiz bola",
+          "misol": null
+        },
+        {
+          "id": 385,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "der Junge, -n / Jungs",
+          "ozbekcha": "o‘g‘il bola / bolalar",
+          "misol": null
+        },
+        {
+          "id": 386,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "der Musiklehrer, -",
+          "ozbekcha": "musiqa o‘qituvchisi",
+          "misol": null
+        },
+        {
+          "id": 387,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "nächst-",
+          "ozbekcha": "keyingi",
+          "misol": "an den nächsten drei Wochenenden"
+        },
+        {
+          "id": 388,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "das Weihnachtsfest",
+          "ozbekcha": "Rojdestvo bayrami",
+          "misol": null
+        },
+        {
+          "id": 389,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "proben",
+          "ozbekcha": "mashq (repetitsiya) qilmoq",
+          "misol": null
+        },
+        {
+          "id": 390,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "nachmittags",
+          "ozbekcha": "tushdan keyin",
+          "misol": null
+        },
+        {
+          "id": 391,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "beliebt",
+          "ozbekcha": "ommabop, sevimli",
+          "misol": null
+        },
+        {
+          "id": 392,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "das Adventslied, -er",
+          "ozbekcha": "Advent qo‘shig‘i",
+          "misol": null
+        },
+        {
+          "id": 393,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 1",
+          "nemischa": "sich an/melden",
+          "ozbekcha": "ro‘yxatdan o‘tmoq",
+          "misol": "Melde dich an!"
+        },
+        {
+          "id": 394,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "die Chemiearbeit",
+          "ozbekcha": "kimyo fanidan nazorat ishi",
+          "misol": null
+        },
+        {
+          "id": 395,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "brauchen",
+          "ozbekcha": "kerak bo‘lmoq",
+          "misol": null
+        },
+        {
+          "id": 396,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "die Hilfe",
+          "ozbekcha": "yordam",
+          "misol": null
+        },
+        {
+          "id": 397,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "Chemie",
+          "ozbekcha": "kimyo",
+          "misol": null
+        },
+        {
+          "id": 398,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "montags",
+          "ozbekcha": "dushanba kunlari",
+          "misol": null
+        },
+        {
+          "id": 399,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "freitags",
+          "ozbekcha": "juma kunlari",
+          "misol": null
+        },
+        {
+          "id": 400,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "das Lernen",
+          "ozbekcha": "o‘qish, o‘rganish",
+          "misol": null
+        },
+        {
+          "id": 401,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "die Klassenarbeit, -en",
+          "ozbekcha": "sinf nazorat ishi",
+          "misol": null
+        },
+        {
+          "id": 402,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "helfen",
+          "ozbekcha": "yordam bermoq",
+          "misol": null
+        },
+        {
+          "id": 403,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "zu …",
+          "ozbekcha": "juda … (ortiqcha)",
+          "misol": null
+        },
+        {
+          "id": 404,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "wenig",
+          "ozbekcha": "oz, kam",
+          "misol": "Mein Taschengeld ist leider zu wenig."
+        },
+        {
+          "id": 405,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 90,
+          "qism": "Anzeige 2",
+          "nemischa": "dafür",
+          "ozbekcha": "buning uchun, buning evaziga",
+          "misol": null
+        },
+        {
+          "id": 406,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "noch",
+          "ozbekcha": "hali",
+          "misol": "ich bin noch nicht 14 Jahre alt"
+        },
+        {
+          "id": 407,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Clique, -n",
+          "ozbekcha": "do‘stlar davrasi, guruhi",
+          "misol": null
+        },
+        {
+          "id": 408,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "aus/gehen",
+          "ozbekcha": "tashqariga chiqmoq, sayr/ko‘ngilxushlikka bormoq",
+          "misol": null
+        },
+        {
+          "id": 409,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "meistens",
+          "ozbekcha": "ko‘pincha",
+          "misol": null
+        },
+        {
+          "id": 410,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Fastfood-Restaurant, -s",
+          "ozbekcha": "fastfud restorani",
+          "misol": null
+        },
+        {
+          "id": 411,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "schmecken",
+          "ozbekcha": "mazali bo‘lmoq, yoqmoq",
+          "misol": null
+        },
+        {
+          "id": 412,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Hamburger, -",
+          "ozbekcha": "gamburger",
+          "misol": null
+        },
+        {
+          "id": 413,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Pommes (Plural!)",
+          "ozbekcha": "kartoshka fri",
+          "misol": "mir schmecken Hamburger und Pommes"
+        },
+        {
+          "id": 414,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Lieblingsessen",
+          "ozbekcha": "sevimli taom",
+          "misol": null
+        },
+        {
+          "id": 415,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "etwas …",
+          "ozbekcha": "biroz …",
+          "misol": null
+        },
+        {
+          "id": 416,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "dick",
+          "ozbekcha": "semiz, to‘la",
+          "misol": "ich bin etwas dick"
+        },
+        {
+          "id": 417,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "versuchen",
+          "ozbekcha": "urinmoq, harakat qilmoq",
+          "misol": null
+        },
+        {
+          "id": 418,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Sport",
+          "ozbekcha": "sport",
+          "misol": "Sport treiben"
+        },
+        {
+          "id": 419,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "so oft ich kann",
+          "ozbekcha": "iloji boricha tez-tez",
+          "misol": null
+        },
+        {
+          "id": 420,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Sportplatz, \"-e",
+          "ozbekcha": "sport maydonchasi",
+          "misol": null
+        },
+        {
+          "id": 421,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 1",
+          "nemischa": "sich interessieren für + Akkusativ",
+          "ozbekcha": "…ga qiziqmoq",
+          "misol": "Interessierst du dich auch für Sport?"
+        },
+        {
+          "id": 422,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Köchin, -nen",
+          "ozbekcha": "oshpaz (ayol)",
+          "misol": null
+        },
+        {
+          "id": 423,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "kochen",
+          "ozbekcha": "ovqat pishirmoq",
+          "misol": null
+        },
+        {
+          "id": 424,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "lecker",
+          "ozbekcha": "mazali",
+          "misol": null
+        },
+        {
+          "id": 425,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "gesund",
+          "ozbekcha": "sog‘lom, foydali",
+          "misol": null
+        },
+        {
+          "id": 426,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Person, -en",
+          "ozbekcha": "shaxs, kishi",
+          "misol": null
+        },
+        {
+          "id": 427,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "essen",
+          "ozbekcha": "yemoq",
+          "misol": null
+        },
+        {
+          "id": 428,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Fleisch",
+          "ozbekcha": "go‘sht",
+          "misol": null
+        },
+        {
+          "id": 429,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Kartoffel, -n",
+          "ozbekcha": "kartoshka",
+          "misol": null
+        },
+        {
+          "id": 430,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Salat, -e",
+          "ozbekcha": "salat",
+          "misol": null
+        },
+        {
+          "id": 431,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Huhn",
+          "ozbekcha": "tovuq",
+          "misol": null
+        },
+        {
+          "id": 432,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Reis",
+          "ozbekcha": "guruch",
+          "misol": null
+        },
+        {
+          "id": 433,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Fisch",
+          "ozbekcha": "baliq",
+          "misol": "Fisch esse ich überhaupt nicht gern."
+        },
+        {
+          "id": 434,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "mögen",
+          "ozbekcha": "yoqtirmoq",
+          "misol": null
+        },
+        {
+          "id": 435,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Bruder, \"-",
+          "ozbekcha": "aka / uka",
+          "misol": "das mag nur mein Bruder"
+        },
+        {
+          "id": 436,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Fastfood",
+          "ozbekcha": "fastfud, tez tayyorlanadigan taom",
+          "misol": null
+        },
+        {
+          "id": 437,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Party, -s",
+          "ozbekcha": "ziyofat, bazm",
+          "misol": null
+        },
+        {
+          "id": 438,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 92,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Gesundheit",
+          "ozbekcha": "sog‘liq",
+          "misol": null
+        },
+        {
+          "id": 439,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "gleich",
+          "ozbekcha": "bir xil; hozir",
+          "misol": null
+        },
+        {
+          "id": 440,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "wie",
+          "ozbekcha": "kabi, qanday",
+          "misol": null
+        },
+        {
+          "id": 441,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "der Film, -e",
+          "ozbekcha": "film",
+          "misol": null
+        },
+        {
+          "id": 442,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "abends",
+          "ozbekcha": "kechqurunlari",
+          "misol": null
+        },
+        {
+          "id": 443,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "der Fernseher, -",
+          "ozbekcha": "televizor",
+          "misol": null
+        },
+        {
+          "id": 444,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "an/schauen",
+          "ozbekcha": "tomosha qilmoq",
+          "misol": null
+        },
+        {
+          "id": 445,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "der Krimi, -s",
+          "ozbekcha": "detektiv film/asar",
+          "misol": null
+        },
+        {
+          "id": 446,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "das Rätsel, -",
+          "ozbekcha": "topishmoq, boshqotirma",
+          "misol": null
+        },
+        {
+          "id": 447,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "das Buch, \"-er",
+          "ozbekcha": "kitob",
+          "misol": null
+        },
+        {
+          "id": 448,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "der Comic, -s",
+          "ozbekcha": "komiks",
+          "misol": null
+        },
+        {
+          "id": 449,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "alt",
+          "ozbekcha": "eski; yosh",
+          "misol": null
+        },
+        {
+          "id": 450,
+          "bolim": "Schreiben",
+          "sahifa": 96,
+          "qism": null,
+          "nemischa": "das Comicheft, -e",
+          "ozbekcha": "komiks jurnali",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 7,
+      "sozlar_soni": 54,
+      "sozlar": [
+        {
+          "id": 451,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "aus den 90er-Jahren",
+          "ozbekcha": "90-yillardan",
+          "misol": null
+        },
+        {
+          "id": 452,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "weg/werfen",
+          "ozbekcha": "tashlab yubormoq",
+          "misol": null
+        },
+        {
+          "id": 453,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "her/geben",
+          "ozbekcha": "bermoq, topshirmoq",
+          "misol": null
+        },
+        {
+          "id": 454,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "dafür",
+          "ozbekcha": "buning evaziga",
+          "misol": null
+        },
+        {
+          "id": 455,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "das Brettspiel, -e",
+          "ozbekcha": "stol o‘yini",
+          "misol": null
+        },
+        {
+          "id": 456,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "also",
+          "ozbekcha": "demak",
+          "misol": null
+        },
+        {
+          "id": 457,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "bekommen",
+          "ozbekcha": "olmoq",
+          "misol": null
+        },
+        {
+          "id": 458,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 1",
+          "nemischa": "der Marktplatz",
+          "ozbekcha": "bozor maydoni",
+          "misol": null
+        },
+        {
+          "id": 459,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "Aufgepasst!",
+          "ozbekcha": "Diqqat!",
+          "misol": null
+        },
+        {
+          "id": 460,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "die Sprachenschule, -n",
+          "ozbekcha": "tillar maktabi",
+          "misol": null
+        },
+        {
+          "id": 461,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "perfekt",
+          "ozbekcha": "mukammal",
+          "misol": null
+        },
+        {
+          "id": 462,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "die Lösung, -en",
+          "ozbekcha": "yechim",
+          "misol": null
+        },
+        {
+          "id": 463,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "das Deutschlernen",
+          "ozbekcha": "nemis tilini o‘rganish",
+          "misol": null
+        },
+        {
+          "id": 464,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "über …",
+          "ozbekcha": "… orqali",
+          "misol": "übers Internet"
+        },
+        {
+          "id": 465,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "persönlich",
+          "ozbekcha": "shaxsan",
+          "misol": null
+        },
+        {
+          "id": 466,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "der Lehrer, -",
+          "ozbekcha": "o‘qituvchi",
+          "misol": null
+        },
+        {
+          "id": 467,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "die Grammatik",
+          "ozbekcha": "grammatika",
+          "misol": null
+        },
+        {
+          "id": 468,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "die Vokabel, -n",
+          "ozbekcha": "so‘z, lug‘at birligi",
+          "misol": null
+        },
+        {
+          "id": 469,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "erklären",
+          "ozbekcha": "tushuntirmoq",
+          "misol": null
+        },
+        {
+          "id": 470,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "das Leben",
+          "ozbekcha": "hayot",
+          "misol": null
+        },
+        {
+          "id": 471,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "erzählen",
+          "ozbekcha": "hikoya qilmoq, aytib bermoq",
+          "misol": null
+        },
+        {
+          "id": 472,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "richtig",
+          "ozbekcha": "to‘g‘ri",
+          "misol": "dann bist du hier richtig"
+        },
+        {
+          "id": 473,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "das Einzige",
+          "ozbekcha": "yagona narsa",
+          "misol": null
+        },
+        {
+          "id": 474,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "der Klick, -s",
+          "ozbekcha": "bosish (klik)",
+          "misol": "mit einem einfachen Klick"
+        },
+        {
+          "id": 475,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "die Agentur, -en",
+          "ozbekcha": "agentlik",
+          "misol": null
+        },
+        {
+          "id": 476,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 104,
+          "qism": "Anzeige 2",
+          "nemischa": "klicken",
+          "ozbekcha": "bosmoq (klik qilmoq)",
+          "misol": null
+        },
+        {
+          "id": 477,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "geboren",
+          "ozbekcha": "tug‘ilgan",
+          "misol": null
+        },
+        {
+          "id": 478,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "jung",
+          "ozbekcha": "yosh",
+          "misol": "ich habe noch einen jüngeren Bruder"
+        },
+        {
+          "id": 479,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "dreimal",
+          "ozbekcha": "uch marta",
+          "misol": null
+        },
+        {
+          "id": 480,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "leicht",
+          "ozbekcha": "oson, yengil",
+          "misol": null
+        },
+        {
+          "id": 481,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Schüler, -",
+          "ozbekcha": "o‘quvchi",
+          "misol": null
+        },
+        {
+          "id": 482,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 1",
+          "nemischa": "studieren",
+          "ozbekcha": "o‘qimoq (universitetda); o‘rganmoq",
+          "misol": null
+        },
+        {
+          "id": 483,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Einfamilienhaus, \"-er",
+          "ozbekcha": "bir oilalik xususiy uy",
+          "misol": null
+        },
+        {
+          "id": 484,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Stadtzentrum",
+          "ozbekcha": "shahar markazi",
+          "misol": null
+        },
+        {
+          "id": 485,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "praktisch",
+          "ozbekcha": "qulay, amaliy",
+          "misol": null
+        },
+        {
+          "id": 486,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Minute, -n",
+          "ozbekcha": "daqiqa",
+          "misol": null
+        },
+        {
+          "id": 487,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "zu Fuß",
+          "ozbekcha": "piyoda",
+          "misol": null
+        },
+        {
+          "id": 488,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Großeltern (Plural!)",
+          "ozbekcha": "bobo va buvi",
+          "misol": null
+        },
+        {
+          "id": 489,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Mittag",
+          "ozbekcha": "tush payti",
+          "misol": null
+        },
+        {
+          "id": 490,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Oma, -s",
+          "ozbekcha": "buvi",
+          "misol": null
+        },
+        {
+          "id": 491,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Mittagessen",
+          "ozbekcha": "tushlik",
+          "misol": null
+        },
+        {
+          "id": 492,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "erst gegen … Uhr",
+          "ozbekcha": "faqat soat … atrofida",
+          "misol": null
+        },
+        {
+          "id": 493,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "nach Hause kommen",
+          "ozbekcha": "uyga kelmoq",
+          "misol": null
+        },
+        {
+          "id": 494,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "finden",
+          "ozbekcha": "deb hisoblamoq, topmoq",
+          "misol": "ich finde schön"
+        },
+        {
+          "id": 495,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "dass",
+          "ozbekcha": "…ligini, deb",
+          "misol": null
+        },
+        {
+          "id": 496,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "sogar",
+          "ozbekcha": "hatto",
+          "misol": null
+        },
+        {
+          "id": 497,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 106,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Hausaufgaben (Plural!)",
+          "ozbekcha": "uy vazifalari",
+          "misol": null
+        },
+        {
+          "id": 498,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "in der Nähe",
+          "ozbekcha": "yaqinida",
+          "misol": null
+        },
+        {
+          "id": 499,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "die Hauptstadt, \"-e",
+          "ozbekcha": "poytaxt",
+          "misol": null
+        },
+        {
+          "id": 500,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "die Klasse, -n",
+          "ozbekcha": "sinf",
+          "misol": "ich besuche die 9. Klasse"
+        },
+        {
+          "id": 501,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "weit weg",
+          "ozbekcha": "uzoqda",
+          "misol": null
+        },
+        {
+          "id": 502,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "der Bus, -se",
+          "ozbekcha": "avtobus",
+          "misol": null
+        },
+        {
+          "id": 503,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "das Schwimmen",
+          "ozbekcha": "suzish",
+          "misol": null
+        },
+        {
+          "id": 504,
+          "bolim": "Schreiben",
+          "sahifa": 110,
+          "qism": null,
+          "nemischa": "das Schwimmbad, \"-er",
+          "ozbekcha": "suzish havzasi, basseyn",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 8,
+      "sozlar_soni": 61,
+      "sozlar": [
+        {
+          "id": 505,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "der Jugendclub, -s",
+          "ozbekcha": "yoshlar klubi",
+          "misol": null
+        },
+        {
+          "id": 506,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "cool",
+          "ozbekcha": "ajoyib, zo‘r",
+          "misol": null
+        },
+        {
+          "id": 507,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Ecke, -n",
+          "ozbekcha": "burchak",
+          "misol": "Coole Ecke"
+        },
+        {
+          "id": 508,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "der Treffpunkt, -e",
+          "ozbekcha": "uchrashuv joyi",
+          "misol": null
+        },
+        {
+          "id": 509,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "Spaß haben",
+          "ozbekcha": "vaqtni maroqli o‘tkazmoq",
+          "misol": null
+        },
+        {
+          "id": 510,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "das Wochenprogramm",
+          "ozbekcha": "haftalik dastur",
+          "misol": null
+        },
+        {
+          "id": 511,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "ab …",
+          "ozbekcha": "…dan boshlab",
+          "misol": null
+        },
+        {
+          "id": 512,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Hausaufgabenhilfe",
+          "ozbekcha": "uy vazifalarida yordam",
+          "misol": null
+        },
+        {
+          "id": 513,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Kochgruppe, -n",
+          "ozbekcha": "pazandachilik guruhi",
+          "misol": null
+        },
+        {
+          "id": 514,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "max. = maximal",
+          "ozbekcha": "eng ko‘pi bilan",
+          "misol": null
+        },
+        {
+          "id": 515,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "der Kinoabend, -e",
+          "ozbekcha": "kino kechasi",
+          "misol": null
+        },
+        {
+          "id": 516,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "das Mädchentreff",
+          "ozbekcha": "qizlar uchrashuvi / klubi",
+          "misol": null
+        },
+        {
+          "id": 517,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Jungenrunde",
+          "ozbekcha": "o‘g‘il bolalar davrasi",
+          "misol": null
+        },
+        {
+          "id": 518,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Aktion, -en",
+          "ozbekcha": "tadbir, aksiya",
+          "misol": null
+        },
+        {
+          "id": 519,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "das Sommercamp, -s",
+          "ozbekcha": "yozgi lager",
+          "misol": null
+        },
+        {
+          "id": 520,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "die Nacht-Wanderung, -en",
+          "ozbekcha": "tungi sayr",
+          "misol": null
+        },
+        {
+          "id": 521,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 1",
+          "nemischa": "sauber",
+          "ozbekcha": "toza",
+          "misol": null
+        },
+        {
+          "id": 522,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Zahnarzt, \"-e",
+          "ozbekcha": "tish shifokori",
+          "misol": null
+        },
+        {
+          "id": 523,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Kinder-Zahnarzt, \"-e",
+          "ozbekcha": "bolalar tish shifokori",
+          "misol": null
+        },
+        {
+          "id": 524,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Lieblings-Zahnarzt",
+          "ozbekcha": "sevimli tish shifokori",
+          "misol": null
+        },
+        {
+          "id": 525,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "zeigen",
+          "ozbekcha": "ko‘rsatmoq",
+          "misol": null
+        },
+        {
+          "id": 526,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Zahn, \"-e",
+          "ozbekcha": "tish",
+          "misol": null
+        },
+        {
+          "id": 527,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "putzen",
+          "ozbekcha": "tozalamoq, yuvmoq",
+          "misol": null
+        },
+        {
+          "id": 528,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "geben",
+          "ozbekcha": "bermoq",
+          "misol": null
+        },
+        {
+          "id": 529,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Tipp, -s",
+          "ozbekcha": "maslahat",
+          "misol": null
+        },
+        {
+          "id": 530,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "die Ernährung",
+          "ozbekcha": "ovqatlanish",
+          "misol": null
+        },
+        {
+          "id": 531,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "weh/tun",
+          "ozbekcha": "og‘rimoq",
+          "misol": null
+        },
+        {
+          "id": 532,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "lassen",
+          "ozbekcha": "qo‘ymoq; qoldirmoq",
+          "misol": null
+        },
+        {
+          "id": 533,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Schmerz, -en",
+          "ozbekcha": "og‘riq",
+          "misol": null
+        },
+        {
+          "id": 534,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "verschwinden",
+          "ozbekcha": "yo‘qolmoq",
+          "misol": "Dr. Kümmerling lässt alle Schmerzen verschwinden."
+        },
+        {
+          "id": 535,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "sorgen für + Akkusativ",
+          "ozbekcha": "…ni ta’minlamoq, g‘amxo‘rlik qilmoq",
+          "misol": null
+        },
+        {
+          "id": 536,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "strahlend",
+          "ozbekcha": "porloq, yorqin",
+          "misol": null
+        },
+        {
+          "id": 537,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "weiß",
+          "ozbekcha": "oq",
+          "misol": "strahlend weiße Kinderzähne"
+        },
+        {
+          "id": 538,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "die Zahnarztpraxis",
+          "ozbekcha": "stomatologiya klinikasi",
+          "misol": null
+        },
+        {
+          "id": 539,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Stock, die Stockwerke (Plural!)",
+          "ozbekcha": "qavat",
+          "misol": "dritter Stock"
+        },
+        {
+          "id": 540,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "die Termine (Plural!)",
+          "ozbekcha": "qabul vaqtlari, uchrashuvlar",
+          "misol": null
+        },
+        {
+          "id": 541,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "der Feiertag, -e",
+          "ozbekcha": "bayram kuni",
+          "misol": "an Sonn- und Feiertagen"
+        },
+        {
+          "id": 542,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 118,
+          "qism": "Anzeige 2",
+          "nemischa": "geschlossen",
+          "ozbekcha": "yopiq",
+          "misol": null
+        },
+        {
+          "id": 543,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Glück",
+          "ozbekcha": "baxt, omad",
+          "misol": "zum Glück"
+        },
+        {
+          "id": 544,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "sich etwas teilen",
+          "ozbekcha": "narsani bo‘lishmoq",
+          "misol": null
+        },
+        {
+          "id": 545,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "stören",
+          "ozbekcha": "xalaqit bermoq",
+          "misol": null
+        },
+        {
+          "id": 546,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "da",
+          "ozbekcha": "chunki",
+          "misol": null
+        },
+        {
+          "id": 547,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "… als",
+          "ozbekcha": "…ga qaraganda",
+          "misol": null
+        },
+        {
+          "id": 548,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "miteinander",
+          "ozbekcha": "birgalikda, o‘zaro",
+          "misol": "da sie viel jünger sind als ich und gerne miteinander spielen"
+        },
+        {
+          "id": 549,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Keller, -",
+          "ozbekcha": "yerto‘la",
+          "misol": null
+        },
+        {
+          "id": 550,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "riesig",
+          "ozbekcha": "ulkan, juda katta",
+          "misol": null
+        },
+        {
+          "id": 551,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Spielraum, \"-e",
+          "ozbekcha": "o‘yin xonasi",
+          "misol": null
+        },
+        {
+          "id": 552,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Schaukel",
+          "ozbekcha": "arg‘imchoq",
+          "misol": null
+        },
+        {
+          "id": 553,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Kletterwand",
+          "ozbekcha": "tirmashib chiqish devori",
+          "misol": null
+        },
+        {
+          "id": 554,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "klettern",
+          "ozbekcha": "tirmashib chiqmoq",
+          "misol": null
+        },
+        {
+          "id": 555,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 1",
+          "nemischa": "schaukeln",
+          "ozbekcha": "arg‘imchoq uchmoq",
+          "misol": null
+        },
+        {
+          "id": 556,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Mitschüler, -",
+          "ozbekcha": "sinfdosh",
+          "misol": null
+        },
+        {
+          "id": 557,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Morgen",
+          "ozbekcha": "tong, ertalab",
+          "misol": null
+        },
+        {
+          "id": 558,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Fahrrad, \"-er",
+          "ozbekcha": "velosiped",
+          "misol": null
+        },
+        {
+          "id": 559,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "zu dritt",
+          "ozbekcha": "uch kishi bo‘lib",
+          "misol": null
+        },
+        {
+          "id": 560,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "zurück",
+          "ozbekcha": "orqaga, qaytib",
+          "misol": "wir fahren wieder zu dritt zurück nach Hause"
+        },
+        {
+          "id": 561,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "nah",
+          "ozbekcha": "yaqin",
+          "misol": "ganz nah beieinander"
+        },
+        {
+          "id": 562,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Tischtennis",
+          "ozbekcha": "stol tennisi",
+          "misol": null
+        },
+        {
+          "id": 563,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Fußballtrainer, -",
+          "ozbekcha": "futbol murabbiyi",
+          "misol": null
+        },
+        {
+          "id": 564,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 120,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Trick, -s",
+          "ozbekcha": "hiyla, usul, fokus",
+          "misol": null
+        },
+        {
+          "id": 565,
+          "bolim": "Schreiben",
+          "sahifa": 124,
+          "qism": null,
+          "nemischa": "der Vorort, -e",
+          "ozbekcha": "shahar atrofi, chekka hudud",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 9,
+      "sozlar_soni": 49,
+      "sozlar": [
+        {
+          "id": 566,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "die Basketballmannschaft, -en",
+          "ozbekcha": "basketbol jamoasi",
+          "misol": null
+        },
+        {
+          "id": 567,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "der Spieler, -",
+          "ozbekcha": "o‘yinchi",
+          "misol": null
+        },
+        {
+          "id": 568,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "das Endspiel",
+          "ozbekcha": "final o‘yini",
+          "misol": null
+        },
+        {
+          "id": 569,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "trainieren",
+          "ozbekcha": "mashq qilmoq",
+          "misol": "Zeit zum Trainieren"
+        },
+        {
+          "id": 570,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "der Sportclub, -s",
+          "ozbekcha": "sport klubi",
+          "misol": null
+        },
+        {
+          "id": 571,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "die Trainingsstunde, -n",
+          "ozbekcha": "mashg‘ulot soati",
+          "misol": null
+        },
+        {
+          "id": 572,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 1",
+          "nemischa": "die Sporthalle, -n",
+          "ozbekcha": "sport zali",
+          "misol": null
+        },
+        {
+          "id": 573,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "raus",
+          "ozbekcha": "tashqariga",
+          "misol": null
+        },
+        {
+          "id": 574,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "das Klassenzimmer, -",
+          "ozbekcha": "sinf xonasi",
+          "misol": null
+        },
+        {
+          "id": 575,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "rein",
+          "ozbekcha": "ichkariga",
+          "misol": null
+        },
+        {
+          "id": 576,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Natur",
+          "ozbekcha": "tabiat",
+          "misol": "Raus aus dem Klassenzimmer - rein in die Natur!"
+        },
+        {
+          "id": 577,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "Biologie",
+          "ozbekcha": "biologiya",
+          "misol": null
+        },
+        {
+          "id": 578,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "interessiert",
+          "ozbekcha": "qiziqqan",
+          "misol": null
+        },
+        {
+          "id": 579,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Entdeckungsreise, -n",
+          "ozbekcha": "kashfiyot sayohati",
+          "misol": null
+        },
+        {
+          "id": 580,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "verschieden-",
+          "ozbekcha": "turli, har xil",
+          "misol": null
+        },
+        {
+          "id": 581,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Pflanze, -n",
+          "ozbekcha": "o‘simlik",
+          "misol": null
+        },
+        {
+          "id": 582,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "der Baum, \"-e",
+          "ozbekcha": "daraxt",
+          "misol": null
+        },
+        {
+          "id": 583,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "sammeln",
+          "ozbekcha": "yig‘moq, to‘plamoq",
+          "misol": null
+        },
+        {
+          "id": 584,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Biologielehrerin, -nen",
+          "ozbekcha": "biologiya o‘qituvchisi (ayol)",
+          "misol": null
+        },
+        {
+          "id": 585,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "informieren über + Akkusativ",
+          "ozbekcha": "… haqida xabardor qilmoq",
+          "misol": null
+        },
+        {
+          "id": 586,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "mit/bringen",
+          "ozbekcha": "o‘zi bilan olib kelmoq",
+          "misol": "Bringt etwas zum Schreiben mit."
+        },
+        {
+          "id": 587,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Schultasche, -n",
+          "ozbekcha": "maktab sumkasi",
+          "misol": null
+        },
+        {
+          "id": 588,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "die Schulbibliothek, -en",
+          "ozbekcha": "maktab kutubxonasi",
+          "misol": null
+        },
+        {
+          "id": 589,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "der Biologieraum",
+          "ozbekcha": "biologiya xonasi",
+          "misol": null
+        },
+        {
+          "id": 590,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "besetzt",
+          "ozbekcha": "band",
+          "misol": null
+        },
+        {
+          "id": 591,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 132,
+          "qism": "Anzeige 2",
+          "nemischa": "klein",
+          "ozbekcha": "kichik",
+          "misol": null
+        },
+        {
+          "id": 592,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Italiener, -",
+          "ozbekcha": "italiyalik",
+          "misol": null
+        },
+        {
+          "id": 593,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Schweiz",
+          "ozbekcha": "Shveysariya",
+          "misol": null
+        },
+        {
+          "id": 594,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "italienisch",
+          "ozbekcha": "italyan, italyancha",
+          "misol": null
+        },
+        {
+          "id": 595,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "gefallen",
+          "ozbekcha": "yoqmoq",
+          "misol": "Es gefällt mir hier sehr gut."
+        },
+        {
+          "id": 596,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "beginnen",
+          "ozbekcha": "boshlanmoq, boshlamoq",
+          "misol": null
+        },
+        {
+          "id": 597,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "um … Uhr",
+          "ozbekcha": "soat …da",
+          "misol": null
+        },
+        {
+          "id": 598,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Ende",
+          "ozbekcha": "oxir, yakun",
+          "misol": "um 14 Uhr ist er zu Ende"
+        },
+        {
+          "id": 599,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "ein bisschen",
+          "ozbekcha": "biroz",
+          "misol": null
+        },
+        {
+          "id": 600,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "schwierig",
+          "ozbekcha": "qiyin",
+          "misol": null
+        },
+        {
+          "id": 601,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Zeitschrift, -en",
+          "ozbekcha": "jurnal",
+          "misol": null
+        },
+        {
+          "id": 602,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "schnell",
+          "ozbekcha": "tez",
+          "misol": null
+        },
+        {
+          "id": 603,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Problem, -e",
+          "ozbekcha": "muammo",
+          "misol": null
+        },
+        {
+          "id": 604,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 1",
+          "nemischa": "die Sprache, -n",
+          "ozbekcha": "til",
+          "misol": null
+        },
+        {
+          "id": 605,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 2",
+          "nemischa": "französisch",
+          "ozbekcha": "fransuz, fransuzcha",
+          "misol": null
+        },
+        {
+          "id": 606,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 134,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Sprachreise, -n",
+          "ozbekcha": "til o‘rganish sayohati",
+          "misol": null
+        },
+        {
+          "id": 607,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "wirklich",
+          "ozbekcha": "haqiqatan",
+          "misol": null
+        },
+        {
+          "id": 608,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "schrecklich",
+          "ozbekcha": "dahshatli, juda yomon",
+          "misol": null
+        },
+        {
+          "id": 609,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "der Tierarzt, \"-e",
+          "ozbekcha": "veterinar, hayvonlar shifokori",
+          "misol": null
+        },
+        {
+          "id": 610,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "laufen",
+          "ozbekcha": "yugurmoq; ketmoq (ishlar)",
+          "misol": "In der Schule läuft es auch nicht viel besser."
+        },
+        {
+          "id": 611,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "die Englischarbeit, -en",
+          "ozbekcha": "ingliz tilidan nazorat ishi",
+          "misol": null
+        },
+        {
+          "id": 612,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "böse",
+          "ozbekcha": "jahli chiqqan, xafa",
+          "misol": "Jetzt sind meine Eltern böse auf mich."
+        },
+        {
+          "id": 613,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "eigentlich",
+          "ozbekcha": "aslida, o‘zi",
+          "misol": null
+        },
+        {
+          "id": 614,
+          "bolim": "Schreiben",
+          "sahifa": 138,
+          "qism": null,
+          "nemischa": "Wie geht es dir eigentlich so?",
+          "ozbekcha": "Ishlaring qalay o‘zi?",
+          "misol": null
+        }
+      ]
+    },
+    {
+      "test": 10,
+      "sozlar_soni": 39,
+      "sozlar": [
+        {
+          "id": 615,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "der Rockfan, -s",
+          "ozbekcha": "rok musiqasi muxlisi",
+          "misol": null
+        },
+        {
+          "id": 616,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "endlich",
+          "ozbekcha": "nihoyat",
+          "misol": "Es ist endlich soweit!"
+        },
+        {
+          "id": 617,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Lieblingsgruppe, -n",
+          "ozbekcha": "sevimli guruh",
+          "misol": null
+        },
+        {
+          "id": 618,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Tour, -en",
+          "ozbekcha": "gastrol safari, tur",
+          "misol": "auf Tour gehen"
+        },
+        {
+          "id": 619,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Konzerthalle, -n",
+          "ozbekcha": "konsert zali",
+          "misol": null
+        },
+        {
+          "id": 620,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Karte, -n",
+          "ozbekcha": "chipta",
+          "misol": null
+        },
+        {
+          "id": 621,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "telefonisch",
+          "ozbekcha": "telefon orqali",
+          "misol": null
+        },
+        {
+          "id": 622,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Vorreservierung",
+          "ozbekcha": "oldindan band qilish",
+          "misol": null
+        },
+        {
+          "id": 623,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "sofort",
+          "ozbekcha": "darhol",
+          "misol": null
+        },
+        {
+          "id": 624,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "möglich",
+          "ozbekcha": "mumkin",
+          "misol": "ab sofort möglich"
+        },
+        {
+          "id": 625,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Info, -s",
+          "ozbekcha": "ma’lumot",
+          "misol": null
+        },
+        {
+          "id": 626,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 1",
+          "nemischa": "die Webseite, -n",
+          "ozbekcha": "veb-sayt",
+          "misol": null
+        },
+        {
+          "id": 627,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 2",
+          "nemischa": "die Realschule",
+          "ozbekcha": "real maktab (o‘rta maktab turi)",
+          "misol": null
+        },
+        {
+          "id": 628,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 2",
+          "nemischa": "5-tägig",
+          "ozbekcha": "5 kunlik",
+          "misol": null
+        },
+        {
+          "id": 629,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 2",
+          "nemischa": "das Spielzeug, -e",
+          "ozbekcha": "o‘yinchoq",
+          "misol": null
+        },
+        {
+          "id": 630,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 2",
+          "nemischa": "das Sommerfest",
+          "ozbekcha": "yozgi bayram",
+          "misol": null
+        },
+        {
+          "id": 631,
+          "bolim": "Lesen - Teil 1",
+          "sahifa": 146,
+          "qism": "Anzeige 2",
+          "nemischa": "Los!",
+          "ozbekcha": "Qani! Boshladik!",
+          "misol": null
+        },
+        {
+          "id": 632,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Tierfreund, -e",
+          "ozbekcha": "hayvonlarni sevuvchi",
+          "misol": null
+        },
+        {
+          "id": 633,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Tiger, -",
+          "ozbekcha": "yo‘lbars",
+          "misol": null
+        },
+        {
+          "id": 634,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Löwe, -n",
+          "ozbekcha": "sher",
+          "misol": null
+        },
+        {
+          "id": 635,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Elefant, -en",
+          "ozbekcha": "fil",
+          "misol": null
+        },
+        {
+          "id": 636,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Affe, -n",
+          "ozbekcha": "maymun",
+          "misol": null
+        },
+        {
+          "id": 637,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Tierhaus, \"-er",
+          "ozbekcha": "hayvonlar uyi (hayvonot bog‘i paviloni)",
+          "misol": null
+        },
+        {
+          "id": 638,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "das Wasser",
+          "ozbekcha": "suv",
+          "misol": null
+        },
+        {
+          "id": 639,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "der Weg, -e",
+          "ozbekcha": "yo‘l",
+          "misol": null
+        },
+        {
+          "id": 640,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "dauern",
+          "ozbekcha": "davom etmoq",
+          "misol": null
+        },
+        {
+          "id": 641,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 1",
+          "nemischa": "ungefähr",
+          "ozbekcha": "taxminan",
+          "misol": null
+        },
+        {
+          "id": 642,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "wünschen",
+          "ozbekcha": "tilamoq, xohlamoq",
+          "misol": null
+        },
+        {
+          "id": 643,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Katze, -n",
+          "ozbekcha": "mushuk",
+          "misol": null
+        },
+        {
+          "id": 644,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "die Arbeit, -en",
+          "ozbekcha": "ish, mehnat",
+          "misol": "Ein Haustier macht viel Arbeit."
+        },
+        {
+          "id": 645,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "kosten",
+          "ozbekcha": "narx turmoq",
+          "misol": null
+        },
+        {
+          "id": 646,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "egal",
+          "ozbekcha": "farqi yo‘q, baribir",
+          "misol": "das ist mir egal"
+        },
+        {
+          "id": 647,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Hund, -e",
+          "ozbekcha": "it",
+          "misol": null
+        },
+        {
+          "id": 648,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Platz",
+          "ozbekcha": "joy",
+          "misol": null
+        },
+        {
+          "id": 649,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "der Monat, -e",
+          "ozbekcha": "oy",
+          "misol": null
+        },
+        {
+          "id": 650,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Tiergeschäft, -e",
+          "ozbekcha": "hayvonlar do‘koni",
+          "misol": null
+        },
+        {
+          "id": 651,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "holen",
+          "ozbekcha": "olib kelmoq",
+          "misol": null
+        },
+        {
+          "id": 652,
+          "bolim": "Lesen - Teil 2",
+          "sahifa": 148,
+          "qism": "Beschreibung 2",
+          "nemischa": "das Kätzchen, -",
+          "ozbekcha": "mushukcha",
+          "misol": null
+        },
+        {
+          "id": 653,
+          "bolim": "Schreiben",
+          "sahifa": 152,
+          "qism": null,
+          "nemischa": "darüber",
+          "ozbekcha": "bu haqda, uning ustida",
+          "misol": null
+        }
+      ]
+    }
+  ]
+}

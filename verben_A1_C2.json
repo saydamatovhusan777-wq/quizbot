@@ -1,0 +1,1428 @@
+{
+  "sarlavha": "Starke und unregelmäßige Verben (A1–C2)",
+  "jami_fellar": 174,
+  "darajalar": {
+    "A1": {
+      "soni": 37,
+      "fellar": [
+        {
+          "id": 1,
+          "infinitiv_praesens": "beginnen (beginnt)",
+          "praeteritum": "begann",
+          "perfekt": "hat begonnen",
+          "daraja": "A1",
+          "ozbekcha": "boshlamoq"
+        },
+        {
+          "id": 2,
+          "infinitiv_praesens": "bleiben (bleibt)",
+          "praeteritum": "blieb",
+          "perfekt": "ist geblieben",
+          "daraja": "A1",
+          "ozbekcha": "qolmoq"
+        },
+        {
+          "id": 3,
+          "infinitiv_praesens": "bringen (bringt)",
+          "praeteritum": "brachte",
+          "perfekt": "hat gebracht",
+          "daraja": "A1",
+          "ozbekcha": "olib kelmoq"
+        },
+        {
+          "id": 4,
+          "infinitiv_praesens": "denken (denkt)",
+          "praeteritum": "dachte",
+          "perfekt": "hat gedacht",
+          "daraja": "A1",
+          "ozbekcha": "o‘ylamoq"
+        },
+        {
+          "id": 5,
+          "infinitiv_praesens": "dürfen (darf)",
+          "praeteritum": "durfte",
+          "perfekt": "hat gedurft",
+          "daraja": "A1",
+          "ozbekcha": "mumkin bo‘lmoq"
+        },
+        {
+          "id": 6,
+          "infinitiv_praesens": "essen (isst)",
+          "praeteritum": "aß",
+          "perfekt": "hat gegessen",
+          "daraja": "A1",
+          "ozbekcha": "yemoq"
+        },
+        {
+          "id": 7,
+          "infinitiv_praesens": "fahren (fährt)",
+          "praeteritum": "fuhr",
+          "perfekt": "hat/ist gefahren",
+          "daraja": "A1",
+          "ozbekcha": "bormoq (transportda)"
+        },
+        {
+          "id": 8,
+          "infinitiv_praesens": "fangen (fängt)",
+          "praeteritum": "fing",
+          "perfekt": "hat gefangen",
+          "daraja": "A1",
+          "ozbekcha": "tutmoq"
+        },
+        {
+          "id": 9,
+          "infinitiv_praesens": "finden (findet)",
+          "praeteritum": "fand",
+          "perfekt": "hat gefunden",
+          "daraja": "A1",
+          "ozbekcha": "topmoq"
+        },
+        {
+          "id": 10,
+          "infinitiv_praesens": "fliegen (fliegt)",
+          "praeteritum": "flog",
+          "perfekt": "hat/ist geflogen",
+          "daraja": "A1",
+          "ozbekcha": "uchmoq"
+        },
+        {
+          "id": 11,
+          "infinitiv_praesens": "geben (gibt)",
+          "praeteritum": "gab",
+          "perfekt": "hat gegeben",
+          "daraja": "A1",
+          "ozbekcha": "bermoq"
+        },
+        {
+          "id": 12,
+          "infinitiv_praesens": "gehen (geht)",
+          "praeteritum": "ging",
+          "perfekt": "ist gegangen",
+          "daraja": "A1",
+          "ozbekcha": "bormoq"
+        },
+        {
+          "id": 13,
+          "infinitiv_praesens": "haben (hat)",
+          "praeteritum": "hatte",
+          "perfekt": "hat gehabt",
+          "daraja": "A1",
+          "ozbekcha": "ega bo‘lmoq"
+        },
+        {
+          "id": 14,
+          "infinitiv_praesens": "heißen (heißt)",
+          "praeteritum": "hieß",
+          "perfekt": "hat geheißen",
+          "daraja": "A1",
+          "ozbekcha": "atamoq"
+        },
+        {
+          "id": 15,
+          "infinitiv_praesens": "helfen (hilft)",
+          "praeteritum": "half",
+          "perfekt": "hat geholfen",
+          "daraja": "A1",
+          "ozbekcha": "yordam bermoq"
+        },
+        {
+          "id": 16,
+          "infinitiv_praesens": "kennen (kennt)",
+          "praeteritum": "kannte",
+          "perfekt": "hat gekannt",
+          "daraja": "A1",
+          "ozbekcha": "tanimoq"
+        },
+        {
+          "id": 17,
+          "infinitiv_praesens": "kommen (kommt)",
+          "praeteritum": "kam",
+          "perfekt": "ist gekommen",
+          "daraja": "A1",
+          "ozbekcha": "kelmoq"
+        },
+        {
+          "id": 18,
+          "infinitiv_praesens": "können (kann)",
+          "praeteritum": "konnte",
+          "perfekt": "hat gekonnt",
+          "daraja": "A1",
+          "ozbekcha": "qila olmoq"
+        },
+        {
+          "id": 19,
+          "infinitiv_praesens": "lesen (liest)",
+          "praeteritum": "las",
+          "perfekt": "hat gelesen",
+          "daraja": "A1",
+          "ozbekcha": "o‘qimoq"
+        },
+        {
+          "id": 20,
+          "infinitiv_praesens": "mögen (mag)",
+          "praeteritum": "mochte",
+          "perfekt": "hat gemocht",
+          "daraja": "A1",
+          "ozbekcha": "istamoq"
+        },
+        {
+          "id": 21,
+          "infinitiv_praesens": "müssen (muss)",
+          "praeteritum": "musste",
+          "perfekt": "hat gemusst",
+          "daraja": "A1",
+          "ozbekcha": "kerak bo‘lmoq"
+        },
+        {
+          "id": 22,
+          "infinitiv_praesens": "nehmen (nimmt)",
+          "praeteritum": "nahm",
+          "perfekt": "hat genommen",
+          "daraja": "A1",
+          "ozbekcha": "olmoq"
+        },
+        {
+          "id": 23,
+          "infinitiv_praesens": "rufen (ruft)",
+          "praeteritum": "rief",
+          "perfekt": "hat gerufen",
+          "daraja": "A1",
+          "ozbekcha": "chaqirmoq"
+        },
+        {
+          "id": 24,
+          "infinitiv_praesens": "schlafen (schläft)",
+          "praeteritum": "schlief",
+          "perfekt": "hat geschlafen",
+          "daraja": "A1",
+          "ozbekcha": "uxlamoq"
+        },
+        {
+          "id": 25,
+          "infinitiv_praesens": "schreiben (schreibt)",
+          "praeteritum": "schrieb",
+          "perfekt": "hat geschrieben",
+          "daraja": "A1",
+          "ozbekcha": "yozmoq"
+        },
+        {
+          "id": 26,
+          "infinitiv_praesens": "schwimmen (schwimmt)",
+          "praeteritum": "schwamm",
+          "perfekt": "hat/ist geschwommen",
+          "daraja": "A1",
+          "ozbekcha": "suzmoq"
+        },
+        {
+          "id": 27,
+          "infinitiv_praesens": "sehen (sieht)",
+          "praeteritum": "sah",
+          "perfekt": "hat gesehen",
+          "daraja": "A1",
+          "ozbekcha": "ko‘rmoq"
+        },
+        {
+          "id": 28,
+          "infinitiv_praesens": "sein (ist)",
+          "praeteritum": "war",
+          "perfekt": "ist gewesen",
+          "daraja": "A1",
+          "ozbekcha": "bo‘lmoq"
+        },
+        {
+          "id": 29,
+          "infinitiv_praesens": "singen (singt)",
+          "praeteritum": "sang",
+          "perfekt": "hat gesungen",
+          "daraja": "A1",
+          "ozbekcha": "ashula aytmoq"
+        },
+        {
+          "id": 30,
+          "infinitiv_praesens": "sollen (soll)",
+          "praeteritum": "sollte",
+          "perfekt": "hat gesollt",
+          "daraja": "A1",
+          "ozbekcha": "lozim bo‘lmoq"
+        },
+        {
+          "id": 31,
+          "infinitiv_praesens": "sprechen (spricht)",
+          "praeteritum": "sprach",
+          "perfekt": "hat gesprochen",
+          "daraja": "A1",
+          "ozbekcha": "gapirmoq"
+        },
+        {
+          "id": 32,
+          "infinitiv_praesens": "stehen (steht)",
+          "praeteritum": "stand",
+          "perfekt": "hat gestanden",
+          "daraja": "A1",
+          "ozbekcha": "turmoq"
+        },
+        {
+          "id": 33,
+          "infinitiv_praesens": "treffen (trifft)",
+          "praeteritum": "traf",
+          "perfekt": "hat getroffen",
+          "daraja": "A1",
+          "ozbekcha": "uchrashmoq"
+        },
+        {
+          "id": 34,
+          "infinitiv_praesens": "trinken (trinkt)",
+          "praeteritum": "trank",
+          "perfekt": "hat getrunken",
+          "daraja": "A1",
+          "ozbekcha": "ichmoq"
+        },
+        {
+          "id": 35,
+          "infinitiv_praesens": "tun (tut)",
+          "praeteritum": "tat",
+          "perfekt": "hat getan",
+          "daraja": "A1",
+          "ozbekcha": "qilmoq, bajarmoq"
+        },
+        {
+          "id": 36,
+          "infinitiv_praesens": "wissen (weiß)",
+          "praeteritum": "wusste",
+          "perfekt": "hat gewusst",
+          "daraja": "A1",
+          "ozbekcha": "bilmoq"
+        },
+        {
+          "id": 37,
+          "infinitiv_praesens": "wollen (will)",
+          "praeteritum": "wollte",
+          "perfekt": "hat gewollt",
+          "daraja": "A1",
+          "ozbekcha": "xohlamoq"
+        }
+      ]
+    },
+    "A2": {
+      "soni": 26,
+      "fellar": [
+        {
+          "id": 38,
+          "infinitiv_praesens": "backen (backt)",
+          "praeteritum": "buk*",
+          "perfekt": "hat gebacken*",
+          "daraja": "A2",
+          "ozbekcha": "pishirmoq"
+        },
+        {
+          "id": 39,
+          "infinitiv_praesens": "biegen (biegt)",
+          "praeteritum": "bog",
+          "perfekt": "hat/ist gebogen",
+          "daraja": "A2",
+          "ozbekcha": "egmoq, bukmoq"
+        },
+        {
+          "id": 40,
+          "infinitiv_praesens": "bieten (bietet)",
+          "praeteritum": "bot",
+          "perfekt": "hat geboten",
+          "daraja": "A2",
+          "ozbekcha": "taklif qilmoq"
+        },
+        {
+          "id": 41,
+          "infinitiv_praesens": "bitten (bittet)",
+          "praeteritum": "bat",
+          "perfekt": "hat gebeten",
+          "daraja": "A2",
+          "ozbekcha": "iltimos qilmoq"
+        },
+        {
+          "id": 42,
+          "infinitiv_praesens": "braten (brät)",
+          "praeteritum": "briet",
+          "perfekt": "hat gebraten",
+          "daraja": "A2",
+          "ozbekcha": "qovurmoq"
+        },
+        {
+          "id": 43,
+          "infinitiv_praesens": "fallen (fällt)",
+          "praeteritum": "fiel",
+          "perfekt": "ist gefallen",
+          "daraja": "A2",
+          "ozbekcha": "yiqilmoq"
+        },
+        {
+          "id": 44,
+          "infinitiv_praesens": "gefallen (gefällt)",
+          "praeteritum": "gefiel",
+          "perfekt": "hat gefallen",
+          "daraja": "A2",
+          "ozbekcha": "ma’qul bo‘lmoq"
+        },
+        {
+          "id": 45,
+          "infinitiv_praesens": "gewinnen (gewinnt)",
+          "praeteritum": "gewann",
+          "perfekt": "hat gewonnen",
+          "daraja": "A2",
+          "ozbekcha": "yutib olmoq"
+        },
+        {
+          "id": 46,
+          "infinitiv_praesens": "laden (lädt)",
+          "praeteritum": "lud",
+          "perfekt": "hat geladen",
+          "daraja": "A2",
+          "ozbekcha": "taklif etmoq"
+        },
+        {
+          "id": 47,
+          "infinitiv_praesens": "laufen (läuft)",
+          "praeteritum": "lief",
+          "perfekt": "ist gelaufen",
+          "daraja": "A2",
+          "ozbekcha": "yugurmoq"
+        },
+        {
+          "id": 48,
+          "infinitiv_praesens": "liegen (liegt)",
+          "praeteritum": "lag",
+          "perfekt": "hat gelegen",
+          "daraja": "A2",
+          "ozbekcha": "yotmoq"
+        },
+        {
+          "id": 49,
+          "infinitiv_praesens": "nennen (nennt)",
+          "praeteritum": "nannte",
+          "perfekt": "hat genannt",
+          "daraja": "A2",
+          "ozbekcha": "atamoq"
+        },
+        {
+          "id": 50,
+          "infinitiv_praesens": "rennen (rennt)",
+          "praeteritum": "rannte",
+          "perfekt": "ist gerannt",
+          "daraja": "A2",
+          "ozbekcha": "yugurmoq"
+        },
+        {
+          "id": 51,
+          "infinitiv_praesens": "riechen (riecht)",
+          "praeteritum": "roch",
+          "perfekt": "hat gerochen",
+          "daraja": "A2",
+          "ozbekcha": "hidlamoq"
+        },
+        {
+          "id": 52,
+          "infinitiv_praesens": "schließen (schließt)",
+          "praeteritum": "schloss",
+          "perfekt": "hat geschlossen",
+          "daraja": "A2",
+          "ozbekcha": "yopmoq"
+        },
+        {
+          "id": 53,
+          "infinitiv_praesens": "sitzen (sitzt)",
+          "praeteritum": "saß",
+          "perfekt": "hat gesessen",
+          "daraja": "A2",
+          "ozbekcha": "o‘tirmoq"
+        },
+        {
+          "id": 54,
+          "infinitiv_praesens": "steigen (steigt)",
+          "praeteritum": "stieg",
+          "perfekt": "ist gestiegen",
+          "daraja": "A2",
+          "ozbekcha": "ko‘tarilmoq, chiqmoq"
+        },
+        {
+          "id": 55,
+          "infinitiv_praesens": "sterben (stirbt)",
+          "praeteritum": "starb",
+          "perfekt": "ist gestorben",
+          "daraja": "A2",
+          "ozbekcha": "o‘lmoq"
+        },
+        {
+          "id": 56,
+          "infinitiv_praesens": "treiben (treibt)",
+          "praeteritum": "trieb",
+          "perfekt": "hat/ist getrieben",
+          "daraja": "A2",
+          "ozbekcha": "shug‘ullanmoq"
+        },
+        {
+          "id": 57,
+          "infinitiv_praesens": "vergessen (vergisst)",
+          "praeteritum": "vergaß",
+          "perfekt": "hat vergessen",
+          "daraja": "A2",
+          "ozbekcha": "unutmoq"
+        },
+        {
+          "id": 58,
+          "infinitiv_praesens": "verlieren (verliert)",
+          "praeteritum": "verlor",
+          "perfekt": "hat verloren",
+          "daraja": "A2",
+          "ozbekcha": "yo‘qotmoq"
+        },
+        {
+          "id": 59,
+          "infinitiv_praesens": "wachsen (wächst)",
+          "praeteritum": "wuchs",
+          "perfekt": "ist gewachsen",
+          "daraja": "A2",
+          "ozbekcha": "o‘smoq"
+        },
+        {
+          "id": 60,
+          "infinitiv_praesens": "waschen (wäscht)",
+          "praeteritum": "wusch",
+          "perfekt": "hat gewaschen",
+          "daraja": "A2",
+          "ozbekcha": "yuvmoq"
+        },
+        {
+          "id": 61,
+          "infinitiv_praesens": "werden (wird)",
+          "praeteritum": "wurde",
+          "perfekt": "ist geworden",
+          "daraja": "A2",
+          "ozbekcha": "bo‘lmoq"
+        },
+        {
+          "id": 62,
+          "infinitiv_praesens": "werfen (wirft)",
+          "praeteritum": "warf",
+          "perfekt": "hat geworfen",
+          "daraja": "A2",
+          "ozbekcha": "otmoq, uloqtirmoq"
+        },
+        {
+          "id": 63,
+          "infinitiv_praesens": "ziehen (zieht)",
+          "praeteritum": "zog",
+          "perfekt": "hat/ist gezogen",
+          "daraja": "A2",
+          "ozbekcha": "tortmoq"
+        }
+      ]
+    },
+    "B1": {
+      "soni": 56,
+      "fellar": [
+        {
+          "id": 64,
+          "infinitiv_praesens": "befehlen (befiehlt)",
+          "praeteritum": "befahl",
+          "perfekt": "hat befohlen",
+          "daraja": "B1",
+          "ozbekcha": "buyruq bermoq"
+        },
+        {
+          "id": 65,
+          "infinitiv_praesens": "beißen (beißt)",
+          "praeteritum": "biss",
+          "perfekt": "hat gebissen",
+          "daraja": "B1",
+          "ozbekcha": "tishlamoq"
+        },
+        {
+          "id": 66,
+          "infinitiv_praesens": "binden (bindet)",
+          "praeteritum": "band",
+          "perfekt": "hat gebunden",
+          "daraja": "B1",
+          "ozbekcha": "bog‘lamoq"
+        },
+        {
+          "id": 67,
+          "infinitiv_praesens": "brechen (bricht)",
+          "praeteritum": "brach",
+          "perfekt": "hat/ist gebrochen",
+          "daraja": "B1",
+          "ozbekcha": "sindirmoq"
+        },
+        {
+          "id": 68,
+          "infinitiv_praesens": "brennen (brennt)",
+          "praeteritum": "brannte",
+          "perfekt": "hat gebrannt",
+          "daraja": "B1",
+          "ozbekcha": "yonmoq"
+        },
+        {
+          "id": 69,
+          "infinitiv_praesens": "empfehlen (empfiehlt)",
+          "praeteritum": "empfahl",
+          "perfekt": "hat empfohlen",
+          "daraja": "B1",
+          "ozbekcha": "tavsiya qilmoq"
+        },
+        {
+          "id": 70,
+          "infinitiv_praesens": "erschrecken (erschrickt*)",
+          "praeteritum": "erschrak*",
+          "perfekt": "ist erschrocken*",
+          "daraja": "B1",
+          "ozbekcha": "qo‘rq(it)moq"
+        },
+        {
+          "id": 71,
+          "infinitiv_praesens": "fliehen (flieht)",
+          "praeteritum": "floh",
+          "perfekt": "ist geflohen",
+          "daraja": "B1",
+          "ozbekcha": "qochmoq"
+        },
+        {
+          "id": 72,
+          "infinitiv_praesens": "fließen (fließt)",
+          "praeteritum": "floss",
+          "perfekt": "ist geflossen",
+          "daraja": "B1",
+          "ozbekcha": "oqmoq"
+        },
+        {
+          "id": 73,
+          "infinitiv_praesens": "fressen (frisst)",
+          "praeteritum": "fraß",
+          "perfekt": "hat gefressen",
+          "daraja": "B1",
+          "ozbekcha": "yemoq"
+        },
+        {
+          "id": 74,
+          "infinitiv_praesens": "frieren (friert)",
+          "praeteritum": "fror",
+          "perfekt": "hat/ist gefroren",
+          "daraja": "B1",
+          "ozbekcha": "sovuq qotmoq"
+        },
+        {
+          "id": 75,
+          "infinitiv_praesens": "gelingen (gelingt)",
+          "praeteritum": "gelang",
+          "perfekt": "ist gelungen",
+          "daraja": "B1",
+          "ozbekcha": "o‘ngidan kelmoq, uddasaidan chiqmoq"
+        },
+        {
+          "id": 76,
+          "infinitiv_praesens": "gelten (gilt)",
+          "praeteritum": "galt",
+          "perfekt": "hat gegolten",
+          "daraja": "B1",
+          "ozbekcha": "1.turmoq 2.yaramoq"
+        },
+        {
+          "id": 77,
+          "infinitiv_praesens": "genießen (genießt)",
+          "praeteritum": "genoss",
+          "perfekt": "hat genossen",
+          "daraja": "B1",
+          "ozbekcha": "rohatlanmoq"
+        },
+        {
+          "id": 78,
+          "infinitiv_praesens": "geschehen (geschieht)",
+          "praeteritum": "geschah",
+          "perfekt": "ist geschehen",
+          "daraja": "B1",
+          "ozbekcha": "yuz bermoq, sodir bo‘lmoq"
+        },
+        {
+          "id": 79,
+          "infinitiv_praesens": "gießen (gießt)",
+          "praeteritum": "goss",
+          "perfekt": "hat gegossen",
+          "daraja": "B1",
+          "ozbekcha": "quymoq"
+        },
+        {
+          "id": 80,
+          "infinitiv_praesens": "gleichen (gleicht)",
+          "praeteritum": "glich",
+          "perfekt": "hat geglichen",
+          "daraja": "B1",
+          "ozbekcha": "o‘xshamoq"
+        },
+        {
+          "id": 81,
+          "infinitiv_praesens": "graben (gräbt)",
+          "praeteritum": "grub",
+          "perfekt": "hat gegraben",
+          "daraja": "B1",
+          "ozbekcha": "qazimoq, kavlamoq"
+        },
+        {
+          "id": 82,
+          "infinitiv_praesens": "greifen (greift)",
+          "praeteritum": "griff",
+          "perfekt": "hat gegriffen",
+          "daraja": "B1",
+          "ozbekcha": "tutmoq"
+        },
+        {
+          "id": 83,
+          "infinitiv_praesens": "halten (hält)",
+          "praeteritum": "hielt",
+          "perfekt": "hat gehalten",
+          "daraja": "B1",
+          "ozbekcha": "ushlab turmoq"
+        },
+        {
+          "id": 84,
+          "infinitiv_praesens": "hängen (hängt)",
+          "praeteritum": "hing*",
+          "perfekt": "hat gehangen*",
+          "daraja": "B1",
+          "ozbekcha": "osmoq"
+        },
+        {
+          "id": 85,
+          "infinitiv_praesens": "heben (hebt)",
+          "praeteritum": "hob",
+          "perfekt": "hat gehoben",
+          "daraja": "B1",
+          "ozbekcha": "ko‘tarmoq"
+        },
+        {
+          "id": 86,
+          "infinitiv_praesens": "klingen (klingt)",
+          "praeteritum": "klang",
+          "perfekt": "hat geklungen",
+          "daraja": "B1",
+          "ozbekcha": "jaranglamoq"
+        },
+        {
+          "id": 87,
+          "infinitiv_praesens": "lassen (lässt)",
+          "praeteritum": "ließ",
+          "perfekt": "hat gelassen",
+          "daraja": "B1",
+          "ozbekcha": "qoldirmoq"
+        },
+        {
+          "id": 88,
+          "infinitiv_praesens": "leiden (leidet)",
+          "praeteritum": "litt",
+          "perfekt": "hat gelitten",
+          "daraja": "B1",
+          "ozbekcha": "azob chekmoq"
+        },
+        {
+          "id": 89,
+          "infinitiv_praesens": "leihen (leiht)",
+          "praeteritum": "lieh",
+          "perfekt": "hat geliehen",
+          "daraja": "B1",
+          "ozbekcha": "qarz olmoq"
+        },
+        {
+          "id": 90,
+          "infinitiv_praesens": "lügen (lügt)",
+          "praeteritum": "log",
+          "perfekt": "hat gelogen",
+          "daraja": "B1",
+          "ozbekcha": "aldamoq"
+        },
+        {
+          "id": 91,
+          "infinitiv_praesens": "meiden (meidet)",
+          "praeteritum": "mied",
+          "perfekt": "hat gemieden",
+          "daraja": "B1",
+          "ozbekcha": "qochmoq, o‘zini chetga olmoq"
+        },
+        {
+          "id": 92,
+          "infinitiv_praesens": "messen (misst)",
+          "praeteritum": "maß",
+          "perfekt": "hat gemessen",
+          "daraja": "B1",
+          "ozbekcha": "o‘lchamoq"
+        },
+        {
+          "id": 93,
+          "infinitiv_praesens": "raten (rät)",
+          "praeteritum": "riet",
+          "perfekt": "hat geraten",
+          "daraja": "B1",
+          "ozbekcha": "maslahat bermoq, topmoq"
+        },
+        {
+          "id": 94,
+          "infinitiv_praesens": "reiben (reibt)",
+          "praeteritum": "rieb",
+          "perfekt": "hat gerieben",
+          "daraja": "B1",
+          "ozbekcha": "ishqalamoq, uqalamoq"
+        },
+        {
+          "id": 95,
+          "infinitiv_praesens": "reiten (reitet)",
+          "praeteritum": "ritt",
+          "perfekt": "hat/ist geritten",
+          "daraja": "B1",
+          "ozbekcha": "minib yurmoq"
+        },
+        {
+          "id": 96,
+          "infinitiv_praesens": "schaffen (schafft)",
+          "praeteritum": "schuf*",
+          "perfekt": "hat geschaffen*",
+          "daraja": "B1",
+          "ozbekcha": "yaratmoq, ijod qilmoq"
+        },
+        {
+          "id": 97,
+          "infinitiv_praesens": "scheiden (scheidet)",
+          "praeteritum": "schied",
+          "perfekt": "hat/ist geschieden",
+          "daraja": "B1",
+          "ozbekcha": "ajratmoq, ajralishmoq"
+        },
+        {
+          "id": 98,
+          "infinitiv_praesens": "scheinen (scheint)",
+          "praeteritum": "schien",
+          "perfekt": "hat geschienen",
+          "daraja": "B1",
+          "ozbekcha": "tuyulmoq, ko‘rinmoq"
+        },
+        {
+          "id": 99,
+          "infinitiv_praesens": "scheißen (scheißt)",
+          "praeteritum": "schiss",
+          "perfekt": "hat geschissen",
+          "daraja": "B1",
+          "ozbekcha": "ahmoqlik"
+        },
+        {
+          "id": 100,
+          "infinitiv_praesens": "schieben (schiebt)",
+          "praeteritum": "schob",
+          "perfekt": "hat geschoben",
+          "daraja": "B1",
+          "ozbekcha": "surmoq, siljitmoq"
+        },
+        {
+          "id": 101,
+          "infinitiv_praesens": "schießen (schießt)",
+          "praeteritum": "schoss",
+          "perfekt": "hat/ist geschossen",
+          "daraja": "B1",
+          "ozbekcha": "otmoq, o‘t otmoq"
+        },
+        {
+          "id": 102,
+          "infinitiv_praesens": "schlagen (schlägt)",
+          "praeteritum": "schlug",
+          "perfekt": "hat geschlagen",
+          "daraja": "B1",
+          "ozbekcha": "urmoq, mag‘lubiyatga uchratmoq"
+        },
+        {
+          "id": 103,
+          "infinitiv_praesens": "schmeißen (schmeißt)",
+          "praeteritum": "schmiss",
+          "perfekt": "hat geschmissen",
+          "daraja": "B1",
+          "ozbekcha": "otib yubormoq, irg‘itmoq, tashlamoq, uddalamoq"
+        },
+        {
+          "id": 104,
+          "infinitiv_praesens": "schneiden (schneidet)",
+          "praeteritum": "schnitt",
+          "perfekt": "hat geschnitten",
+          "daraja": "B1",
+          "ozbekcha": "qirqmoq, kesmoq"
+        },
+        {
+          "id": 105,
+          "infinitiv_praesens": "schreien (schreit)",
+          "praeteritum": "schrie",
+          "perfekt": "hat geschrien",
+          "daraja": "B1",
+          "ozbekcha": "qichqirmoq, dodlamoq"
+        },
+        {
+          "id": 106,
+          "infinitiv_praesens": "senden (sendet)",
+          "praeteritum": "sandte*",
+          "perfekt": "hat gesandt*",
+          "daraja": "B1",
+          "ozbekcha": "yubormoq, radio orqali eshitmoq"
+        },
+        {
+          "id": 107,
+          "infinitiv_praesens": "sinken (sinkt)",
+          "praeteritum": "sank",
+          "perfekt": "ist gesunken",
+          "daraja": "B1",
+          "ozbekcha": "yiqilmoq, ruhi tushmoq"
+        },
+        {
+          "id": 108,
+          "infinitiv_praesens": "springen (springt)",
+          "praeteritum": "sprang",
+          "perfekt": "ist gesprungen",
+          "daraja": "B1",
+          "ozbekcha": "sakramoq"
+        },
+        {
+          "id": 109,
+          "infinitiv_praesens": "stehlen (stiehlt)",
+          "praeteritum": "stahl",
+          "perfekt": "hat gestohlen",
+          "daraja": "B1",
+          "ozbekcha": "og‘irlamoq"
+        },
+        {
+          "id": 110,
+          "infinitiv_praesens": "stinken (stinkt)",
+          "praeteritum": "stank",
+          "perfekt": "hat gestunken",
+          "daraja": "B1",
+          "ozbekcha": "sasimoq"
+        },
+        {
+          "id": 111,
+          "infinitiv_praesens": "streiten (streitet)",
+          "praeteritum": "stritt",
+          "perfekt": "hat gestritten",
+          "daraja": "B1",
+          "ozbekcha": "bahslashmoq, kurashmoq"
+        },
+        {
+          "id": 112,
+          "infinitiv_praesens": "tragen (trägt)",
+          "praeteritum": "trug",
+          "perfekt": "hat getragen",
+          "daraja": "B1",
+          "ozbekcha": "ko‘tarib olib bormoq, kiymoq"
+        },
+        {
+          "id": 113,
+          "infinitiv_praesens": "treten (tritt)",
+          "praeteritum": "trat",
+          "perfekt": "hat/ist getreten",
+          "daraja": "B1",
+          "ozbekcha": "kirmoq"
+        },
+        {
+          "id": 114,
+          "infinitiv_praesens": "trügen (trügt)",
+          "praeteritum": "trog",
+          "perfekt": "hat getrogen",
+          "daraja": "B1",
+          "ozbekcha": "aldamoq, firib bermoq"
+        },
+        {
+          "id": 115,
+          "infinitiv_praesens": "verzeihen (verzeiht)",
+          "praeteritum": "verzieh",
+          "perfekt": "hat verziehen",
+          "daraja": "B1",
+          "ozbekcha": "kechirmoq"
+        },
+        {
+          "id": 116,
+          "infinitiv_praesens": "weisen (weist)",
+          "praeteritum": "wies",
+          "perfekt": "hat gewiesen",
+          "daraja": "B1",
+          "ozbekcha": "yo‘l ko‘rsatmoq"
+        },
+        {
+          "id": 117,
+          "infinitiv_praesens": "werben (wirbt)",
+          "praeteritum": "warb",
+          "perfekt": "hat geworben",
+          "daraja": "B1",
+          "ozbekcha": "jalb qilmoq, reklama qilmoq"
+        },
+        {
+          "id": 118,
+          "infinitiv_praesens": "wiegen (wiegt)",
+          "praeteritum": "wog",
+          "perfekt": "hat gewogen",
+          "daraja": "B1",
+          "ozbekcha": "tortmoq, chamalab ko‘rmoq"
+        },
+        {
+          "id": 119,
+          "infinitiv_praesens": "zwingen (zwingt)",
+          "praeteritum": "zwang",
+          "perfekt": "hat gezwungen",
+          "daraja": "B1",
+          "ozbekcha": "majbur qilmoq, zo‘rlamoq"
+        }
+      ]
+    },
+    "B2": {
+      "soni": 21,
+      "fellar": [
+        {
+          "id": 120,
+          "infinitiv_praesens": "bergen (birgt)",
+          "praeteritum": "barg",
+          "perfekt": "hat geborgen",
+          "daraja": "B2",
+          "ozbekcha": "yashirmoq, berkitmoq"
+        },
+        {
+          "id": 121,
+          "infinitiv_praesens": "blasen (bläst)",
+          "praeteritum": "blies",
+          "perfekt": "hat geblasen",
+          "daraja": "B2",
+          "ozbekcha": "puflamoq"
+        },
+        {
+          "id": 122,
+          "infinitiv_praesens": "gebären (gebärt)",
+          "praeteritum": "gebar",
+          "perfekt": "hat geboren",
+          "daraja": "B2",
+          "ozbekcha": "tug‘moq"
+        },
+        {
+          "id": 123,
+          "infinitiv_praesens": "pfeifen (pfeift)",
+          "praeteritum": "pfiff",
+          "perfekt": "hat gepfiffen",
+          "daraja": "B2",
+          "ozbekcha": "hushtak chalmoq"
+        },
+        {
+          "id": 124,
+          "infinitiv_praesens": "reißen (reißt)",
+          "praeteritum": "riss",
+          "perfekt": "hat gerissen",
+          "daraja": "B2",
+          "ozbekcha": "yulmoq"
+        },
+        {
+          "id": 125,
+          "infinitiv_praesens": "ringen (ringt)",
+          "praeteritum": "rang",
+          "perfekt": "hat gerungen",
+          "daraja": "B2",
+          "ozbekcha": "kurashmoq"
+        },
+        {
+          "id": 126,
+          "infinitiv_praesens": "saufen (säuft)",
+          "praeteritum": "soff",
+          "perfekt": "hat gesoffen",
+          "daraja": "B2",
+          "ozbekcha": "ichmoq"
+        },
+        {
+          "id": 127,
+          "infinitiv_praesens": "schmelzen (schmilzt)",
+          "praeteritum": "schmolz",
+          "perfekt": "hat/ist geschmolzen",
+          "daraja": "B2",
+          "ozbekcha": "eritmoq"
+        },
+        {
+          "id": 128,
+          "infinitiv_praesens": "schreiten (schreitet)",
+          "praeteritum": "schritt",
+          "perfekt": "ist geschritten",
+          "daraja": "B2",
+          "ozbekcha": "qadam tashlamoq, odimlamoq"
+        },
+        {
+          "id": 129,
+          "infinitiv_praesens": "schweigen (schweigt)",
+          "praeteritum": "schwieg",
+          "perfekt": "hat geschwiegen",
+          "daraja": "B2",
+          "ozbekcha": "jim turmoq"
+        },
+        {
+          "id": 130,
+          "infinitiv_praesens": "schwellen (schwillt)",
+          "praeteritum": "schwoll",
+          "perfekt": "ist geschwollen",
+          "daraja": "B2",
+          "ozbekcha": "shishmoq, to‘lishmoq, ko‘paymoq"
+        },
+        {
+          "id": 131,
+          "infinitiv_praesens": "schwinden (schwindet)",
+          "praeteritum": "schwand",
+          "perfekt": "ist geschwunden",
+          "daraja": "B2",
+          "ozbekcha": "1.kamaymoq, pasaymoq 2.o‘tmoq (vaqt) 3.yo‘qolmoq, g‘oyib bo‘lmoq"
+        },
+        {
+          "id": 132,
+          "infinitiv_praesens": "schwören (schwört)",
+          "praeteritum": "schwor",
+          "perfekt": "hat geschworen",
+          "daraja": "B2",
+          "ozbekcha": "qasam ichmoq"
+        },
+        {
+          "id": 133,
+          "infinitiv_praesens": "spinnen (spinnt)",
+          "praeteritum": "spann",
+          "perfekt": "hat gesponnen",
+          "daraja": "B2",
+          "ozbekcha": "yigirmoq"
+        },
+        {
+          "id": 134,
+          "infinitiv_praesens": "stechen (sticht)",
+          "praeteritum": "stach",
+          "perfekt": "hat gestochen",
+          "daraja": "B2",
+          "ozbekcha": "1.suqmoq, sanchmoq 2.o‘ymoq 3.so‘ymoq, so‘yib o‘ldirmoq 4.(karta o‘yinida) karta bilan urmoq 5.(metalga) o‘yib yozmoq 6.qirqmoq, kemoq"
+        },
+        {
+          "id": 135,
+          "infinitiv_praesens": "stoßen (stößt)",
+          "praeteritum": "stieß",
+          "perfekt": "hat/ist gestoßen",
+          "daraja": "B2",
+          "ozbekcha": "itarmoq, urilmoq"
+        },
+        {
+          "id": 136,
+          "infinitiv_praesens": "streichen (streicht)",
+          "praeteritum": "strich",
+          "perfekt": "hat/ist gestrichen",
+          "daraja": "B2",
+          "ozbekcha": "surtmoq, silamoq"
+        },
+        {
+          "id": 137,
+          "infinitiv_praesens": "verderben (verdirbt)",
+          "praeteritum": "verdarb",
+          "perfekt": "hat/ist verdorben",
+          "daraja": "B2",
+          "ozbekcha": "buzmoq"
+        },
+        {
+          "id": 138,
+          "infinitiv_praesens": "weichen (weicht)",
+          "praeteritum": "wich",
+          "perfekt": "ist gewichen",
+          "daraja": "B2",
+          "ozbekcha": "yumshoq (muloyim)"
+        },
+        {
+          "id": 139,
+          "infinitiv_praesens": "wenden (wendet)",
+          "praeteritum": "wandte*",
+          "perfekt": "hat gewandt*",
+          "daraja": "B2",
+          "ozbekcha": "qaytarmoq, burmoq"
+        },
+        {
+          "id": 140,
+          "infinitiv_praesens": "winden (windet)",
+          "praeteritum": "wand",
+          "perfekt": "hat gewunden",
+          "daraja": "B2",
+          "ozbekcha": "o‘ramoq, kavlamoq"
+        }
+      ]
+    },
+    "C1": {
+      "soni": 22,
+      "fellar": [
+        {
+          "id": 141,
+          "infinitiv_praesens": "bewegen (bewegt)",
+          "praeteritum": "bewog*",
+          "perfekt": "hat bewogen*",
+          "daraja": "C1",
+          "ozbekcha": "surmoq, siljitmoq"
+        },
+        {
+          "id": 142,
+          "infinitiv_praesens": "dringen (dringt)",
+          "praeteritum": "drang",
+          "perfekt": "hat/ist gedrungen",
+          "daraja": "C1",
+          "ozbekcha": "bajartirmoq"
+        },
+        {
+          "id": 143,
+          "infinitiv_praesens": "erlöschen (erlischt)",
+          "praeteritum": "erlosch",
+          "perfekt": "ist erloschen",
+          "daraja": "C1",
+          "ozbekcha": "o‘chmoq, o‘chib qolmoq"
+        },
+        {
+          "id": 144,
+          "infinitiv_praesens": "fechten (ficht)",
+          "praeteritum": "focht",
+          "perfekt": "hat gefochten",
+          "daraja": "C1",
+          "ozbekcha": "qilichbozlik qilmoq"
+        },
+        {
+          "id": 145,
+          "infinitiv_praesens": "gedeihen (gedeiht)",
+          "praeteritum": "gedieh",
+          "perfekt": "ist gediehen",
+          "daraja": "C1",
+          "ozbekcha": "o‘smoq, rivojlanmoq"
+        },
+        {
+          "id": 146,
+          "infinitiv_praesens": "genesen (genest)",
+          "praeteritum": "genas",
+          "perfekt": "ist genesen",
+          "daraja": "C1",
+          "ozbekcha": "sog‘aymoq, sog‘ayib ketmoq"
+        },
+        {
+          "id": 147,
+          "infinitiv_praesens": "gleiten (gleitet)",
+          "praeteritum": "glitt",
+          "perfekt": "ist geglitten",
+          "daraja": "C1",
+          "ozbekcha": "sirg‘anmoq, sirpanmoq"
+        },
+        {
+          "id": 148,
+          "infinitiv_praesens": "klimmen (klimmt)",
+          "praeteritum": "klomm*",
+          "perfekt": "ist geklommen*",
+          "daraja": "C1",
+          "ozbekcha": "tirmashib chiqmoq"
+        },
+        {
+          "id": 149,
+          "infinitiv_praesens": "kneifen (kneift)",
+          "praeteritum": "kniff",
+          "perfekt": "hat gekniffen",
+          "daraja": "C1",
+          "ozbekcha": "chimdilamoq"
+        },
+        {
+          "id": 150,
+          "infinitiv_praesens": "kriechen (kriecht)",
+          "praeteritum": "kroch",
+          "perfekt": "ist gekrochen",
+          "daraja": "C1",
+          "ozbekcha": "emaklamoq, o‘rmalamoq"
+        },
+        {
+          "id": 151,
+          "infinitiv_praesens": "melken (melkt)",
+          "praeteritum": "molk",
+          "perfekt": "hat gemolken",
+          "daraja": "C1",
+          "ozbekcha": "sog‘moq"
+        },
+        {
+          "id": 152,
+          "infinitiv_praesens": "preisen (preist)",
+          "praeteritum": "pries",
+          "perfekt": "hat gepriesen",
+          "daraja": "C1",
+          "ozbekcha": "maqtamoq"
+        },
+        {
+          "id": 153,
+          "infinitiv_praesens": "quellen (quillt)",
+          "praeteritum": "quoll",
+          "perfekt": "ist gequollen",
+          "daraja": "C1",
+          "ozbekcha": "oqmoq, tommoq"
+        },
+        {
+          "id": 154,
+          "infinitiv_praesens": "rinnen (rinnt)",
+          "praeteritum": "rann",
+          "perfekt": "ist geronnen",
+          "daraja": "C1",
+          "ozbekcha": "oqmoq"
+        },
+        {
+          "id": 155,
+          "infinitiv_praesens": "saugen (saugt)",
+          "praeteritum": "sog*",
+          "perfekt": "hat gesogen*",
+          "daraja": "C1",
+          "ozbekcha": "emmoq, shimmoq"
+        },
+        {
+          "id": 156,
+          "infinitiv_praesens": "schleichen (schleicht)",
+          "praeteritum": "schlich",
+          "perfekt": "ist geschlichen",
+          "daraja": "C1",
+          "ozbekcha": "surdalib yurmoq, o‘rmalamoq, emaklamoq"
+        },
+        {
+          "id": 157,
+          "infinitiv_praesens": "schleifen (schleift)",
+          "praeteritum": "schliff*",
+          "perfekt": "hat geschliffen*",
+          "daraja": "C1",
+          "ozbekcha": "1.qayramoq, charxlamoq 2.olib bormoq, sudramoq"
+        },
+        {
+          "id": 158,
+          "infinitiv_praesens": "schlingen (schlingt)",
+          "praeteritum": "schlang",
+          "perfekt": "hat geschlungen",
+          "daraja": "C1",
+          "ozbekcha": "bog‘lamoq, chirmashmoq"
+        },
+        {
+          "id": 159,
+          "infinitiv_praesens": "schwingen (schwingt)",
+          "praeteritum": "schwang",
+          "perfekt": "hat/ist geschwungen",
+          "daraja": "C1",
+          "ozbekcha": "silkitmoq, qoqmoq"
+        },
+        {
+          "id": 160,
+          "infinitiv_praesens": "sinnen (sinnt)",
+          "praeteritum": "sann",
+          "perfekt": "hat gesonnen",
+          "daraja": "C1",
+          "ozbekcha": "o‘ylamoq, fikrlamoq"
+        },
+        {
+          "id": 161,
+          "infinitiv_praesens": "sprießen (sprießt)",
+          "praeteritum": "spross",
+          "perfekt": "ist gesprossen",
+          "daraja": "C1",
+          "ozbekcha": "unib chiqmoq"
+        },
+        {
+          "id": 162,
+          "infinitiv_praesens": "wringen (wringt)",
+          "praeteritum": "wrang",
+          "perfekt": "hat gewrungen",
+          "daraja": "C1",
+          "ozbekcha": "shodlanmoq"
+        }
+      ]
+    },
+    "C2": {
+      "soni": 12,
+      "fellar": [
+        {
+          "id": 163,
+          "infinitiv_praesens": "bersten (birst)",
+          "praeteritum": "barst",
+          "perfekt": "ist geborsten",
+          "daraja": "C2",
+          "ozbekcha": "yorilmoq, darz ketmoq"
+        },
+        {
+          "id": 164,
+          "infinitiv_praesens": "bleichen (bleicht)",
+          "praeteritum": "blich*",
+          "perfekt": "ist geblichen*",
+          "daraja": "C2",
+          "ozbekcha": "oqlamoq, oqartirmoq"
+        },
+        {
+          "id": 165,
+          "infinitiv_praesens": "dreschen (drischt)",
+          "praeteritum": "drosch",
+          "perfekt": "hat gedroschen",
+          "daraja": "C2",
+          "ozbekcha": "yanchmoq"
+        },
+        {
+          "id": 166,
+          "infinitiv_praesens": "flechten (flicht)",
+          "praeteritum": "flocht",
+          "perfekt": "hat geflochten",
+          "daraja": "C2",
+          "ozbekcha": "to‘qimoq, o‘rmoq"
+        },
+        {
+          "id": 167,
+          "infinitiv_praesens": "glimmen (glimmt)",
+          "praeteritum": "glomm*",
+          "perfekt": "hat geglommen*",
+          "daraja": "C2",
+          "ozbekcha": "chirimoq, chirib kuymoq, tutab yonmoq"
+        },
+        {
+          "id": 168,
+          "infinitiv_praesens": "hauen (haut)",
+          "praeteritum": "hieb*",
+          "perfekt": "hat gehauen*",
+          "daraja": "C2",
+          "ozbekcha": "kesmoq, chopmoq"
+        },
+        {
+          "id": 169,
+          "infinitiv_praesens": "schelten (schilt)",
+          "praeteritum": "schalt",
+          "perfekt": "hat gescholten",
+          "daraja": "C2",
+          "ozbekcha": "koyimoq, urishmoq"
+        },
+        {
+          "id": 170,
+          "infinitiv_praesens": "scheren (schert)",
+          "praeteritum": "schor*",
+          "perfekt": "hat geschoren*",
+          "daraja": "C2",
+          "ozbekcha": "qirqmoq, qirqib olmoq"
+        },
+        {
+          "id": 171,
+          "infinitiv_praesens": "speien (speit)",
+          "praeteritum": "spie",
+          "perfekt": "hat gespien",
+          "daraja": "C2",
+          "ozbekcha": "tuplamoq, tupirmoq"
+        },
+        {
+          "id": 172,
+          "infinitiv_praesens": "stieben (stiebt)",
+          "praeteritum": "stob",
+          "perfekt": "hat/ist gestoben",
+          "daraja": "C2",
+          "ozbekcha": "(atrofga) sochilmoq, sochilib ketmoq, tashlanmoq, tashlanib chiqib ketmoq, uchirib haydamoq, uchirib olib kelmoq"
+        },
+        {
+          "id": 173,
+          "infinitiv_praesens": "verdrießen (verdrießt)",
+          "praeteritum": "verdross",
+          "perfekt": "hat verdrossen",
+          "daraja": "C2",
+          "ozbekcha": "g‘azablantirmoq"
+        },
+        {
+          "id": 174,
+          "infinitiv_praesens": "weben (webt)",
+          "praeteritum": "wob*",
+          "perfekt": "hat gewoben*",
+          "daraja": "C2",
+          "ozbekcha": "to‘qimoq, gazlama to‘qimoq"
+        }
+      ]
+    }
+  }
+}

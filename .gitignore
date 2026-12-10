@@ -1,0 +1,7 @@
+.env
+db.before-*.bak.json
+/python
+__pycache__/
+.pytest_cache/
+.venv/
+.bot.lock

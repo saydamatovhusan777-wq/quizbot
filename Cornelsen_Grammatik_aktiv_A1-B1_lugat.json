@@ -1,0 +1,3152 @@
+{
+  "sarlavha": "Cornelsen Grammatik aktiv A1-B1 — Nemischa-o‘zbekcha lug‘at",
+  "manba": "Foydalanuvchi yuklagan Cornelsen_Grammatik_aktiv.pdf; mundarija, dars sarlavhalari, mashq matnlari va ilovadagi so‘z/fe’l mavzulari asosida tuzildi.",
+  "jami_sozlar": 521,
+  "izoh": "Darajalar kitobda har bir so‘z uchun alohida berilmagan; CEFR darajasi o‘quv lug‘ati sifatida taxminan belgilandi.",
+  "darajalar": {
+    "A1": {
+      "tavsif": "Boshlang‘ich: kundalik hayot, odamlar, uy, vaqt, ovqat va sodda harakatlar.",
+      "sozlar_soni": 162,
+      "sozlar": [
+        {
+          "id": 1,
+          "nemischa": "der Mann",
+          "ozbekcha": "erkak",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 2,
+          "nemischa": "die Frau",
+          "ozbekcha": "ayol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 3,
+          "nemischa": "das Kind",
+          "ozbekcha": "bola",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 4,
+          "nemischa": "die Kinder",
+          "ozbekcha": "bolalar",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 5,
+          "nemischa": "der Name",
+          "ozbekcha": "ism",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 6,
+          "nemischa": "der Vorname",
+          "ozbekcha": "ism",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 7,
+          "nemischa": "die Familie",
+          "ozbekcha": "oila",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 8,
+          "nemischa": "der Vater",
+          "ozbekcha": "ota",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 9,
+          "nemischa": "die Mutter",
+          "ozbekcha": "ona",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 10,
+          "nemischa": "der Sohn",
+          "ozbekcha": "o‘g‘il",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 11,
+          "nemischa": "die Tochter",
+          "ozbekcha": "qiz farzand",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 12,
+          "nemischa": "der Bruder",
+          "ozbekcha": "aka/uka",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 13,
+          "nemischa": "die Schwester",
+          "ozbekcha": "opa/singil",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 14,
+          "nemischa": "der Freund",
+          "ozbekcha": "do‘st, erkak do‘st",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 15,
+          "nemischa": "die Freundin",
+          "ozbekcha": "dugona, ayol do‘st",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 16,
+          "nemischa": "der Lehrer",
+          "ozbekcha": "o‘qituvchi (erkak)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 17,
+          "nemischa": "die Lehrerin",
+          "ozbekcha": "o‘qituvchi (ayol)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 18,
+          "nemischa": "der Schüler",
+          "ozbekcha": "o‘quvchi (erkak)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 19,
+          "nemischa": "die Schülerin",
+          "ozbekcha": "o‘quvchi (qiz)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 20,
+          "nemischa": "der Arzt",
+          "ozbekcha": "shifokor",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 21,
+          "nemischa": "der Kellner",
+          "ozbekcha": "ofitsiant",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 22,
+          "nemischa": "der Kunde",
+          "ozbekcha": "mijoz",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 23,
+          "nemischa": "die Kollegin",
+          "ozbekcha": "hamkasb (ayol)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 24,
+          "nemischa": "der Beruf",
+          "ozbekcha": "kasb",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 25,
+          "nemischa": "die Stadt",
+          "ozbekcha": "shahar",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 26,
+          "nemischa": "das Land",
+          "ozbekcha": "mamlakat, qishloq joy",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 27,
+          "nemischa": "die Wohnung",
+          "ozbekcha": "kvartira, turar joy",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 28,
+          "nemischa": "das Haus",
+          "ozbekcha": "uy",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 29,
+          "nemischa": "das Zimmer",
+          "ozbekcha": "xona",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 30,
+          "nemischa": "die Küche",
+          "ozbekcha": "oshxona",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 31,
+          "nemischa": "das Bad",
+          "ozbekcha": "hammom",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 32,
+          "nemischa": "der Tisch",
+          "ozbekcha": "stol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 33,
+          "nemischa": "der Stuhl",
+          "ozbekcha": "stul",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 34,
+          "nemischa": "das Bett",
+          "ozbekcha": "karavot",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 35,
+          "nemischa": "der Schrank",
+          "ozbekcha": "shkaf",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 36,
+          "nemischa": "das Regal",
+          "ozbekcha": "javon",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 37,
+          "nemischa": "die Lampe",
+          "ozbekcha": "chiroq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 38,
+          "nemischa": "die Tür",
+          "ozbekcha": "eshik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 39,
+          "nemischa": "das Fenster",
+          "ozbekcha": "deraza",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 40,
+          "nemischa": "das Auto",
+          "ozbekcha": "avtomobil",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 41,
+          "nemischa": "der Bus",
+          "ozbekcha": "avtobus",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 42,
+          "nemischa": "der Zug",
+          "ozbekcha": "poyezd",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 43,
+          "nemischa": "das Fahrrad",
+          "ozbekcha": "velosiped",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 44,
+          "nemischa": "der Bahnhof",
+          "ozbekcha": "vokzal",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 45,
+          "nemischa": "die Schule",
+          "ozbekcha": "maktab",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 46,
+          "nemischa": "der Supermarkt",
+          "ozbekcha": "supermarket",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 47,
+          "nemischa": "das Geschäft",
+          "ozbekcha": "do‘kon",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 48,
+          "nemischa": "das Geld",
+          "ozbekcha": "pul",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 49,
+          "nemischa": "die Zeit",
+          "ozbekcha": "vaqt",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 50,
+          "nemischa": "der Tag",
+          "ozbekcha": "kun",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 51,
+          "nemischa": "die Woche",
+          "ozbekcha": "hafta",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 52,
+          "nemischa": "das Wochenende",
+          "ozbekcha": "dam olish kunlari",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 53,
+          "nemischa": "der Morgen",
+          "ozbekcha": "ertalab",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 54,
+          "nemischa": "der Abend",
+          "ozbekcha": "kechqurun",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 55,
+          "nemischa": "die Nacht",
+          "ozbekcha": "tun",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 56,
+          "nemischa": "das Essen",
+          "ozbekcha": "ovqat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 57,
+          "nemischa": "das Getränk",
+          "ozbekcha": "ichimlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 58,
+          "nemischa": "der Kaffee",
+          "ozbekcha": "qahva",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 59,
+          "nemischa": "der Tee",
+          "ozbekcha": "choy",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 60,
+          "nemischa": "das Wasser",
+          "ozbekcha": "suv",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 61,
+          "nemischa": "das Brot",
+          "ozbekcha": "non",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 62,
+          "nemischa": "der Käse",
+          "ozbekcha": "pishloq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 63,
+          "nemischa": "der Apfel",
+          "ozbekcha": "olma",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 64,
+          "nemischa": "die Kartoffel",
+          "ozbekcha": "kartoshka",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 65,
+          "nemischa": "das Gemüse",
+          "ozbekcha": "sabzavot",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 66,
+          "nemischa": "das Obst",
+          "ozbekcha": "meva",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 67,
+          "nemischa": "die Blumen",
+          "ozbekcha": "gullar",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 68,
+          "nemischa": "der Hund",
+          "ozbekcha": "it",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 69,
+          "nemischa": "die Katze",
+          "ozbekcha": "mushuk",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 70,
+          "nemischa": "das Buch",
+          "ozbekcha": "kitob",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 71,
+          "nemischa": "das Wörterbuch",
+          "ozbekcha": "lug‘at",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 72,
+          "nemischa": "die E-Mail",
+          "ozbekcha": "elektron xat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 73,
+          "nemischa": "der Computer",
+          "ozbekcha": "kompyuter",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 74,
+          "nemischa": "das Handy",
+          "ozbekcha": "mobil telefon",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 75,
+          "nemischa": "die Arbeit",
+          "ozbekcha": "ish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 76,
+          "nemischa": "die Pause",
+          "ozbekcha": "tanaffus",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 77,
+          "nemischa": "der Urlaub",
+          "ozbekcha": "ta’til",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 78,
+          "nemischa": "die Frage",
+          "ozbekcha": "savol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 79,
+          "nemischa": "die Antwort",
+          "ozbekcha": "javob",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 80,
+          "nemischa": "die Sprache",
+          "ozbekcha": "til",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 81,
+          "nemischa": "Deutsch",
+          "ozbekcha": "nemis tili",
+          "soz_turkumi": "ot/til nomi"
+        },
+        {
+          "id": 82,
+          "nemischa": "Englisch",
+          "ozbekcha": "ingliz tili",
+          "soz_turkumi": "ot/til nomi"
+        },
+        {
+          "id": 83,
+          "nemischa": "kommen",
+          "ozbekcha": "kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 84,
+          "nemischa": "gehen",
+          "ozbekcha": "bormoq, ketmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 85,
+          "nemischa": "wohnen",
+          "ozbekcha": "yashamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 86,
+          "nemischa": "arbeiten",
+          "ozbekcha": "ishlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 87,
+          "nemischa": "lernen",
+          "ozbekcha": "o‘rganmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 88,
+          "nemischa": "machen",
+          "ozbekcha": "qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 89,
+          "nemischa": "sprechen",
+          "ozbekcha": "gapirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 90,
+          "nemischa": "fragen",
+          "ozbekcha": "so‘ramoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 91,
+          "nemischa": "antworten",
+          "ozbekcha": "javob bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 92,
+          "nemischa": "heißen",
+          "ozbekcha": "deb atalmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 93,
+          "nemischa": "sein",
+          "ozbekcha": "bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 94,
+          "nemischa": "haben",
+          "ozbekcha": "ega bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 95,
+          "nemischa": "essen",
+          "ozbekcha": "yemoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 96,
+          "nemischa": "trinken",
+          "ozbekcha": "ichmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 97,
+          "nemischa": "kaufen",
+          "ozbekcha": "sotib olmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 98,
+          "nemischa": "kosten",
+          "ozbekcha": "narxi ... bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 99,
+          "nemischa": "brauchen",
+          "ozbekcha": "kerak bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 100,
+          "nemischa": "möchten",
+          "ozbekcha": "xohlamoq (muloyim shakl)",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 101,
+          "nemischa": "mögen",
+          "ozbekcha": "yoqtirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 102,
+          "nemischa": "spielen",
+          "ozbekcha": "o‘ynamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 103,
+          "nemischa": "lesen",
+          "ozbekcha": "o‘qimoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 104,
+          "nemischa": "schreiben",
+          "ozbekcha": "yozmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 105,
+          "nemischa": "hören",
+          "ozbekcha": "eshitmoq, tinglamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 106,
+          "nemischa": "sehen",
+          "ozbekcha": "ko‘rmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 107,
+          "nemischa": "fahren",
+          "ozbekcha": "transportda bormoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 108,
+          "nemischa": "schlafen",
+          "ozbekcha": "uxlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 109,
+          "nemischa": "stehen",
+          "ozbekcha": "tik turmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 110,
+          "nemischa": "sitzen",
+          "ozbekcha": "o‘tirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 111,
+          "nemischa": "liegen",
+          "ozbekcha": "yotmoq, joylashmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 112,
+          "nemischa": "nehmen",
+          "ozbekcha": "olmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 113,
+          "nemischa": "geben",
+          "ozbekcha": "bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 114,
+          "nemischa": "helfen",
+          "ozbekcha": "yordam bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 115,
+          "nemischa": "danken",
+          "ozbekcha": "minnatdorchilik bildirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 116,
+          "nemischa": "öffnen",
+          "ozbekcha": "ochmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 117,
+          "nemischa": "schließen",
+          "ozbekcha": "yopmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 118,
+          "nemischa": "suchen",
+          "ozbekcha": "qidirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 119,
+          "nemischa": "finden",
+          "ozbekcha": "topmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 120,
+          "nemischa": "bringen",
+          "ozbekcha": "olib kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 121,
+          "nemischa": "bleiben",
+          "ozbekcha": "qolmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 122,
+          "nemischa": "leben",
+          "ozbekcha": "yashamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 123,
+          "nemischa": "lieben",
+          "ozbekcha": "sevmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 124,
+          "nemischa": "tanzen",
+          "ozbekcha": "raqsga tushmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 125,
+          "nemischa": "reisen",
+          "ozbekcha": "sayohat qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 126,
+          "nemischa": "spazieren gehen",
+          "ozbekcha": "sayr qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 127,
+          "nemischa": "teuer",
+          "ozbekcha": "qimmat",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 128,
+          "nemischa": "billig",
+          "ozbekcha": "arzon",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 129,
+          "nemischa": "neu",
+          "ozbekcha": "yangi",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 130,
+          "nemischa": "alt",
+          "ozbekcha": "eski, qari",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 131,
+          "nemischa": "jung",
+          "ozbekcha": "yosh",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 132,
+          "nemischa": "schön",
+          "ozbekcha": "chiroyli",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 133,
+          "nemischa": "gut",
+          "ozbekcha": "yaxshi",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 134,
+          "nemischa": "schlecht",
+          "ozbekcha": "yomon",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 135,
+          "nemischa": "groß",
+          "ozbekcha": "katta, baland",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 136,
+          "nemischa": "klein",
+          "ozbekcha": "kichik",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 137,
+          "nemischa": "lang",
+          "ozbekcha": "uzun",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 138,
+          "nemischa": "kurz",
+          "ozbekcha": "qisqa",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 139,
+          "nemischa": "schnell",
+          "ozbekcha": "tez",
+          "soz_turkumi": "sifat/ravish"
+        },
+        {
+          "id": 140,
+          "nemischa": "langsam",
+          "ozbekcha": "sekin",
+          "soz_turkumi": "sifat/ravish"
+        },
+        {
+          "id": 141,
+          "nemischa": "glücklich",
+          "ozbekcha": "baxtli",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 142,
+          "nemischa": "müde",
+          "ozbekcha": "charchagan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 143,
+          "nemischa": "krank",
+          "ozbekcha": "kasal",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 144,
+          "nemischa": "verheiratet",
+          "ozbekcha": "turmush qurgan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 145,
+          "nemischa": "ledig",
+          "ozbekcha": "bo‘ydoq, turmush qurmagan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 146,
+          "nemischa": "heute",
+          "ozbekcha": "bugun",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 147,
+          "nemischa": "morgen",
+          "ozbekcha": "ertaga",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 148,
+          "nemischa": "gestern",
+          "ozbekcha": "kecha",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 149,
+          "nemischa": "jetzt",
+          "ozbekcha": "hozir",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 150,
+          "nemischa": "immer",
+          "ozbekcha": "doimo",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 151,
+          "nemischa": "oft",
+          "ozbekcha": "tez-tez",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 152,
+          "nemischa": "manchmal",
+          "ozbekcha": "ba’zan",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 153,
+          "nemischa": "nie",
+          "ozbekcha": "hech qachon",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 154,
+          "nemischa": "gern",
+          "ozbekcha": "jon deb, mamnuniyat bilan",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 155,
+          "nemischa": "zusammen",
+          "ozbekcha": "birgalikda",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 156,
+          "nemischa": "allein",
+          "ozbekcha": "yolg‘iz",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 157,
+          "nemischa": "hier",
+          "ozbekcha": "bu yerda",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 158,
+          "nemischa": "dort",
+          "ozbekcha": "u yerda",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 159,
+          "nemischa": "später",
+          "ozbekcha": "keyinroq",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 160,
+          "nemischa": "nur",
+          "ozbekcha": "faqat",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 161,
+          "nemischa": "auch",
+          "ozbekcha": "ham",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 162,
+          "nemischa": "sehr",
+          "ozbekcha": "juda",
+          "soz_turkumi": "ravish"
+        }
+      ]
+    },
+    "A2": {
+      "tavsif": "Boshlang‘ichdan keyingi: kundalik vaziyatlar, safar, sog‘liq, xizmatlar, ajraladigan fe’llar va ko‘proq ifodalar.",
+      "sozlar_soni": 166,
+      "sozlar": [
+        {
+          "id": 163,
+          "nemischa": "die Einladung",
+          "ozbekcha": "taklif",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 164,
+          "nemischa": "der Geburtstag",
+          "ozbekcha": "tug‘ilgan kun",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 165,
+          "nemischa": "die Ferien",
+          "ozbekcha": "ta’til (maktab ta’tili)",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 166,
+          "nemischa": "die Freizeit",
+          "ozbekcha": "bo‘sh vaqt",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 167,
+          "nemischa": "die Hausaufgabe",
+          "ozbekcha": "uy vazifasi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 168,
+          "nemischa": "der Deutschkurs",
+          "ozbekcha": "nemis tili kursi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 169,
+          "nemischa": "die Grammatik",
+          "ozbekcha": "grammatika",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 170,
+          "nemischa": "die Disko",
+          "ozbekcha": "diskoteka",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 171,
+          "nemischa": "der Flughafen",
+          "ozbekcha": "aeroport",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 172,
+          "nemischa": "das Hotel",
+          "ozbekcha": "mehmonxona",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 173,
+          "nemischa": "die Post",
+          "ozbekcha": "pochta",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 174,
+          "nemischa": "die Bank",
+          "ozbekcha": "bank",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 175,
+          "nemischa": "die Abteilung",
+          "ozbekcha": "bo‘lim",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 176,
+          "nemischa": "das Büro",
+          "ozbekcha": "idora, ofis",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 177,
+          "nemischa": "der Kindergarten",
+          "ozbekcha": "bolalar bog‘chasi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 178,
+          "nemischa": "die Mailbox",
+          "ozbekcha": "elektron pochta qutisi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 179,
+          "nemischa": "die Geschichte",
+          "ozbekcha": "hikoya, tarix",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 180,
+          "nemischa": "der Spaß",
+          "ozbekcha": "zavq, maza",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 181,
+          "nemischa": "die Lust",
+          "ozbekcha": "xohish, istak",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 182,
+          "nemischa": "der Hunger",
+          "ozbekcha": "ochlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 183,
+          "nemischa": "der Durst",
+          "ozbekcha": "chanqoqlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 184,
+          "nemischa": "die Gesundheit",
+          "ozbekcha": "sog‘liq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 185,
+          "nemischa": "der Kopf",
+          "ozbekcha": "bosh",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 186,
+          "nemischa": "die Hand",
+          "ozbekcha": "qo‘l",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 187,
+          "nemischa": "das Auge",
+          "ozbekcha": "ko‘z",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 188,
+          "nemischa": "das Ohr",
+          "ozbekcha": "quloq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 189,
+          "nemischa": "der Bauch",
+          "ozbekcha": "qorin",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 190,
+          "nemischa": "der Schmerz",
+          "ozbekcha": "og‘riq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 191,
+          "nemischa": "die Tablette",
+          "ozbekcha": "tabletka",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 192,
+          "nemischa": "der Arzttermin",
+          "ozbekcha": "shifokor qabuli vaqti",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 193,
+          "nemischa": "die Reise",
+          "ozbekcha": "sayohat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 194,
+          "nemischa": "die U-Bahn",
+          "ozbekcha": "metro",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 195,
+          "nemischa": "die S-Bahn",
+          "ozbekcha": "shahar elektr poyezdi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 196,
+          "nemischa": "die Haltestelle",
+          "ozbekcha": "bekat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 197,
+          "nemischa": "die Station",
+          "ozbekcha": "stansiya, bekat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 198,
+          "nemischa": "die Richtung",
+          "ozbekcha": "yo‘nalish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 199,
+          "nemischa": "die Kreuzung",
+          "ozbekcha": "chorraha",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 200,
+          "nemischa": "die Ampel",
+          "ozbekcha": "svetofor",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 201,
+          "nemischa": "der Weg",
+          "ozbekcha": "yo‘l",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 202,
+          "nemischa": "der Strand",
+          "ozbekcha": "sohil, plyaj",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 203,
+          "nemischa": "der Sportplatz",
+          "ozbekcha": "sport maydonchasi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 204,
+          "nemischa": "der Bäcker",
+          "ozbekcha": "novvoy",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 205,
+          "nemischa": "der Friseur",
+          "ozbekcha": "sartarosh",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 206,
+          "nemischa": "das Stück",
+          "ozbekcha": "bo‘lak, dona",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 207,
+          "nemischa": "der Kuchen",
+          "ozbekcha": "pirog, tort",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 208,
+          "nemischa": "die Cola",
+          "ozbekcha": "kola ichimligi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 209,
+          "nemischa": "das Fleisch",
+          "ozbekcha": "go‘sht",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 210,
+          "nemischa": "der Fisch",
+          "ozbekcha": "baliq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 211,
+          "nemischa": "das Hähnchen",
+          "ozbekcha": "tovuq go‘shti",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 212,
+          "nemischa": "die Rechnung",
+          "ozbekcha": "hisob, hisob-faktura",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 213,
+          "nemischa": "die Kleidung",
+          "ozbekcha": "kiyim-kechak",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 214,
+          "nemischa": "die Jacke",
+          "ozbekcha": "kurtka",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 215,
+          "nemischa": "die Schuhe",
+          "ozbekcha": "oyabzal",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 216,
+          "nemischa": "das Wetter",
+          "ozbekcha": "ob-havo",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 217,
+          "nemischa": "der Schnee",
+          "ozbekcha": "qor",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 218,
+          "nemischa": "der Regen",
+          "ozbekcha": "yomg‘ir",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 219,
+          "nemischa": "die Sonne",
+          "ozbekcha": "quyosh",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 220,
+          "nemischa": "der Wind",
+          "ozbekcha": "shamol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 221,
+          "nemischa": "die Luft",
+          "ozbekcha": "havo",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 222,
+          "nemischa": "der Termin",
+          "ozbekcha": "uchrashuv vaqti, belgilangan vaqt",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 223,
+          "nemischa": "die Nachricht",
+          "ozbekcha": "xabar",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 224,
+          "nemischa": "das Gespräch",
+          "ozbekcha": "suhbat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 225,
+          "nemischa": "der Vorschlag",
+          "ozbekcha": "taklif, tavsiya",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 226,
+          "nemischa": "die Möglichkeit",
+          "ozbekcha": "imkoniyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 227,
+          "nemischa": "die Chance",
+          "ozbekcha": "imkoniyat, shans",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 228,
+          "nemischa": "die Erlaubnis",
+          "ozbekcha": "ruxsat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 229,
+          "nemischa": "das Verbot",
+          "ozbekcha": "taqiq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 230,
+          "nemischa": "die Regel",
+          "ozbekcha": "qoida",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 231,
+          "nemischa": "die Endung",
+          "ozbekcha": "qo‘shimcha, so‘z oxiri",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 232,
+          "nemischa": "das Beispiel",
+          "ozbekcha": "misol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 233,
+          "nemischa": "die Übung",
+          "ozbekcha": "mashq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 234,
+          "nemischa": "die Lösung",
+          "ozbekcha": "yechim, javob",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 235,
+          "nemischa": "die Bedeutung",
+          "ozbekcha": "ma’no",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 236,
+          "nemischa": "der Unterschied",
+          "ozbekcha": "farq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 237,
+          "nemischa": "die Meinung",
+          "ozbekcha": "fikr",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 238,
+          "nemischa": "der Wunsch",
+          "ozbekcha": "istak",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 239,
+          "nemischa": "die Angst",
+          "ozbekcha": "qo‘rquv",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 240,
+          "nemischa": "die Hoffnung",
+          "ozbekcha": "umid",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 241,
+          "nemischa": "die Sorge",
+          "ozbekcha": "tashvish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 242,
+          "nemischa": "die Überraschung",
+          "ozbekcha": "kutilmagan hodisa, syurpriz",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 243,
+          "nemischa": "einladen",
+          "ozbekcha": "taklif qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 244,
+          "nemischa": "mitkommen",
+          "ozbekcha": "birga kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 245,
+          "nemischa": "abholen",
+          "ozbekcha": "borib olib kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 246,
+          "nemischa": "ankommen",
+          "ozbekcha": "yetib kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 247,
+          "nemischa": "abfahren",
+          "ozbekcha": "jo‘nab ketmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 248,
+          "nemischa": "umsteigen",
+          "ozbekcha": "transport almashtirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 249,
+          "nemischa": "aussteigen",
+          "ozbekcha": "transportdan tushmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 250,
+          "nemischa": "einsteigen",
+          "ozbekcha": "transportga chiqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 251,
+          "nemischa": "aufstehen",
+          "ozbekcha": "o‘rindan turmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 252,
+          "nemischa": "einkaufen",
+          "ozbekcha": "xarid qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 253,
+          "nemischa": "aufräumen",
+          "ozbekcha": "yig‘ishtirmoq, tartibga keltirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 254,
+          "nemischa": "anmachen",
+          "ozbekcha": "yoqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 255,
+          "nemischa": "ausmachen",
+          "ozbekcha": "o‘chirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 256,
+          "nemischa": "anrufen",
+          "ozbekcha": "telefon qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 257,
+          "nemischa": "fernsehen",
+          "ozbekcha": "televizor ko‘rmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 258,
+          "nemischa": "mitbringen",
+          "ozbekcha": "o‘zi bilan olib kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 259,
+          "nemischa": "vorbereiten",
+          "ozbekcha": "tayyorlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 260,
+          "nemischa": "zurückkommen",
+          "ozbekcha": "qaytib kelmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 261,
+          "nemischa": "zurückfahren",
+          "ozbekcha": "transportda qaytmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 262,
+          "nemischa": "abwaschen",
+          "ozbekcha": "idish yuvmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 263,
+          "nemischa": "aufrufen",
+          "ozbekcha": "chaqirmoq, ekranga chiqarmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 264,
+          "nemischa": "erzählen",
+          "ozbekcha": "hikoya qilib bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 265,
+          "nemischa": "erklären",
+          "ozbekcha": "tushuntirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 266,
+          "nemischa": "bezahlen",
+          "ozbekcha": "to‘lamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 267,
+          "nemischa": "verdienen",
+          "ozbekcha": "pul ishlab topmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 268,
+          "nemischa": "vergessen",
+          "ozbekcha": "unutmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 269,
+          "nemischa": "verlieren",
+          "ozbekcha": "yo‘qotmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 270,
+          "nemischa": "gewinnen",
+          "ozbekcha": "yutmoq, g‘alaba qozonmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 271,
+          "nemischa": "empfehlen",
+          "ozbekcha": "tavsiya qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 272,
+          "nemischa": "gefallen",
+          "ozbekcha": "yoqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 273,
+          "nemischa": "sich freuen",
+          "ozbekcha": "xursand bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 274,
+          "nemischa": "sich interessieren",
+          "ozbekcha": "qiziqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 275,
+          "nemischa": "sich fühlen",
+          "ozbekcha": "his qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 276,
+          "nemischa": "sich erinnern",
+          "ozbekcha": "eslamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 277,
+          "nemischa": "sich treffen",
+          "ozbekcha": "uchrashmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 278,
+          "nemischa": "sich waschen",
+          "ozbekcha": "yuvinmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 279,
+          "nemischa": "putzen",
+          "ozbekcha": "tozalamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 280,
+          "nemischa": "waschen",
+          "ozbekcha": "yuvmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 281,
+          "nemischa": "kochen",
+          "ozbekcha": "ovqat pishirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 282,
+          "nemischa": "backen",
+          "ozbekcha": "pishirmoq (non/shirinlik)",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 283,
+          "nemischa": "bestellen",
+          "ozbekcha": "buyurtma bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 284,
+          "nemischa": "schmecken",
+          "ozbekcha": "ta’mi ... bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 285,
+          "nemischa": "riechen",
+          "ozbekcha": "hidlamoq, hid taratmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 286,
+          "nemischa": "tragen",
+          "ozbekcha": "kiymoq, ko‘tarib yurmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 287,
+          "nemischa": "anziehen",
+          "ozbekcha": "kiymoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 288,
+          "nemischa": "ausziehen",
+          "ozbekcha": "yechinmoq, ko‘chib chiqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 289,
+          "nemischa": "sollen",
+          "ozbekcha": "kerak, lozim bo‘lmoq",
+          "soz_turkumi": "modal fe’l"
+        },
+        {
+          "id": 290,
+          "nemischa": "dürfen",
+          "ozbekcha": "ruxsat etilmoq",
+          "soz_turkumi": "modal fe’l"
+        },
+        {
+          "id": 291,
+          "nemischa": "müssen",
+          "ozbekcha": "majbur bo‘lmoq, kerak",
+          "soz_turkumi": "modal fe’l"
+        },
+        {
+          "id": 292,
+          "nemischa": "können",
+          "ozbekcha": "qila olmoq",
+          "soz_turkumi": "modal fe’l"
+        },
+        {
+          "id": 293,
+          "nemischa": "wollen",
+          "ozbekcha": "xohlamoq",
+          "soz_turkumi": "modal fe’l"
+        },
+        {
+          "id": 294,
+          "nemischa": "sich beeilen",
+          "ozbekcha": "shoshilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 295,
+          "nemischa": "warten",
+          "ozbekcha": "kutmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 296,
+          "nemischa": "dauern",
+          "ozbekcha": "davom etmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 297,
+          "nemischa": "passieren",
+          "ozbekcha": "sodir bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 298,
+          "nemischa": "benutzen",
+          "ozbekcha": "foydalanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 299,
+          "nemischa": "unterschreiben",
+          "ozbekcha": "imzo chekmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 300,
+          "nemischa": "ausfüllen",
+          "ozbekcha": "to‘ldirmoq (blankani)",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 301,
+          "nemischa": "anmelden",
+          "ozbekcha": "ro‘yxatdan o‘tkazmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 302,
+          "nemischa": "gesund",
+          "ozbekcha": "sog‘lom",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 303,
+          "nemischa": "bequem",
+          "ozbekcha": "qulay",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 304,
+          "nemischa": "praktisch",
+          "ozbekcha": "amaliy, qulay",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 305,
+          "nemischa": "wichtig",
+          "ozbekcha": "muhim",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 306,
+          "nemischa": "möglich",
+          "ozbekcha": "mumkin",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 307,
+          "nemischa": "unmöglich",
+          "ozbekcha": "imkonsiz",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 308,
+          "nemischa": "freundlich",
+          "ozbekcha": "xushmuomala",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 309,
+          "nemischa": "unfreundlich",
+          "ozbekcha": "qo‘pol, xushmuomala emas",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 310,
+          "nemischa": "pünktlich",
+          "ozbekcha": "vaqtida, punktual",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 311,
+          "nemischa": "gefährlich",
+          "ozbekcha": "xavfli",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 312,
+          "nemischa": "verboten",
+          "ozbekcha": "taqiqlangan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 313,
+          "nemischa": "erlaubt",
+          "ozbekcha": "ruxsat etilgan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 314,
+          "nemischa": "besetzt",
+          "ozbekcha": "band",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 315,
+          "nemischa": "frei",
+          "ozbekcha": "bo‘sh, erkin",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 316,
+          "nemischa": "fertig",
+          "ozbekcha": "tayyor, tugagan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 317,
+          "nemischa": "vielleicht",
+          "ozbekcha": "balki",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 318,
+          "nemischa": "deshalb",
+          "ozbekcha": "shu sababli",
+          "soz_turkumi": "ravish/ bog‘lovchi"
+        },
+        {
+          "id": 319,
+          "nemischa": "danach",
+          "ozbekcha": "undan keyin",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 320,
+          "nemischa": "davor",
+          "ozbekcha": "undan oldin",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 321,
+          "nemischa": "sonst",
+          "ozbekcha": "aks holda",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 322,
+          "nemischa": "zuerst",
+          "ozbekcha": "avval",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 323,
+          "nemischa": "endlich",
+          "ozbekcha": "nihoyat",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 324,
+          "nemischa": "leider",
+          "ozbekcha": "afsuski",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 325,
+          "nemischa": "besonders",
+          "ozbekcha": "ayniqsa",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 326,
+          "nemischa": "gemeinsam",
+          "ozbekcha": "birgalikda",
+          "soz_turkumi": "ravish/sifat"
+        },
+        {
+          "id": 327,
+          "nemischa": "genug",
+          "ozbekcha": "yetarli",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 328,
+          "nemischa": "fast",
+          "ozbekcha": "deyarli",
+          "soz_turkumi": "ravish"
+        }
+      ]
+    },
+    "B1": {
+      "tavsif": "O‘rta: mavhum tushunchalar, fikr bildirish, sabab-oqibat, ish, jamiyat va murakkab fe’l-birikmalar.",
+      "sozlar_soni": 193,
+      "sozlar": [
+        {
+          "id": 329,
+          "nemischa": "die Voraussetzung",
+          "ozbekcha": "shart, zaruriy talab",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 330,
+          "nemischa": "die Entscheidung",
+          "ozbekcha": "qaror",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 331,
+          "nemischa": "die Entwicklung",
+          "ozbekcha": "rivojlanish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 332,
+          "nemischa": "die Erfahrung",
+          "ozbekcha": "tajriba",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 333,
+          "nemischa": "die Erinnerung",
+          "ozbekcha": "xotira, esdalik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 334,
+          "nemischa": "die Verantwortung",
+          "ozbekcha": "mas’uliyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 335,
+          "nemischa": "die Beziehung",
+          "ozbekcha": "munosabat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 336,
+          "nemischa": "die Gesellschaft",
+          "ozbekcha": "jamiyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 337,
+          "nemischa": "die Umwelt",
+          "ozbekcha": "atrof-muhit",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 338,
+          "nemischa": "die Umgebung",
+          "ozbekcha": "atrof, tevarak-atrof",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 339,
+          "nemischa": "die Ausbildung",
+          "ozbekcha": "ta’lim, kasbiy tayyorgarlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 340,
+          "nemischa": "die Weiterbildung",
+          "ozbekcha": "malaka oshirish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 341,
+          "nemischa": "die Bewerbung",
+          "ozbekcha": "ishga ariza, nomzodlik hujjatlari",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 342,
+          "nemischa": "der Lebenslauf",
+          "ozbekcha": "tarjimayi hol, CV",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 343,
+          "nemischa": "das Vorstellungsgespräch",
+          "ozbekcha": "ishga kirish suhbati",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 344,
+          "nemischa": "der Arbeitsplatz",
+          "ozbekcha": "ish joyi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 345,
+          "nemischa": "die Arbeitszeit",
+          "ozbekcha": "ish vaqti",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 346,
+          "nemischa": "die Arbeitslosigkeit",
+          "ozbekcha": "ishsizlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 347,
+          "nemischa": "die Tätigkeit",
+          "ozbekcha": "faoliyat, ish turi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 348,
+          "nemischa": "die Fähigkeit",
+          "ozbekcha": "qobiliyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 349,
+          "nemischa": "die Kenntnis",
+          "ozbekcha": "bilim, ko‘nikma",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 350,
+          "nemischa": "der Vorteil",
+          "ozbekcha": "afzallik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 351,
+          "nemischa": "der Nachteil",
+          "ozbekcha": "kamchilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 352,
+          "nemischa": "der Zusammenhang",
+          "ozbekcha": "aloqa, bog‘liqlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 353,
+          "nemischa": "der Bereich",
+          "ozbekcha": "soha, hudud",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 354,
+          "nemischa": "der Einfluss",
+          "ozbekcha": "ta’sir",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 355,
+          "nemischa": "der Grund",
+          "ozbekcha": "sabab, asos",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 356,
+          "nemischa": "die Folge",
+          "ozbekcha": "oqibat, natija",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 357,
+          "nemischa": "die Ursache",
+          "ozbekcha": "sabab",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 358,
+          "nemischa": "die Absicht",
+          "ozbekcha": "niyat, maqsad",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 359,
+          "nemischa": "der Zweck",
+          "ozbekcha": "maqsad",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 360,
+          "nemischa": "die Mehrheit",
+          "ozbekcha": "ko‘pchilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 361,
+          "nemischa": "die Minderheit",
+          "ozbekcha": "ozchilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 362,
+          "nemischa": "die Bevölkerung",
+          "ozbekcha": "aholi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 363,
+          "nemischa": "der Einwohner",
+          "ozbekcha": "yashovchi, fuqaro",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 364,
+          "nemischa": "die Öffentlichkeit",
+          "ozbekcha": "jamoatchilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 365,
+          "nemischa": "die Veranstaltung",
+          "ozbekcha": "tadbir",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 366,
+          "nemischa": "die Ausstellung",
+          "ozbekcha": "ko‘rgazma",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 367,
+          "nemischa": "die Besprechung",
+          "ozbekcha": "yig‘ilish, muhokama",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 368,
+          "nemischa": "die Vereinbarung",
+          "ozbekcha": "kelishuv",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 369,
+          "nemischa": "der Vertrag",
+          "ozbekcha": "shartnoma",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 370,
+          "nemischa": "die Bedingung",
+          "ozbekcha": "shart",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 371,
+          "nemischa": "die Gebühr",
+          "ozbekcha": "to‘lov, yig‘im",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 372,
+          "nemischa": "die Versicherung",
+          "ozbekcha": "sug‘urta",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 373,
+          "nemischa": "der Schaden",
+          "ozbekcha": "zarar",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 374,
+          "nemischa": "die Reparatur",
+          "ozbekcha": "ta’mirlash",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 375,
+          "nemischa": "die Beschwerde",
+          "ozbekcha": "shikoyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 376,
+          "nemischa": "die Nachfrage",
+          "ozbekcha": "talab, so‘rov",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 377,
+          "nemischa": "das Angebot",
+          "ozbekcha": "taklif, aksiya",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 378,
+          "nemischa": "die Leistung",
+          "ozbekcha": "natija, xizmat, ko‘rsatkich",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 379,
+          "nemischa": "die Qualität",
+          "ozbekcha": "sifat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 380,
+          "nemischa": "die Sicherheit",
+          "ozbekcha": "xavfsizlik, ishonchlilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 381,
+          "nemischa": "die Gefahr",
+          "ozbekcha": "xavf",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 382,
+          "nemischa": "die Maßnahme",
+          "ozbekcha": "chora-tadbir",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 383,
+          "nemischa": "die Veränderung",
+          "ozbekcha": "o‘zgarish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 384,
+          "nemischa": "die Verbesserung",
+          "ozbekcha": "yaxshilanish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 385,
+          "nemischa": "die Verschlechterung",
+          "ozbekcha": "yomonlashish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 386,
+          "nemischa": "die Reihenfolge",
+          "ozbekcha": "ketma-ketlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 387,
+          "nemischa": "der Ablauf",
+          "ozbekcha": "jarayon, kechish tartibi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 388,
+          "nemischa": "der Vorgang",
+          "ozbekcha": "jarayon, hodisa",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 389,
+          "nemischa": "der Zustand",
+          "ozbekcha": "holat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 390,
+          "nemischa": "die Eigenschaft",
+          "ozbekcha": "xususiyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 391,
+          "nemischa": "die Gelegenheit",
+          "ozbekcha": "qulay fursat, imkoniyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 392,
+          "nemischa": "die Schwierigkeit",
+          "ozbekcha": "qiyinchilik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 393,
+          "nemischa": "die Herausforderung",
+          "ozbekcha": "murakkab vazifa, sinov",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 394,
+          "nemischa": "die Schlussfolgerung",
+          "ozbekcha": "xulosa",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 395,
+          "nemischa": "die Behauptung",
+          "ozbekcha": "da’vo, tasdiq",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 396,
+          "nemischa": "die Vermutung",
+          "ozbekcha": "taxmin",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 397,
+          "nemischa": "die Wahrscheinlichkeit",
+          "ozbekcha": "ehtimollik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 398,
+          "nemischa": "die Zukunft",
+          "ozbekcha": "kelajak",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 399,
+          "nemischa": "die Vergangenheit",
+          "ozbekcha": "o‘tmish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 400,
+          "nemischa": "die Gegenwart",
+          "ozbekcha": "hozirgi zamon",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 401,
+          "nemischa": "der Jugendliche",
+          "ozbekcha": "o‘smir, yosh kishi",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 402,
+          "nemischa": "der Erwachsene",
+          "ozbekcha": "katta yoshli odam",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 403,
+          "nemischa": "der Arbeitskollege",
+          "ozbekcha": "ishdagi hamkasb",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 404,
+          "nemischa": "der Nachbar",
+          "ozbekcha": "qo‘shni",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 405,
+          "nemischa": "die Nachbarin",
+          "ozbekcha": "qo‘shni ayol",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 406,
+          "nemischa": "die Führung",
+          "ozbekcha": "rahbarlik, ekskursiya",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 407,
+          "nemischa": "die Leitung",
+          "ozbekcha": "boshqaruv, rahbariyat",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 408,
+          "nemischa": "die Abhängigkeit",
+          "ozbekcha": "qaramlik, bog‘liqlik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 409,
+          "nemischa": "die Selbstständigkeit",
+          "ozbekcha": "mustaqillik",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 410,
+          "nemischa": "die Rücksicht",
+          "ozbekcha": "e’tibor, hisobga olish",
+          "soz_turkumi": "ot"
+        },
+        {
+          "id": 411,
+          "nemischa": "sich entscheiden",
+          "ozbekcha": "qaror qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 412,
+          "nemischa": "sich bewerben",
+          "ozbekcha": "ishga ariza bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 413,
+          "nemischa": "teilnehmen",
+          "ozbekcha": "qatnashmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 414,
+          "nemischa": "sich vorbereiten",
+          "ozbekcha": "tayyorlanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 415,
+          "nemischa": "sich bemühen",
+          "ozbekcha": "harakat qilmoq, tirishmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 416,
+          "nemischa": "sich verhalten",
+          "ozbekcha": "o‘zini tutmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 417,
+          "nemischa": "sich beschweren",
+          "ozbekcha": "shikoyat qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 418,
+          "nemischa": "sich gewöhnen",
+          "ozbekcha": "ko‘nikmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 419,
+          "nemischa": "vermeiden",
+          "ozbekcha": "oldini olmoq, chetlab o‘tmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 420,
+          "nemischa": "verhindern",
+          "ozbekcha": "to‘sqinlik qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 421,
+          "nemischa": "ermöglichen",
+          "ozbekcha": "imkon yaratmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 422,
+          "nemischa": "erfordern",
+          "ozbekcha": "talab qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 423,
+          "nemischa": "beeinflussen",
+          "ozbekcha": "ta’sir ko‘rsatmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 424,
+          "nemischa": "beitragen",
+          "ozbekcha": "hissa qo‘shmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 425,
+          "nemischa": "bestehen",
+          "ozbekcha": "mavjud bo‘lmoq; imtihondan o‘tmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 426,
+          "nemischa": "erreichen",
+          "ozbekcha": "erishmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 427,
+          "nemischa": "entwickeln",
+          "ozbekcha": "rivojlantirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 428,
+          "nemischa": "sich entwickeln",
+          "ozbekcha": "rivojlanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 429,
+          "nemischa": "verbessern",
+          "ozbekcha": "yaxshilamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 430,
+          "nemischa": "verschlechtern",
+          "ozbekcha": "yomonlashtirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 431,
+          "nemischa": "verändern",
+          "ozbekcha": "o‘zgartirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 432,
+          "nemischa": "vergleichen",
+          "ozbekcha": "taqqoslamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 433,
+          "nemischa": "unterscheiden",
+          "ozbekcha": "farqlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 434,
+          "nemischa": "feststellen",
+          "ozbekcha": "aniqlamoq, qayd etmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 435,
+          "nemischa": "behaupten",
+          "ozbekcha": "da’vo qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 436,
+          "nemischa": "vermuten",
+          "ozbekcha": "taxmin qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 437,
+          "nemischa": "überzeugen",
+          "ozbekcha": "ishontirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 438,
+          "nemischa": "überreden",
+          "ozbekcha": "ko‘ndirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 439,
+          "nemischa": "begründen",
+          "ozbekcha": "asoslab bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 440,
+          "nemischa": "vorschlagen",
+          "ozbekcha": "taklif qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 441,
+          "nemischa": "zustimmen",
+          "ozbekcha": "rozi bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 442,
+          "nemischa": "ablehnen",
+          "ozbekcha": "rad etmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 443,
+          "nemischa": "vereinbaren",
+          "ozbekcha": "kelishib olmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 444,
+          "nemischa": "berücksichtigen",
+          "ozbekcha": "hisobga olmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 445,
+          "nemischa": "übernehmen",
+          "ozbekcha": "zimmasiga olmoq, qabul qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 446,
+          "nemischa": "sich kümmern um",
+          "ozbekcha": "g‘amxo‘rlik qilmoq, shug‘ullanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 447,
+          "nemischa": "abhängen von",
+          "ozbekcha": "...ga bog‘liq bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 448,
+          "nemischa": "bestehen aus",
+          "ozbekcha": "...dan tashkil topmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 449,
+          "nemischa": "sich erinnern an",
+          "ozbekcha": "...ni eslamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 450,
+          "nemischa": "sich interessieren für",
+          "ozbekcha": "...ga qiziqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 451,
+          "nemischa": "sich freuen auf",
+          "ozbekcha": "...ni intizorlik bilan kutmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 452,
+          "nemischa": "sich freuen über",
+          "ozbekcha": "...dan xursand bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 453,
+          "nemischa": "achten auf",
+          "ozbekcha": "...ga e’tibor bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 454,
+          "nemischa": "bitten um",
+          "ozbekcha": "...ni so‘ramoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 455,
+          "nemischa": "sich bedanken für",
+          "ozbekcha": "...uchun minnatdorchilik bildirmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 456,
+          "nemischa": "sich entschuldigen für",
+          "ozbekcha": "...uchun uzr so‘ramoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 457,
+          "nemischa": "sich verlassen auf",
+          "ozbekcha": "...ga ishonmoq, suyanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 458,
+          "nemischa": "gelingen",
+          "ozbekcha": "muvaffaqiyatli chiqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 459,
+          "nemischa": "misslingen",
+          "ozbekcha": "o‘xshamaslik, muvaffaqiyatsiz chiqmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 460,
+          "nemischa": "scheitern",
+          "ozbekcha": "muvaffaqiyatsizlikka uchramoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 461,
+          "nemischa": "leisten",
+          "ozbekcha": "bajarmoq, ko‘rsatmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 462,
+          "nemischa": "erwarten",
+          "ozbekcha": "kutmoq, umid qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 463,
+          "nemischa": "entstehen",
+          "ozbekcha": "paydo bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 464,
+          "nemischa": "stattfinden",
+          "ozbekcha": "bo‘lib o‘tmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 465,
+          "nemischa": "gelten",
+          "ozbekcha": "amal qilmoq, hisoblanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 466,
+          "nemischa": "gelten als",
+          "ozbekcha": "...deb hisoblanmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 467,
+          "nemischa": "verfügen über",
+          "ozbekcha": "...ga ega bo‘lmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 468,
+          "nemischa": "sorgen für",
+          "ozbekcha": "...ni ta’minlamoq, g‘amxo‘rlik qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 469,
+          "nemischa": "darstellen",
+          "ozbekcha": "tasvirlamoq, ifodalamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 470,
+          "nemischa": "herstellen",
+          "ozbekcha": "ishlab chiqarmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 471,
+          "nemischa": "verbrauchen",
+          "ozbekcha": "sarflamoq, iste’mol qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 472,
+          "nemischa": "entsorgen",
+          "ozbekcha": "chiqindini yo‘q qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 473,
+          "nemischa": "sparen",
+          "ozbekcha": "tejamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 474,
+          "nemischa": "schützen",
+          "ozbekcha": "himoya qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 475,
+          "nemischa": "bedrohen",
+          "ozbekcha": "tahdid qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 476,
+          "nemischa": "unterstützen",
+          "ozbekcha": "qo‘llab-quvvatlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 477,
+          "nemischa": "beantragen",
+          "ozbekcha": "rasmiy so‘rov/ariza bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 478,
+          "nemischa": "genehmigen",
+          "ozbekcha": "ma’qullamoq, ruxsat bermoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 479,
+          "nemischa": "kündigen",
+          "ozbekcha": "ishdan bo‘shamoq; shartnomani bekor qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 480,
+          "nemischa": "überweisen",
+          "ozbekcha": "pul o‘tkazmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 481,
+          "nemischa": "einrichten",
+          "ozbekcha": "jihozlamoq, sozlamoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 482,
+          "nemischa": "umziehen",
+          "ozbekcha": "ko‘chib o‘tmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 483,
+          "nemischa": "auswandern",
+          "ozbekcha": "emigratsiya qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 484,
+          "nemischa": "einwandern",
+          "ozbekcha": "immigratsiya qilmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 485,
+          "nemischa": "verreisen",
+          "ozbekcha": "sayohatga ketmoq",
+          "soz_turkumi": "fe’l"
+        },
+        {
+          "id": 486,
+          "nemischa": "anstrengend",
+          "ozbekcha": "charchatadigan, mashaqqatli",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 487,
+          "nemischa": "zuverlässig",
+          "ozbekcha": "ishonchli",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 488,
+          "nemischa": "selbstständig",
+          "ozbekcha": "mustaqil",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 489,
+          "nemischa": "verantwortlich",
+          "ozbekcha": "mas’ul",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 490,
+          "nemischa": "notwendig",
+          "ozbekcha": "zarur",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 491,
+          "nemischa": "geeignet",
+          "ozbekcha": "mos, munosib",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 492,
+          "nemischa": "unterschiedlich",
+          "ozbekcha": "turlicha, har xil",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 493,
+          "nemischa": "ähnlich",
+          "ozbekcha": "o‘xshash",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 494,
+          "nemischa": "abhängig",
+          "ozbekcha": "qaram, bog‘liq",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 495,
+          "nemischa": "unabhängig",
+          "ozbekcha": "mustaqil, qaram bo‘lmagan",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 496,
+          "nemischa": "zufrieden",
+          "ozbekcha": "mamnun",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 497,
+          "nemischa": "unzufrieden",
+          "ozbekcha": "norozi",
+          "soz_turkumi": "sifat"
+        },
+        {
+          "id": 498,
+          "nemischa": "wahrscheinlich",
+          "ozbekcha": "ehtimol, ehtimolli",
+          "soz_turkumi": "sifat/ravish"
+        },
+        {
+          "id": 499,
+          "nemischa": "tatsächlich",
+          "ozbekcha": "haqiqatan",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 500,
+          "nemischa": "allerdings",
+          "ozbekcha": "biroq, shunga qaramay",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 501,
+          "nemischa": "deswegen",
+          "ozbekcha": "shu sababli",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 502,
+          "nemischa": "trotzdem",
+          "ozbekcha": "shunga qaramay",
+          "soz_turkumi": "ravish"
+        },
+        {
+          "id": 503,
+          "nemischa": "während",
+          "ozbekcha": "davomida, paytida",
+          "soz_turkumi": "predlog/bog‘lovchi"
+        },
+        {
+          "id": 504,
+          "nemischa": "bevor",
+          "ozbekcha": "...dan oldin",
+          "soz_turkumi": "bog‘lovchi"
+        },
+        {
+          "id": 505,
+          "nemischa": "nachdem",
+          "ozbekcha": "...dan keyin",
+          "soz_turkumi": "bog‘lovchi"
+        },
+        {
+          "id": 506,
+          "nemischa": "obwohl",
+          "ozbekcha": "garchi ... bo‘lsa-da",
+          "soz_turkumi": "bog‘lovchi"
+        },
+        {
+          "id": 507,
+          "nemischa": "damit",
+          "ozbekcha": "shuning uchun; ...ishi uchun",
+          "soz_turkumi": "bog‘lovchi/ravish"
+        },
+        {
+          "id": 508,
+          "nemischa": "sobald",
+          "ozbekcha": "bilanoq",
+          "soz_turkumi": "bog‘lovchi"
+        },
+        {
+          "id": 509,
+          "nemischa": "solange",
+          "ozbekcha": "modomiki, ... davomida",
+          "soz_turkumi": "bog‘lovchi"
+        },
+        {
+          "id": 510,
+          "nemischa": "sowohl ... als auch",
+          "ozbekcha": "ham ... ham",
+          "soz_turkumi": "juft bog‘lovchi"
+        },
+        {
+          "id": 511,
+          "nemischa": "weder ... noch",
+          "ozbekcha": "na ... na",
+          "soz_turkumi": "juft bog‘lovchi"
+        },
+        {
+          "id": 512,
+          "nemischa": "entweder ... oder",
+          "ozbekcha": "yo ... yo",
+          "soz_turkumi": "juft bog‘lovchi"
+        },
+        {
+          "id": 513,
+          "nemischa": "nicht nur ... sondern auch",
+          "ozbekcha": "nafaqat ... balki ... ham",
+          "soz_turkumi": "juft bog‘lovchi"
+        },
+        {
+          "id": 514,
+          "nemischa": "trotz",
+          "ozbekcha": "...ga qaramay",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 515,
+          "nemischa": "wegen",
+          "ozbekcha": "...sababli",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 516,
+          "nemischa": "innerhalb",
+          "ozbekcha": "ichida, doirasida",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 517,
+          "nemischa": "außerhalb",
+          "ozbekcha": "tashqarisida",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 518,
+          "nemischa": "aufgrund",
+          "ozbekcha": "...asosida, ...sababli",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 519,
+          "nemischa": "statt",
+          "ozbekcha": "...o‘rniga",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 520,
+          "nemischa": "anstatt",
+          "ozbekcha": "...o‘rniga",
+          "soz_turkumi": "predlog"
+        },
+        {
+          "id": 521,
+          "nemischa": "mithilfe",
+          "ozbekcha": "yordamida",
+          "soz_turkumi": "predlog"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,937 @@
+{
+  "sarlavha": "Nemis tilidagi predloglar (Präpositionen A1–C2)",
+  "tavsif": "A1–C2 darajalar uchun o‘zbekcha qo‘llanma: kelishiklar, ma’nolar, misollar, vaqt/joy tuzilmalari, fe’l-predlog birikmalari va qisqartmalar.",
+  "jami_predloglar": 47,
+  "jami_vaqt_tuzilmalari": 14,
+  "jami_joy_tuzilmalari": 12,
+  "jami_birikmalar": 20,
+  "jami_qisqartmalar": 12,
+  "darajalar": {
+    "A1": {
+      "tavsiya_etiladigan_mavzular": "mit, nach, aus, bei, von, zu, für, ohne, um; in, an, auf; am, im, um; Wo?/Wohin?",
+      "predloglar": [
+        {
+          "predlog": "für",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "uchun",
+          "misollar": [
+            {
+              "nemischa": "Das Geschenk ist für dich.",
+              "ozbekcha": "Sovg‘a sen uchun."
+            }
+          ]
+        },
+        {
+          "predlog": "ohne",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "-siz",
+          "misollar": [
+            {
+              "nemischa": "Er kommt ohne seinen Bruder.",
+              "ozbekcha": "U akasisiz keladi."
+            }
+          ]
+        },
+        {
+          "predlog": "um",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "atrofida; soat ... da",
+          "misollar": [
+            {
+              "nemischa": "Wir sitzen um den Tisch.",
+              "ozbekcha": "Stol atrofida o‘tiramiz."
+            }
+          ]
+        },
+        {
+          "predlog": "aus",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "-dan; ichidan",
+          "misollar": [
+            {
+              "nemischa": "Ich komme aus Usbekistan.",
+              "ozbekcha": "Men O‘zbekistondanman."
+            }
+          ]
+        },
+        {
+          "predlog": "bei",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "yonida; huzurida; paytida",
+          "misollar": [
+            {
+              "nemischa": "Ich bin bei meinem Freund.",
+              "ozbekcha": "Men do‘stimnikidaman."
+            }
+          ]
+        },
+        {
+          "predlog": "mit",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "bilan; orqali",
+          "misollar": [
+            {
+              "nemischa": "Ich fahre mit dem Bus.",
+              "ozbekcha": "Men avtobusda boraman."
+            }
+          ]
+        },
+        {
+          "predlog": "nach",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…ga (shahar/davlat); keyin",
+          "misollar": [
+            {
+              "nemischa": "Wir fahren nach Berlin.",
+              "ozbekcha": "Berlinga boramiz."
+            }
+          ]
+        },
+        {
+          "predlog": "von",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…dan; tomonidan",
+          "misollar": [
+            {
+              "nemischa": "Das ist ein Brief von meiner Schwester.",
+              "ozbekcha": "Bu opamdan xat."
+            }
+          ]
+        },
+        {
+          "predlog": "zu",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…ga (odam/joy)",
+          "misollar": [
+            {
+              "nemischa": "Ich gehe zum Arzt.",
+              "ozbekcha": "Shifokorga boraman."
+            }
+          ]
+        },
+        {
+          "predlog": "an",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "yonida; …ga (tik yuzaga)",
+          "misollar": [
+            {
+              "nemischa": "Das Bild hängt an der Wand. (Dativ)",
+              "ozbekcha": "Rasm devorda osilib turibdi."
+            },
+            {
+              "nemischa": "Ich hänge das Bild an die Wand. (Akk.)",
+              "ozbekcha": "Rasmni devorga osyapman."
+            }
+          ]
+        },
+        {
+          "predlog": "auf",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "ustida; …ga (ustiga)",
+          "misollar": [
+            {
+              "nemischa": "Das Buch liegt auf dem Tisch. (Dat.)",
+              "ozbekcha": "Kitob stol ustida."
+            },
+            {
+              "nemischa": "Ich lege das Buch auf den Tisch. (Akk.)",
+              "ozbekcha": "Kitobni stol ustiga qo‘yyapman."
+            }
+          ]
+        },
+        {
+          "predlog": "in",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "ichida/ichiga; …da/…ga",
+          "misollar": [
+            {
+              "nemischa": "Ich bin in der Schule. (Dat.)",
+              "ozbekcha": "Men maktabdaman."
+            },
+            {
+              "nemischa": "Ich gehe in die Schule. (Akk.)",
+              "ozbekcha": "Men maktabga ketyapman."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [
+        {
+          "tuzilma": "um + Akk.",
+          "manosi": "soat ... da",
+          "misol": "um 8 Uhr — soat 8 da"
+        },
+        {
+          "tuzilma": "am + Dat.",
+          "manosi": "hafta kuni/sana/payt",
+          "misol": "am Montag — dushanba kuni; am Morgen — ertalab"
+        },
+        {
+          "tuzilma": "im + Dat.",
+          "manosi": "oy, fasl, yilning ayrim qismlari",
+          "misol": "im Mai — mayda; im Sommer — yozda"
+        }
+      ],
+      "joy_yonalish_predloglari": [
+        {
+          "tuzilma": "aus + Dat.",
+          "manosi": "…dan (ichkaridan/kelib chiqish)",
+          "misol": "aus dem Zimmer — xonadan"
+        },
+        {
+          "tuzilma": "von + Dat.",
+          "manosi": "…dan (manba/joydan)",
+          "misol": "vom Bahnhof — vokzaldan"
+        },
+        {
+          "tuzilma": "nach + Dat.",
+          "manosi": "shahar/davlatga (artiklsiz)",
+          "misol": "nach Deutschland — Germaniyaga"
+        },
+        {
+          "tuzilma": "in + Akk.",
+          "manosi": "…ga (ichiga); ayrim davlatlarga",
+          "misol": "ins Kino — kinoga; in die Schweiz — Shveysariyaga"
+        },
+        {
+          "tuzilma": "zu + Dat.",
+          "manosi": "odamga, muassasaga/joyga",
+          "misol": "zum Arzt — shifokorga"
+        },
+        {
+          "tuzilma": "bei + Dat.",
+          "manosi": "yonida, huzurida",
+          "misol": "bei meinen Eltern — ota-onamnikida"
+        }
+      ],
+      "fel_sifat_birikmalar": [],
+      "qisqartmalar": [
+        {
+          "qisqartma": "an + dem = am",
+          "misol": "am Bahnhof — vokzalda"
+        },
+        {
+          "qisqartma": "an + das = ans",
+          "misol": "ans Meer — dengizga"
+        },
+        {
+          "qisqartma": "in + dem = im",
+          "misol": "im Zimmer — xonada"
+        },
+        {
+          "qisqartma": "in + das = ins",
+          "misol": "ins Kino — kinoga"
+        },
+        {
+          "qisqartma": "bei + dem = beim",
+          "misol": "beim Arzt — shifokor huzurida"
+        },
+        {
+          "qisqartma": "von + dem = vom",
+          "misol": "vom Lehrer — o‘qituvchidan"
+        },
+        {
+          "qisqartma": "zu + dem = zum",
+          "misol": "zum Bahnhof — vokzalga"
+        },
+        {
+          "qisqartma": "zu + der = zur",
+          "misol": "zur Schule — maktabga"
+        }
+      ]
+    },
+    "A2": {
+      "tavsiya_etiladigan_mavzular": "durch, gegen, bis, seit, ab, außer, gegenüber; Wechselpräpositionenni mustahkamlash; von ... bis ...",
+      "predloglar": [
+        {
+          "predlog": "durch",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "orqali, ichidan",
+          "misollar": [
+            {
+              "nemischa": "Wir gehen durch den Park.",
+              "ozbekcha": "Biz park orqali yuramiz."
+            }
+          ]
+        },
+        {
+          "predlog": "gegen",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "qarshi, taxminan",
+          "misollar": [
+            {
+              "nemischa": "Ich bin gegen den Plan.",
+              "ozbekcha": "Men rejaga qarshiman."
+            }
+          ]
+        },
+        {
+          "predlog": "bis",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "… gacha",
+          "misollar": [
+            {
+              "nemischa": "Ich bleibe bis Montag.",
+              "ozbekcha": "Dushanbagacha qolaman."
+            }
+          ]
+        },
+        {
+          "predlog": "entlang",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "bo‘ylab (odatda otdan keyin)",
+          "misollar": [
+            {
+              "nemischa": "Wir gehen den Fluss entlang.",
+              "ozbekcha": "Daryo bo‘ylab yuramiz."
+            }
+          ]
+        },
+        {
+          "predlog": "außer",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…dan tashqari",
+          "misollar": [
+            {
+              "nemischa": "Außer mir waren alle da.",
+              "ozbekcha": "Mendan tashqari hamma bor edi."
+            }
+          ]
+        },
+        {
+          "predlog": "seit",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…dan beri",
+          "misollar": [
+            {
+              "nemischa": "Ich lerne seit zwei Monaten Deutsch.",
+              "ozbekcha": "Ikki oydan beri nemis tilini o‘rganyapman."
+            }
+          ]
+        },
+        {
+          "predlog": "gegenüber",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "ro‘parasida",
+          "misollar": [
+            {
+              "nemischa": "Die Bank ist dem Bahnhof gegenüber.",
+              "ozbekcha": "Bank vokzal ro‘parasida."
+            }
+          ]
+        },
+        {
+          "predlog": "ab",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…dan boshlab",
+          "misollar": [
+            {
+              "nemischa": "Ab morgen lerne ich mehr.",
+              "ozbekcha": "Ertadan boshlab ko‘proq o‘qiyman."
+            }
+          ]
+        },
+        {
+          "predlog": "hinter",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "orqasida/orqasiga",
+          "misollar": [
+            {
+              "nemischa": "Der Garten ist hinter dem Haus. (Dat.)",
+              "ozbekcha": "Bog‘ uy orqasida."
+            }
+          ]
+        },
+        {
+          "predlog": "neben",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "yonida/yoniga",
+          "misollar": [
+            {
+              "nemischa": "Der Stuhl steht neben dem Bett. (Dat.)",
+              "ozbekcha": "Stul karavot yonida."
+            }
+          ]
+        },
+        {
+          "predlog": "über",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "ustida; tepasida/tepasiga",
+          "misollar": [
+            {
+              "nemischa": "Die Lampe hängt über dem Tisch. (Dat.)",
+              "ozbekcha": "Chiroq stol tepasida."
+            }
+          ]
+        },
+        {
+          "predlog": "unter",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "ostida/ostiga",
+          "misollar": [
+            {
+              "nemischa": "Die Katze liegt unter dem Tisch. (Dat.)",
+              "ozbekcha": "Mushuk stol ostida."
+            }
+          ]
+        },
+        {
+          "predlog": "vor",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "oldida/oldiga",
+          "misollar": [
+            {
+              "nemischa": "Das Auto steht vor dem Haus. (Dat.)",
+              "ozbekcha": "Mashina uy oldida."
+            }
+          ]
+        },
+        {
+          "predlog": "zwischen",
+          "kelishik": "Akkusativ / Dativ",
+          "bolim": "Wechselpräpositionen",
+          "manosi": "orasida/orasiga",
+          "misollar": [
+            {
+              "nemischa": "Der Ball liegt zwischen den Stühlen. (Dat.)",
+              "ozbekcha": "To‘p stullar orasida."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [
+        {
+          "tuzilma": "in + Dat.",
+          "manosi": "…dan keyin (kelajak)",
+          "misol": "in zwei Tagen — ikki kundan keyin"
+        },
+        {
+          "tuzilma": "vor + Dat.",
+          "manosi": "…oldin",
+          "misol": "vor dem Essen — ovqatdan oldin"
+        },
+        {
+          "tuzilma": "nach + Dat.",
+          "manosi": "…dan keyin",
+          "misol": "nach dem Unterricht — darsdan keyin"
+        },
+        {
+          "tuzilma": "seit + Dat.",
+          "manosi": "…dan beri",
+          "misol": "seit 2024 — 2024-yildan beri"
+        },
+        {
+          "tuzilma": "ab + Dat.",
+          "manosi": "…dan boshlab",
+          "misol": "ab nächster Woche — keyingi haftadan boshlab"
+        },
+        {
+          "tuzilma": "bis + Akk.",
+          "manosi": "…gacha",
+          "misol": "bis Freitag — jumagacha"
+        },
+        {
+          "tuzilma": "gegen + Akk.",
+          "manosi": "taxminan (vaqt)",
+          "misol": "gegen 9 Uhr — soat taxminan 9 da"
+        },
+        {
+          "tuzilma": "zwischen + Dat.",
+          "manosi": "… oralig‘ida",
+          "misol": "zwischen 8 und 9 Uhr — 8 bilan 9 oralig‘ida"
+        },
+        {
+          "tuzilma": "von ... bis ...",
+          "manosi": "…dan …gacha",
+          "misol": "von Montag bis Freitag — dushanbadan jumagacha"
+        }
+      ],
+      "joy_yonalish_predloglari": [
+        {
+          "tuzilma": "gegenüber + Dat.",
+          "manosi": "ro‘parasida",
+          "misol": "gegenüber dem Hotel — mehmonxona ro‘parasida"
+        },
+        {
+          "tuzilma": "entlang + Akk.",
+          "manosi": "bo‘ylab (ko‘pincha otdan keyin)",
+          "misol": "die Straße entlang — ko‘cha bo‘ylab"
+        },
+        {
+          "tuzilma": "bis zu + Dat.",
+          "manosi": "…gacha",
+          "misol": "bis zum Bahnhof — vokzalgacha"
+        },
+        {
+          "tuzilma": "durch + Akk.",
+          "manosi": "orqali, ichidan",
+          "misol": "durch den Wald — o‘rmon orqali"
+        },
+        {
+          "tuzilma": "über + Akk.",
+          "manosi": "orqali/ustidan",
+          "misol": "über die Brücke — ko‘prik ustidan"
+        },
+        {
+          "tuzilma": "an ... vorbei + Dat.",
+          "manosi": "…ning yonidan o‘tib",
+          "misol": "am Bahnhof vorbei — vokzal yonidan o‘tib"
+        }
+      ],
+      "fel_sifat_birikmalar": [],
+      "qisqartmalar": [
+        {
+          "qisqartma": "auf + das = aufs",
+          "misol": "aufs Land — qishloq tomonga"
+        },
+        {
+          "qisqartma": "für + das = fürs",
+          "misol": "fürs Kind — bola uchun"
+        },
+        {
+          "qisqartma": "durch + das = durchs",
+          "misol": "durchs Fenster — deraza orqali"
+        },
+        {
+          "qisqartma": "um + das = ums",
+          "misol": "ums Haus — uy atrofida"
+        }
+      ]
+    },
+    "B1": {
+      "tavsiya_etiladigan_mavzular": "wegen, trotz, während, statt, innerhalb, außerhalb; fe’l + predlog birikmalari",
+      "predloglar": [
+        {
+          "predlog": "wegen",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… sababli",
+          "misollar": [
+            {
+              "nemischa": "Wegen des Regens bleiben wir zu Hause.",
+              "ozbekcha": "Yomg‘ir sababli uyda qolamiz."
+            }
+          ]
+        },
+        {
+          "predlog": "trotz",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "…ga qaramay",
+          "misollar": [
+            {
+              "nemischa": "Trotz des schlechten Wetters gehen wir spazieren.",
+              "ozbekcha": "Yomon ob-havoga qaramay sayr qilamiz."
+            }
+          ]
+        },
+        {
+          "predlog": "während",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… davomida/paytida",
+          "misollar": [
+            {
+              "nemischa": "Während des Unterrichts ist das Handy aus.",
+              "ozbekcha": "Dars davomida telefon o‘chiq."
+            }
+          ]
+        },
+        {
+          "predlog": "statt / anstatt",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… o‘rniga",
+          "misollar": [
+            {
+              "nemischa": "Statt eines Kaffees trinke ich Tee.",
+              "ozbekcha": "Qahva o‘rniga choy ichaman."
+            }
+          ]
+        },
+        {
+          "predlog": "innerhalb",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… ichida",
+          "misollar": [
+            {
+              "nemischa": "Innerhalb einer Woche bekommst du Antwort.",
+              "ozbekcha": "Bir hafta ichida javob olasan."
+            }
+          ]
+        },
+        {
+          "predlog": "außerhalb",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… tashqarisida",
+          "misollar": [
+            {
+              "nemischa": "Außerhalb der Stadt ist es ruhig.",
+              "ozbekcha": "Shahar tashqarisida tinch."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [
+        {
+          "tuzilma": "während + Gen.",
+          "manosi": "… davomida",
+          "misol": "während der Ferien — ta’til davomida"
+        },
+        {
+          "tuzilma": "innerhalb + Gen.",
+          "manosi": "… ichida",
+          "misol": "innerhalb einer Stunde — bir soat ichida"
+        }
+      ],
+      "joy_yonalish_predloglari": [],
+      "fel_sifat_birikmalar": [
+        {
+          "birikma": "warten auf + Akk.",
+          "manosi": "…ni kutmoq",
+          "misol": "Ich warte auf den Bus. — Men avtobusni kutyapman."
+        },
+        {
+          "birikma": "sich freuen auf + Akk.",
+          "manosi": "kelajakdagi narsadan xursand bo‘lmoq",
+          "misol": "Ich freue mich auf die Ferien. — Ta’tilni intiqlik bilan kutyapman."
+        },
+        {
+          "birikma": "sich freuen über + Akk.",
+          "manosi": "sodir bo‘lgan narsadan xursand bo‘lmoq",
+          "misol": "Ich freue mich über das Geschenk. — Sovg‘adan xursandman."
+        },
+        {
+          "birikma": "denken an + Akk.",
+          "manosi": "…haqida o‘ylamoq",
+          "misol": "Denk an mich! — Meni esla!"
+        },
+        {
+          "birikma": "sprechen über + Akk.",
+          "manosi": "…haqida gaplashmoq",
+          "misol": "Wir sprechen über den Film. — Film haqida gaplashamiz."
+        },
+        {
+          "birikma": "sprechen mit + Dat.",
+          "manosi": "…bilan gaplashmoq",
+          "misol": "Ich spreche mit dem Lehrer. — O‘qituvchi bilan gaplashaman."
+        },
+        {
+          "birikma": "teilnehmen an + Dat.",
+          "manosi": "…da qatnashmoq",
+          "misol": "Sie nimmt am Kurs teil. — U kursda qatnashyapti."
+        },
+        {
+          "birikma": "sich interessieren für + Akk.",
+          "manosi": "…ga qiziqmoq",
+          "misol": "Ich interessiere mich für Deutsch. — Men nemis tiliga qiziqaman."
+        },
+        {
+          "birikma": "bitten um + Akk.",
+          "manosi": "…ni so‘ramoq",
+          "misol": "Ich bitte um Hilfe. — Yordam so‘rayman."
+        },
+        {
+          "birikma": "helfen bei + Dat.",
+          "manosi": "…da yordam bermoq",
+          "misol": "Kannst du mir bei den Hausaufgaben helfen? — Uy vazifalarida yordam bera olasanmi?"
+        },
+        {
+          "birikma": "sich kümmern um + Akk.",
+          "manosi": "…ga g‘amxo‘rlik qilmoq",
+          "misol": "Er kümmert sich um seine Schwester. — U singlisiga qaraydi."
+        },
+        {
+          "birikma": "Angst haben vor + Dat.",
+          "manosi": "…dan qo‘rqmoq",
+          "misol": "Ich habe Angst vor Hunden. — Men itlardan qo‘rqaman."
+        }
+      ],
+      "qisqartmalar": []
+    },
+    "B2": {
+      "tavsiya_etiladigan_mavzular": "aufgrund, bezüglich, hinsichtlich, mithilfe, infolge, gemäß, entsprechend; rasmiy uslubdagi birikmalar",
+      "predloglar": [
+        {
+          "predlog": "gemäß",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…ga muvofiq",
+          "misollar": [
+            {
+              "nemischa": "Gemäß dem Vertrag ...",
+              "ozbekcha": "Shartnomaga muvofiq ..."
+            }
+          ]
+        },
+        {
+          "predlog": "entsprechend",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…ga mos ravishda",
+          "misollar": [
+            {
+              "nemischa": "Entsprechend dem Wunsch ...",
+              "ozbekcha": "Istakka muvofiq ..."
+            }
+          ]
+        },
+        {
+          "predlog": "aufgrund",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… asosida/sababli",
+          "misollar": [
+            {
+              "nemischa": "Aufgrund des Wetters fällt das Spiel aus.",
+              "ozbekcha": "Ob-havo sababli o‘yin bekor qilinadi."
+            }
+          ]
+        },
+        {
+          "predlog": "mithilfe",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… yordamida",
+          "misollar": [
+            {
+              "nemischa": "Mithilfe eines Wörterbuchs verstehe ich den Text.",
+              "ozbekcha": "Lug‘at yordamida matnni tushunaman."
+            }
+          ]
+        },
+        {
+          "predlog": "infolge",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… oqibatida",
+          "misollar": [
+            {
+              "nemischa": "Infolge des Unfalls gab es Stau.",
+              "ozbekcha": "Baxtsiz hodisa oqibatida tirbandlik bo‘ldi."
+            }
+          ]
+        },
+        {
+          "predlog": "hinsichtlich",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "…ga nisbatan/borasida",
+          "misollar": [
+            {
+              "nemischa": "Hinsichtlich des Termins rufe ich dich an.",
+              "ozbekcha": "Uchrashuv vaqti borasida qo‘ng‘iroq qilaman."
+            }
+          ]
+        },
+        {
+          "predlog": "bezüglich",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "…ga oid/borasida",
+          "misollar": [
+            {
+              "nemischa": "Bezüglich Ihrer Frage ...",
+              "ozbekcha": "Savolingiz bo‘yicha ..."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [],
+      "joy_yonalish_predloglari": [],
+      "fel_sifat_birikmalar": [
+        {
+          "birikma": "abhängen von + Dat.",
+          "manosi": "…ga bog‘liq bo‘lmoq",
+          "misol": "Das hängt vom Wetter ab. — Bu ob-havoga bog‘liq."
+        },
+        {
+          "birikma": "zufrieden sein mit + Dat.",
+          "manosi": "…dan mamnun bo‘lmoq",
+          "misol": "Ich bin mit dem Ergebnis zufrieden. — Natijadan mamnunman."
+        },
+        {
+          "birikma": "stolz sein auf + Akk.",
+          "manosi": "…bilan faxrlanmoq",
+          "misol": "Sie ist stolz auf ihren Sohn. — U o‘g‘li bilan faxrlanadi."
+        },
+        {
+          "birikma": "sich bedanken bei + Dat. für + Akk.",
+          "manosi": "…ga … uchun minnatdorchilik bildirmoq",
+          "misol": "Ich bedanke mich bei dir für deine Hilfe. — Yordaming uchun senga rahmat aytaman."
+        },
+        {
+          "birikma": "sich entschuldigen bei + Dat. für + Akk.",
+          "manosi": "…dan … uchun uzr so‘ramoq",
+          "misol": "Ich entschuldige mich bei dir für den Fehler. — Xato uchun sendan uzr so‘rayman."
+        },
+        {
+          "birikma": "warnen vor + Dat.",
+          "manosi": "…dan ogohlantirmoq",
+          "misol": "Die Polizei warnt vor dem Sturm. — Politsiya bo‘rondan ogohlantiryapti."
+        }
+      ],
+      "qisqartmalar": []
+    },
+    "C1": {
+      "tavsiya_etiladigan_mavzular": "angesichts, anlässlich, zugunsten, zulasten, oberhalb, unterhalb; murakkab matnlardagi predlogli birikmalar",
+      "predloglar": [
+        {
+          "predlog": "oberhalb",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… yuqorisida",
+          "misollar": [
+            {
+              "nemischa": "Oberhalb des Dorfes liegt ein Wald.",
+              "ozbekcha": "Qishloqning yuqorisida o‘rmon bor."
+            }
+          ]
+        },
+        {
+          "predlog": "unterhalb",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… pastida",
+          "misollar": [
+            {
+              "nemischa": "Unterhalb der Brücke ist ein Weg.",
+              "ozbekcha": "Ko‘prik pastida yo‘l bor."
+            }
+          ]
+        },
+        {
+          "predlog": "angesichts",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "…ni hisobga olib",
+          "misollar": [
+            {
+              "nemischa": "Angesichts der Lage müssen wir handeln.",
+              "ozbekcha": "Vaziyatni hisobga olib, harakat qilishimiz kerak."
+            }
+          ]
+        },
+        {
+          "predlog": "anlässlich",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… munosabati bilan",
+          "misollar": [
+            {
+              "nemischa": "Anlässlich seines Geburtstags feiern wir.",
+              "ozbekcha": "Uning tug‘ilgan kuni munosabati bilan bayram qilamiz."
+            }
+          ]
+        },
+        {
+          "predlog": "zugunsten",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… foydasiga",
+          "misollar": [
+            {
+              "nemischa": "zugunsten der Kinder",
+              "ozbekcha": "bolalar foydasiga."
+            }
+          ]
+        },
+        {
+          "predlog": "zulasten",
+          "kelishik": "Genitiv",
+          "bolim": "Genitiv predloglari",
+          "manosi": "… hisobiga/zarariga",
+          "misollar": [
+            {
+              "nemischa": "Das geht zulasten der Qualität.",
+              "ozbekcha": "Bu sifat hisobiga bo‘ladi."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [],
+      "joy_yonalish_predloglari": [],
+      "fel_sifat_birikmalar": [
+        {
+          "birikma": "abhängig sein von + Dat.",
+          "manosi": "…ga qaram bo‘lmoq",
+          "misol": "Das ist von dir abhängig. — Bu senga bog‘liq."
+        },
+        {
+          "birikma": "bestehen aus + Dat.",
+          "manosi": "…dan tashkil topmoq",
+          "misol": "Das Team besteht aus zehn Personen. — Jamoa o‘n kishidan iborat."
+        }
+      ],
+      "qisqartmalar": []
+    },
+    "C2": {
+      "tavsiya_etiladigan_mavzular": "kam ishlatiladigan, uslubiy va rasmiy predloglar; idiomatik birikmalar, nozik ma’no farqlari va kontekst",
+      "predloglar": [
+        {
+          "predlog": "wider",
+          "kelishik": "Akkusativ",
+          "bolim": "Akkusativ predloglari",
+          "manosi": "…ga zid/qarshi (rasmiy)",
+          "misollar": [
+            {
+              "nemischa": "wider Erwarten",
+              "ozbekcha": "kutilganiga zid ravishda."
+            }
+          ]
+        },
+        {
+          "predlog": "entgegen",
+          "kelishik": "Dativ",
+          "bolim": "Dativ predloglari",
+          "manosi": "…ga qarshi/tomon",
+          "misollar": [
+            {
+              "nemischa": "Entgegen meiner Erwartung war es leicht.",
+              "ozbekcha": "Kutganimga zid ravishda oson bo‘ldi."
+            }
+          ]
+        }
+      ],
+      "vaqt_predloglari": [],
+      "joy_yonalish_predloglari": [],
+      "fel_sifat_birikmalar": [],
+      "qisqartmalar": []
+    }
+  },
+  "muhim_qoidalar": [
+    "Akkusativ: durch, für, gegen, ohne, um — ko‘p yodlanadigan asosiy beshlik.",
+    "Dativ: aus, bei, mit, nach, seit, von, zu — asosiy yettilik.",
+    "Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen.",
+    "Wo? = Dativ: Ich bin in dem Zimmer. — Men xonadaman.",
+    "Wohin? = Akkusativ: Ich gehe in das Zimmer. — Men xonaga ketyapman.",
+    "Genitiv: wegen des Wetters, trotz des Regens, während des Unterrichts."
+  ]
+}
